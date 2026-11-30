@@ -8314,6 +8314,14 @@
    "with_capacity": 17
   },
   "ramp_problems": 0,
+  "retaining_walls": {
+   "metres": 700.1,
+   "stations": 99966,
+   "tallest_m": 7.2,
+   "tops_lowered": 3,
+   "wall_stations": 731,
+   "walls": 23
+  },
   "service_addresses": {
    "building": 0,
    "none": 0,
@@ -8327,8 +8335,10 @@
    "cells_carved": 2642,
    "cells_cut_under_paths": 49,
    "cells_flattened": 190768,
+   "cells_held_before_walls": 198,
    "cells_lowered_for_water": 35559,
    "cells_lowered_under_decks": 6391,
+   "cells_raised_behind_walls": 55,
    "cells_restored_under_roads": 1556,
    "cells_under_buildings": 65170,
    "chunks": 144,
