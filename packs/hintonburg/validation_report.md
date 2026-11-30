@@ -402,6 +402,11 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 - curb 1244, parapet 52, median 17, guardrail 12, roadblock 128
 
+## Retaining walls
+
+- 14 walls, 401.3 m in all, the tallest 6.82 m (440 of 81560 edge stations)
+- 7 tops lowered to the ground behind them (the fill was kept off another road's grading or a building)
+
 ## Buildings
 
 - Footprints written: 3771; height from tag/levels/default: {'default': 3470, 'levels': 301, 'tag': 2}
