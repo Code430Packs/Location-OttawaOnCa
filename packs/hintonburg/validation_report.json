@@ -5320,9 +5320,9 @@
   "oneway_dead_ends": 4,
   "parking": {
    "bays": 238,
-   "door_tier": 8,
+   "door_tier": 2,
    "garage_tier": 1,
-   "garages": 9,
+   "garages": 3,
    "kinds": {
     "multi-storey": 3,
     "street_side": 3,
