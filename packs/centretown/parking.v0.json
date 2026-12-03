@@ -20068,7 +20068,7 @@
     ]
    ],
    "fee": null,
-   "ground_y": 61.4,
+   "ground_y": 61.38,
    "id": "w264237124.0",
    "kind": "surface",
    "name": null,
@@ -22643,7 +22643,7 @@
    "capacity": null,
    "entrances": [],
    "fee": "no",
-   "ground_y": 60.34,
+   "ground_y": 60.26,
    "id": "w301178601.0",
    "kind": "surface",
    "name": null,
@@ -34784,7 +34784,7 @@
     ]
    ],
    "fee": null,
-   "ground_y": 66.4,
+   "ground_y": 66.37,
    "id": "w667314140.0",
    "kind": "surface",
    "name": null,
@@ -37924,7 +37924,7 @@
     ]
    ],
    "fee": "yes",
-   "ground_y": 59.99,
+   "ground_y": 59.96,
    "id": "w761353269.0",
    "kind": "surface",
    "name": null,

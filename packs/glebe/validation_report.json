@@ -8243,9 +8243,9 @@
     "over_road": 6,
     "over_water": 3
    },
-   "piers": 20,
+   "piers": 17,
    "piers_skipped": 1,
-   "walkways_lifted": 1,
+   "walkways_lifted": 2,
    "walkways_on_decks": 17
   },
   "buildings": {
@@ -8317,7 +8317,7 @@
   "retaining_walls": {
    "metres": 700.1,
    "stations": 99966,
-   "tallest_m": 7.2,
+   "tallest_m": 7.18,
    "tops_lowered": 3,
    "wall_stations": 731,
    "walls": 23
@@ -8333,17 +8333,17 @@
   },
   "terrain": {
    "cells_carved": 2642,
-   "cells_cut_under_paths": 49,
-   "cells_flattened": 190768,
-   "cells_held_before_walls": 198,
+   "cells_cut_under_paths": 60,
+   "cells_flattened": 190793,
+   "cells_held_before_walls": 202,
    "cells_lowered_for_water": 35559,
-   "cells_lowered_under_decks": 6391,
+   "cells_lowered_under_decks": 6341,
    "cells_raised_behind_walls": 55,
-   "cells_restored_under_roads": 1556,
+   "cells_restored_under_roads": 1568,
    "cells_under_buildings": 65170,
    "chunks": 144,
    "junctions_flattened": 1020,
-   "path_points_lifted": 410,
+   "path_points_lifted": 397,
    "underpasses": {
     "tunnels": 3,
     "uncovered": 1
@@ -8352,12 +8352,12 @@
   "total_length_km": 122.617,
   "vegetation": {
    "areas": 218,
-   "bushes": 35728,
+   "bushes": 35719,
    "chunks_over_400_trees": 6,
    "max_trees_in_a_chunk": 1211,
    "skipped": {
-    "edge on a road, sidewalk, building or water": 530,
-    "frontage on a road, sidewalk, building or water": 24989,
+    "edge on a road, sidewalk, building or water": 531,
+    "frontage on a road, sidewalk, building or water": 24997,
     "outside the district": 187,
     "scatter on a road, sidewalk, building or water": 886,
     "tagged on a road, sidewalk, building or water": 204
