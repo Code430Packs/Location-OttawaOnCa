@@ -8919,7 +8919,7 @@
     ]
    ],
    "fee": null,
-   "ground_y": 67.58,
+   "ground_y": 67.66,
    "id": "w313344477.0",
    "kind": "surface",
    "name": null,
@@ -13644,7 +13644,7 @@
     ]
    ],
    "fee": "no",
-   "ground_y": 61.02,
+   "ground_y": 61.0,
    "id": "w810034138.0",
    "kind": "surface",
    "name": null,
