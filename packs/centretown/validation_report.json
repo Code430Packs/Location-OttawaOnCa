@@ -15560,7 +15560,7 @@
    "stations": 219518,
    "tallest_m": 8.0,
    "tops_lowered": 14,
-   "wall_stations": 2848,
+   "wall_stations": 2846,
    "walls": 104
   },
   "service_addresses": {
@@ -15579,7 +15579,7 @@
   },
   "terrain": {
    "cells_carved": 8656,
-   "cells_cut_under_paths": 635,
+   "cells_cut_under_paths": 671,
    "cells_flattened": 435953,
    "cells_held_before_walls": 974,
    "cells_lowered_for_water": 76107,
