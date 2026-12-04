@@ -8333,11 +8333,11 @@
   },
   "terrain": {
    "cells_carved": 2642,
-   "cells_cut_under_paths": 60,
+   "cells_cut_under_paths": 76,
    "cells_flattened": 190793,
    "cells_held_before_walls": 202,
    "cells_lowered_for_water": 35559,
-   "cells_lowered_under_decks": 6341,
+   "cells_lowered_under_decks": 6340,
    "cells_raised_behind_walls": 55,
    "cells_restored_under_roads": 1568,
    "cells_under_buildings": 65170,

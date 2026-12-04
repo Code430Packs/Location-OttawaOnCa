@@ -7,7 +7,7 @@
   "Code 430 contributors"
  ],
  "build": {
-  "importer": "99877a9d4e9b",
+  "importer": "1581501c74fa",
   "inputs": {
    "bridges": "2026-10-22T23:41:57Z",
    "buildings": "2026-10-22T23:40:49Z",
@@ -49,5 +49,5 @@
  "name": "Ottawa Glebe",
  "schema_version": 0,
  "type": "map",
- "version": "0.5.0"
+ "version": "0.5.1"
 }
