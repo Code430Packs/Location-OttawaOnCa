@@ -1,0 +1,6347 @@
+{
+ "bays": [
+  {
+   "a": [
+    -1767.46,
+    365.67
+   ],
+   "b": [
+    -1760.02,
+    363.1
+   ],
+   "building": "w103438401.0",
+   "category": "cafe",
+   "id": "w103438401.0/18/6",
+   "kind": "mapped",
+   "seed": 2526331792,
+   "street": "Vimy Place"
+  },
+  {
+   "a": [
+    -3005.51,
+    -1704.2
+   ],
+   "b": [
+    -2998.07,
+    -1704.04
+   ],
+   "building": "w104335567.0",
+   "category": "health",
+   "id": "w104335567.0/0/2",
+   "kind": "mapped",
+   "seed": 1766762042,
+   "street": "Rue Taschereau"
+  },
+  {
+   "a": [
+    -2998.11,
+    -1702.2
+   ],
+   "b": [
+    -2991.62,
+    -1702.06
+   ],
+   "building": "w104335567.0",
+   "category": "health",
+   "id": "w104335567.0/2/0",
+   "kind": "filler",
+   "seed": 311459452,
+   "street": "Rue Taschereau"
+  },
+  {
+   "a": [
+    -2991.62,
+    -1702.06
+   ],
+   "b": [
+    -2985.13,
+    -1701.92
+   ],
+   "building": "w104335567.0",
+   "category": "health",
+   "id": "w104335567.0/2/1",
+   "kind": "filler",
+   "seed": 40929545,
+   "street": "Rue Taschereau"
+  },
+  {
+   "a": [
+    -2985.06,
+    -1705.47
+   ],
+   "b": [
+    -2979.38,
+    -1705.35
+   ],
+   "building": "w104335567.0",
+   "category": "health",
+   "id": "w104335567.0/4/0",
+   "kind": "mapped",
+   "seed": 1430510605,
+   "street": "Rue Taschereau"
+  },
+  {
+   "a": [
+    -2979.38,
+    -1705.35
+   ],
+   "b": [
+    -2979.18,
+    -1714.86
+   ],
+   "building": "w104335567.0",
+   "category": "pharmacy",
+   "chain": "Q3064881",
+   "id": "w104335567.0/5/0",
+   "kind": "mapped",
+   "seed": 603727726,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2464.75,
+    -1103.63
+   ],
+   "b": [
+    -2462.05,
+    -1109.63
+   ],
+   "building": "w104491822.0",
+   "category": "fast_food",
+   "id": "w104491822.0/1/0",
+   "kind": "filler",
+   "seed": 791483646,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -2462.05,
+    -1109.63
+   ],
+   "b": [
+    -2459.36,
+    -1115.63
+   ],
+   "building": "w104491822.0",
+   "category": "restaurant",
+   "id": "w104491822.0/1/1",
+   "kind": "filler",
+   "seed": 2116188782,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -2459.36,
+    -1115.63
+   ],
+   "b": [
+    -2456.66,
+    -1121.63
+   ],
+   "building": "w104491822.0",
+   "category": "shop",
+   "id": "w104491822.0/1/2",
+   "kind": "filler",
+   "seed": 3244284924,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -2492.01,
+    -1106.26
+   ],
+   "b": [
+    -2485.99,
+    -1103.58
+   ],
+   "building": "w104491822.0",
+   "category": "pharmacy",
+   "id": "w104491822.0/4/0",
+   "kind": "filler",
+   "seed": 2989048012,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2485.99,
+    -1103.58
+   ],
+   "b": [
+    -2479.97,
+    -1100.89
+   ],
+   "building": "w104491822.0",
+   "category": "pharmacy",
+   "id": "w104491822.0/4/1",
+   "kind": "filler",
+   "seed": 3218686001,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2479.97,
+    -1100.89
+   ],
+   "b": [
+    -2476.41,
+    -1108.83
+   ],
+   "building": "w104491822.0",
+   "category": "clothes",
+   "id": "w104491822.0/5/0",
+   "kind": "filler",
+   "seed": 3258900564,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -2574.15,
+    -1153.46
+   ],
+   "b": [
+    -2565.93,
+    -1149.61
+   ],
+   "building": "w104504742.0",
+   "category": "auto",
+   "id": "w104504742.0/1/0",
+   "kind": "mapped",
+   "seed": 680321773,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2411.9,
+    -1059.62
+   ],
+   "b": [
+    -2406.56,
+    -1055.73
+   ],
+   "building": "w104504749.0",
+   "category": "restaurant",
+   "id": "w104504749.0/4/0",
+   "kind": "mapped",
+   "seed": 1435492143,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2406.56,
+    -1055.73
+   ],
+   "b": [
+    -2401.21,
+    -1051.84
+   ],
+   "building": "w104504749.0",
+   "category": "clothes",
+   "id": "w104504749.0/4/1",
+   "kind": "mapped",
+   "seed": 2238236369,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2401.21,
+    -1051.84
+   ],
+   "b": [
+    -2395.86,
+    -1047.95
+   ],
+   "building": "w104504749.0",
+   "category": "hair_beauty",
+   "id": "w104504749.0/4/2",
+   "kind": "mapped",
+   "seed": 208623123,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2520.58,
+    -856.46
+   ],
+   "b": [
+    -2517.39,
+    -850.75
+   ],
+   "building": "w104508144.0",
+   "category": "convenience",
+   "id": "w104508144.0/7/0",
+   "kind": "mapped",
+   "seed": 3105597225,
+   "street": "Rue Hanson"
+  },
+  {
+   "a": [
+    -2353.95,
+    1793.52
+   ],
+   "b": [
+    -2357.01,
+    1785.74
+   ],
+   "building": "w107602608.0",
+   "category": "cafe",
+   "id": "w107602608.0/3/0",
+   "kind": "mapped",
+   "seed": 3247403704,
+   "street": "Merton Street"
+  },
+  {
+   "a": [
+    -2357.01,
+    1785.74
+   ],
+   "b": [
+    -2360.07,
+    1777.96
+   ],
+   "building": "w107602608.0",
+   "category": "pharmacy",
+   "chain": "Q17093822",
+   "id": "w107602608.0/3/1",
+   "kind": "mapped",
+   "seed": 3460478872,
+   "street": "Merton Street"
+  },
+  {
+   "a": [
+    -2343.73,
+    1779.72
+   ],
+   "b": [
+    -2340.09,
+    1774.34
+   ],
+   "building": "w107602610.0",
+   "category": "grocery",
+   "id": "w107602610.0/2/0",
+   "kind": "mapped",
+   "seed": 3946663901,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2340.09,
+    1774.34
+   ],
+   "b": [
+    -2336.45,
+    1768.95
+   ],
+   "building": "w107602610.0",
+   "category": "grocery",
+   "id": "w107602610.0/2/1",
+   "kind": "filler",
+   "seed": 908874604,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2336.45,
+    1768.95
+   ],
+   "b": [
+    -2332.81,
+    1763.57
+   ],
+   "building": "w107602610.0",
+   "category": "grocery",
+   "id": "w107602610.0/2/2",
+   "kind": "filler",
+   "seed": 3181873793,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2332.81,
+    1763.57
+   ],
+   "b": [
+    -2328.34,
+    1756.97
+   ],
+   "building": "w107602612.0",
+   "category": "grocery",
+   "id": "w107602612.0/4/0",
+   "kind": "mapped",
+   "seed": 2638623984,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -1822.62,
+    -693.01
+   ],
+   "b": [
+    -1830.53,
+    -692.58
+   ],
+   "building": "w116467390.0",
+   "category": "restaurant",
+   "id": "w116467390.0/3/0",
+   "kind": "mapped",
+   "seed": 3869147506,
+   "street": "Rue Wellington"
+  },
+  {
+   "a": [
+    -1865.13,
+    -587.8
+   ],
+   "b": [
+    -1853.95,
+    -588.28
+   ],
+   "building": "w116467395.0",
+   "category": "bank",
+   "id": "w116467395.0/0/0",
+   "kind": "filler",
+   "seed": 3658387635,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1868.72,
+    -591.02
+   ],
+   "b": [
+    -1865.13,
+    -587.8
+   ],
+   "building": "w116467395.0",
+   "category": "restaurant",
+   "id": "w116467395.0/8/0",
+   "kind": "filler",
+   "seed": 3126875676,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1825.92,
+    -589.83
+   ],
+   "b": [
+    -1819.39,
+    -590.12
+   ],
+   "building": "w116467397.0",
+   "category": "bank",
+   "id": "w116467397.0/2/0",
+   "kind": "filler",
+   "seed": 707311097,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1819.39,
+    -590.12
+   ],
+   "b": [
+    -1812.87,
+    -590.4
+   ],
+   "building": "w116467397.0",
+   "category": "bank",
+   "id": "w116467397.0/2/1",
+   "kind": "filler",
+   "seed": 2114097892,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1807.41,
+    -618.33
+   ],
+   "b": [
+    -1814.43,
+    -617.93
+   ],
+   "building": "w116467398.0",
+   "category": "restaurant",
+   "id": "w116467398.0/0/0",
+   "kind": "filler",
+   "seed": 3582900320,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1812.87,
+    -590.4
+   ],
+   "b": [
+    -1805.95,
+    -592.49
+   ],
+   "building": "w116467398.0",
+   "category": "bank",
+   "id": "w116467398.0/2/0",
+   "kind": "filler",
+   "seed": 2966626408,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1805.95,
+    -592.49
+   ],
+   "b": [
+    -1806.43,
+    -601.1
+   ],
+   "building": "w116467398.0",
+   "category": "restaurant",
+   "id": "w116467398.0/3/0",
+   "kind": "mapped",
+   "seed": 4010116392,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1806.43,
+    -601.1
+   ],
+   "b": [
+    -1806.92,
+    -609.72
+   ],
+   "building": "w116467398.0",
+   "category": "restaurant",
+   "id": "w116467398.0/3/1",
+   "kind": "filler",
+   "seed": 3176990569,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1806.92,
+    -609.72
+   ],
+   "b": [
+    -1807.41,
+    -618.33
+   ],
+   "building": "w116467398.0",
+   "category": "restaurant",
+   "id": "w116467398.0/3/2",
+   "kind": "filler",
+   "seed": 1194543455,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1853.64,
+    -588.3
+   ],
+   "b": [
+    -1846.71,
+    -588.68
+   ],
+   "building": "w116467420.0",
+   "category": "bank",
+   "id": "w116467420.0/5/0",
+   "kind": "filler",
+   "seed": 1221279556,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1846.71,
+    -588.68
+   ],
+   "b": [
+    -1839.78,
+    -589.07
+   ],
+   "building": "w116467420.0",
+   "category": "bank",
+   "id": "w116467420.0/5/1",
+   "kind": "filler",
+   "seed": 4110534996,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1839.78,
+    -589.07
+   ],
+   "b": [
+    -1832.85,
+    -589.45
+   ],
+   "building": "w116467420.0",
+   "category": "bank",
+   "chain": "Q451476",
+   "id": "w116467420.0/5/2",
+   "kind": "mapped",
+   "seed": 2203031277,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1832.85,
+    -589.45
+   ],
+   "b": [
+    -1825.92,
+    -589.83
+   ],
+   "building": "w116467420.0",
+   "category": "bank",
+   "id": "w116467420.0/5/3",
+   "kind": "filler",
+   "seed": 506821646,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1898.02,
+    -551.9
+   ],
+   "b": [
+    -1892.01,
+    -552.25
+   ],
+   "building": "w116622281.0",
+   "category": "cafe",
+   "id": "w116622281.0/1/0",
+   "kind": "filler",
+   "seed": 1179141712,
+   "street": "Rue Laurier"
+  },
+  {
+   "a": [
+    -1892.73,
+    -565.86
+   ],
+   "b": [
+    -1899.47,
+    -565.51
+   ],
+   "building": "w116622281.0",
+   "category": "clothes",
+   "id": "w116622281.0/3/0",
+   "kind": "filler",
+   "seed": 3966948191,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1899.47,
+    -565.51
+   ],
+   "b": [
+    -1906.21,
+    -565.16
+   ],
+   "building": "w116622281.0",
+   "category": "fast_food",
+   "id": "w116622281.0/3/1",
+   "kind": "filler",
+   "seed": 1155080950,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1905.3,
+    -549.64
+   ],
+   "b": [
+    -1897.91,
+    -550.08
+   ],
+   "building": "w116622281.0",
+   "category": "shop",
+   "id": "w116622281.0/5/0",
+   "kind": "filler",
+   "seed": 1019628588,
+   "street": "Rue Laurier"
+  },
+  {
+   "a": [
+    -1791.16,
+    -577.85
+   ],
+   "b": [
+    -1799.22,
+    -575.18
+   ],
+   "building": "w116622282.0",
+   "category": "health",
+   "id": "w116622282.0/1/0",
+   "kind": "filler",
+   "seed": 2430003370,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1799.22,
+    -575.18
+   ],
+   "b": [
+    -1807.28,
+    -572.5
+   ],
+   "building": "w116622282.0",
+   "category": "restaurant",
+   "id": "w116622282.0/1/1",
+   "kind": "filler",
+   "seed": 3715185707,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1891.91,
+    -550.35
+   ],
+   "b": [
+    -1885.15,
+    -550.7
+   ],
+   "building": "w116622283.0",
+   "category": "fast_food",
+   "id": "w116622283.0/0/0",
+   "kind": "filler",
+   "seed": 3080452405,
+   "street": "Rue Laurier"
+  },
+  {
+   "a": [
+    -1885.15,
+    -550.7
+   ],
+   "b": [
+    -1878.4,
+    -551.05
+   ],
+   "building": "w116622283.0",
+   "category": "restaurant",
+   "id": "w116622283.0/0/1",
+   "kind": "filler",
+   "seed": 3304295828,
+   "street": "Rue Laurier"
+  },
+  {
+   "a": [
+    -1878.4,
+    -551.05
+   ],
+   "b": [
+    -1878.8,
+    -558.81
+   ],
+   "building": "w116622283.0",
+   "category": "fast_food",
+   "id": "w116622283.0/1/0",
+   "kind": "filler",
+   "seed": 3588639461,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1878.8,
+    -558.81
+   ],
+   "b": [
+    -1879.21,
+    -566.58
+   ],
+   "building": "w116622283.0",
+   "category": "fast_food",
+   "id": "w116622283.0/1/1",
+   "kind": "filler",
+   "seed": 1667798950,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1879.21,
+    -566.58
+   ],
+   "b": [
+    -1885.97,
+    -566.22
+   ],
+   "building": "w116622283.0",
+   "category": "fast_food",
+   "id": "w116622283.0/2/0",
+   "kind": "filler",
+   "seed": 2906155072,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1885.97,
+    -566.22
+   ],
+   "b": [
+    -1892.73,
+    -565.86
+   ],
+   "building": "w116622283.0",
+   "category": "hair_beauty",
+   "id": "w116622283.0/2/1",
+   "kind": "filler",
+   "seed": 2638789452,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1934.18,
+    -796.99
+   ],
+   "b": [
+    -1926.0,
+    -797.34
+   ],
+   "building": "w116622288.0",
+   "category": "restaurant",
+   "id": "w116622288.0/1/0",
+   "kind": "filler",
+   "seed": 3505742403,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -1937.42,
+    -810.71
+   ],
+   "b": [
+    -1937.1,
+    -799.52
+   ],
+   "building": "w116622288.0",
+   "category": "restaurant",
+   "id": "w116622288.0/4/0",
+   "kind": "mapped",
+   "seed": 19744438,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1922.55,
+    -562.23
+   ],
+   "b": [
+    -1921.8,
+    -551.45
+   ],
+   "building": "w116622289.0",
+   "category": "shop",
+   "id": "w116622289.0/2/0",
+   "kind": "filler",
+   "seed": 2713044004,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1921.8,
+    -551.45
+   ],
+   "b": [
+    -1916.45,
+    -551.5
+   ],
+   "building": "w116622289.0",
+   "category": "shop",
+   "id": "w116622289.0/3/0",
+   "kind": "filler",
+   "seed": 2188274171,
+   "street": "Rue Laurier"
+  },
+  {
+   "a": [
+    -1916.16,
+    -549.0
+   ],
+   "b": [
+    -1905.3,
+    -549.64
+   ],
+   "building": "w116622289.0",
+   "category": "cafe",
+   "id": "w116622289.0/5/0",
+   "kind": "filler",
+   "seed": 3421046020,
+   "street": "Rue Laurier"
+  },
+  {
+   "a": [
+    -1906.21,
+    -565.16
+   ],
+   "b": [
+    -1913.21,
+    -564.78
+   ],
+   "building": "w116622289.0",
+   "category": "fast_food",
+   "id": "w116622289.0/7/0",
+   "kind": "filler",
+   "seed": 1268216938,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1913.21,
+    -564.78
+   ],
+   "b": [
+    -1920.21,
+    -564.4
+   ],
+   "building": "w116622289.0",
+   "category": "clothes",
+   "id": "w116622289.0/7/1",
+   "kind": "filler",
+   "seed": 2237329272,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -2279.47,
+    -841.55
+   ],
+   "b": [
+    -2271.06,
+    -845.15
+   ],
+   "building": "w116624780.0",
+   "category": "auto",
+   "chain": "Q120717243",
+   "id": "w116624780.0/3/0",
+   "kind": "mapped",
+   "seed": 2944072349,
+   "street": "Rue Sainte-Bernadette"
+  },
+  {
+   "a": [
+    -1938.88,
+    -831.46
+   ],
+   "b": [
+    -1938.67,
+    -824.05
+   ],
+   "building": "w116643580.0",
+   "category": "convenience",
+   "id": "w116643580.0/4/0",
+   "kind": "mapped",
+   "seed": 2605144105,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1938.67,
+    -824.05
+   ],
+   "b": [
+    -1938.45,
+    -816.63
+   ],
+   "building": "w116643580.0",
+   "category": "convenience",
+   "id": "w116643580.0/4/1",
+   "kind": "filler",
+   "seed": 4139172500,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1897.76,
+    -797.83
+   ],
+   "b": [
+    -1891.38,
+    -798.18
+   ],
+   "building": "w116643590.0",
+   "category": "restaurant",
+   "id": "w116643590.0/0/1",
+   "kind": "mapped",
+   "seed": 1249452406,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -1776.6,
+    -584.87
+   ],
+   "b": [
+    -1782.18,
+    -582.56
+   ],
+   "building": "w116643596.0",
+   "category": "health",
+   "id": "w116643596.0/6/0",
+   "kind": "filler",
+   "seed": 3099357100,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1782.18,
+    -582.56
+   ],
+   "b": [
+    -1787.76,
+    -580.26
+   ],
+   "building": "w116643596.0",
+   "category": "health",
+   "id": "w116643596.0/6/1",
+   "kind": "filler",
+   "seed": 2206631675,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1787.76,
+    -580.26
+   ],
+   "b": [
+    -1785.48,
+    -571.93
+   ],
+   "building": "w116643596.0",
+   "category": "health",
+   "id": "w116643596.0/7/0",
+   "kind": "filler",
+   "seed": 310012591,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1785.48,
+    -571.93
+   ],
+   "b": [
+    -1783.19,
+    -563.6
+   ],
+   "building": "w116643596.0",
+   "category": "health",
+   "id": "w116643596.0/7/1",
+   "kind": "mapped",
+   "seed": 2236944852,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -2281.39,
+    -806.85
+   ],
+   "b": [
+    -2278.0,
+    -798.93
+   ],
+   "building": "w118945981.0",
+   "category": "health",
+   "id": "w118945981.0/21/1",
+   "kind": "mapped",
+   "seed": 2987272276,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2305.77,
+    -863.53
+   ],
+   "b": [
+    -2303.0,
+    -856.36
+   ],
+   "building": "w118947184.0",
+   "category": "bar",
+   "id": "w118947184.0/4/0",
+   "kind": "mapped",
+   "seed": 3050682161,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2303.0,
+    -856.36
+   ],
+   "b": [
+    -2300.23,
+    -849.18
+   ],
+   "building": "w118947184.0",
+   "category": "bar",
+   "id": "w118947184.0/4/1",
+   "kind": "filler",
+   "seed": 711159621,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -1964.71,
+    -709.58
+   ],
+   "b": [
+    -1958.46,
+    -710.0
+   ],
+   "building": "w1245392339.0",
+   "category": "grocery",
+   "id": "w1245392339.0/4/0",
+   "kind": "mapped",
+   "seed": 3135255909,
+   "street": "Rue Wellington"
+  },
+  {
+   "a": [
+    -1955.88,
+    -768.29
+   ],
+   "b": [
+    -1956.28,
+    -776.35
+   ],
+   "building": "w1245392339.0",
+   "category": "restaurant",
+   "id": "w1245392339.0/7/6",
+   "kind": "mapped",
+   "seed": 24691060,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -2955.14,
+    1435.97
+   ],
+   "b": [
+    -2947.29,
+    1432.9
+   ],
+   "building": "w1298616535.0",
+   "category": "convenience",
+   "id": "w1298616535.0/3/0",
+   "kind": "mapped",
+   "seed": 2913417751,
+   "street": "Lyndale Avenue"
+  },
+  {
+   "a": [
+    -1909.7,
+    1431.92
+   ],
+   "b": [
+    -1903.59,
+    1429.29
+   ],
+   "building": "w142780211.0",
+   "category": "auto",
+   "id": "w142780211.0/3/0",
+   "kind": "filler",
+   "seed": 522888636,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1903.59,
+    1429.29
+   ],
+   "b": [
+    -1897.49,
+    1426.66
+   ],
+   "building": "w142780211.0",
+   "category": "auto",
+   "id": "w142780211.0/3/1",
+   "kind": "mapped",
+   "seed": 4171399284,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1897.49,
+    1426.66
+   ],
+   "b": [
+    -1891.38,
+    1424.03
+   ],
+   "building": "w142780211.0",
+   "category": "auto",
+   "id": "w142780211.0/3/2",
+   "kind": "filler",
+   "seed": 1387585708,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1891.38,
+    1424.03
+   ],
+   "b": [
+    -1893.28,
+    1417.56
+   ],
+   "building": "w142780211.0",
+   "category": "auto",
+   "id": "w142780211.0/4/0",
+   "kind": "filler",
+   "seed": 863321706,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -3300.08,
+    -393.79
+   ],
+   "b": [
+    -3299.06,
+    -386.13
+   ],
+   "building": "w162115449.0",
+   "category": "hair_beauty",
+   "id": "w162115449.0/9/0",
+   "kind": "filler",
+   "seed": 162036544,
+   "street": "Rue Viger"
+  },
+  {
+   "a": [
+    -3299.06,
+    -386.13
+   ],
+   "b": [
+    -3298.03,
+    -378.48
+   ],
+   "building": "w162115449.0",
+   "category": "fast_food",
+   "id": "w162115449.0/9/1",
+   "kind": "filler",
+   "seed": 3243355579,
+   "street": "Rue Viger"
+  },
+  {
+   "a": [
+    -3298.03,
+    -378.48
+   ],
+   "b": [
+    -3288.25,
+    -379.79
+   ],
+   "building": "w162115449.0",
+   "category": "convenience",
+   "id": "w162115449.0/10/0",
+   "kind": "mapped",
+   "seed": 3732527965,
+   "street": "Boulevard Alexandre-Taché"
+  },
+  {
+   "a": [
+    -2910.49,
+    1685.17
+   ],
+   "b": [
+    -2917.74,
+    1689.0
+   ],
+   "building": "w168374549.0",
+   "category": "auto",
+   "id": "w168374549.0/5/0",
+   "kind": "vacant",
+   "seed": 1203459030,
+   "street": "Scott Street"
+  },
+  {
+   "a": [
+    -1909.41,
+    1482.27
+   ],
+   "b": [
+    -1912.77,
+    1474.09
+   ],
+   "building": "w171964060.0",
+   "category": "books_gifts",
+   "chain": "Q3033947",
+   "id": "w171964060.0/5/1",
+   "kind": "mapped",
+   "seed": 4116364423,
+   "street": "Breezehill Avenue North"
+  },
+  {
+   "a": [
+    -2237.91,
+    1656.03
+   ],
+   "b": [
+    -2241.7,
+    1661.56
+   ],
+   "building": "w174769989.0",
+   "category": "bar",
+   "id": "w174769989.0/0/0",
+   "kind": "mapped",
+   "seed": 118761316,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2241.7,
+    1661.56
+   ],
+   "b": [
+    -2245.49,
+    1667.1
+   ],
+   "building": "w174769989.0",
+   "category": "hair_beauty",
+   "id": "w174769989.0/0/1",
+   "kind": "mapped",
+   "seed": 327008541,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2245.49,
+    1667.1
+   ],
+   "b": [
+    -2249.28,
+    1672.64
+   ],
+   "building": "w174769989.0",
+   "category": "bar",
+   "id": "w174769989.0/0/2",
+   "kind": "mapped",
+   "seed": 3121376278,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2249.28,
+    1672.64
+   ],
+   "b": [
+    -2253.06,
+    1678.18
+   ],
+   "building": "w174769989.0",
+   "category": "liquor",
+   "id": "w174769989.0/0/3",
+   "kind": "mapped",
+   "seed": 1658569370,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2253.06,
+    1678.18
+   ],
+   "b": [
+    -2257.28,
+    1685.88
+   ],
+   "building": "w174769989.0",
+   "category": "bar",
+   "id": "w174769989.0/1/0",
+   "kind": "mapped",
+   "seed": 2069907859,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2261.49,
+    1693.58
+   ],
+   "b": [
+    -2258.08,
+    1699.47
+   ],
+   "building": "w174769989.0",
+   "category": "cafe",
+   "chain": "Q4966509",
+   "id": "w174769989.0/2/0",
+   "kind": "mapped",
+   "seed": 504034823,
+   "street": "Fairmont Avenue"
+  },
+  {
+   "a": [
+    -2258.08,
+    1699.47
+   ],
+   "b": [
+    -2254.67,
+    1705.36
+   ],
+   "building": "w174769989.0",
+   "category": "cafe",
+   "id": "w174769989.0/2/1",
+   "kind": "filler",
+   "seed": 3259117923,
+   "street": "Fairmont Avenue"
+  },
+  {
+   "a": [
+    -2254.67,
+    1705.36
+   ],
+   "b": [
+    -2251.26,
+    1711.25
+   ],
+   "building": "w174769989.0",
+   "category": "hair_beauty",
+   "id": "w174769989.0/2/2",
+   "kind": "filler",
+   "seed": 3313466911,
+   "street": "Fairmont Avenue"
+  },
+  {
+   "a": [
+    -2214.53,
+    1590.34
+   ],
+   "b": [
+    -2211.51,
+    1585.92
+   ],
+   "building": "w174770068.0",
+   "category": "cafe",
+   "id": "w174770068.0/2/0",
+   "kind": "mapped",
+   "seed": 3254029012,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2192.39,
+    1556.88
+   ],
+   "b": [
+    -2198.63,
+    1552.65
+   ],
+   "building": "w174770117.0",
+   "category": "liquor",
+   "chain": "Q845263",
+   "id": "w174770117.0/0/0",
+   "kind": "mapped",
+   "seed": 3678273701,
+   "street": "Garland Street"
+  },
+  {
+   "a": [
+    -1967.33,
+    1477.53
+   ],
+   "b": [
+    -1974.27,
+    1480.51
+   ],
+   "building": "w174770956.0",
+   "category": "hair_beauty",
+   "id": "w174770956.0/2/0",
+   "kind": "mapped",
+   "seed": 2197861271,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1974.27,
+    1480.51
+   ],
+   "b": [
+    -1981.21,
+    1483.49
+   ],
+   "building": "w174770956.0",
+   "category": "hair_beauty",
+   "id": "w174770956.0/2/1",
+   "kind": "filler",
+   "seed": 2521460884,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1981.21,
+    1483.49
+   ],
+   "b": [
+    -1988.16,
+    1486.47
+   ],
+   "building": "w174770956.0",
+   "category": "hair_beauty",
+   "id": "w174770956.0/2/2",
+   "kind": "filler",
+   "seed": 3828256097,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1988.16,
+    1486.47
+   ],
+   "b": [
+    -1995.1,
+    1489.45
+   ],
+   "building": "w174770956.0",
+   "category": "hair_beauty",
+   "id": "w174770956.0/2/3",
+   "kind": "filler",
+   "seed": 3437031638,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1995.1,
+    1489.45
+   ],
+   "b": [
+    -1991.87,
+    1496.91
+   ],
+   "building": "w174770956.0",
+   "category": "restaurant",
+   "id": "w174770956.0/3/0",
+   "kind": "mapped",
+   "seed": 3710343551,
+   "street": "Bayswater Avenue"
+  },
+  {
+   "a": [
+    -2955.53,
+    -1310.66
+   ],
+   "b": [
+    -2948.41,
+    -1307.24
+   ],
+   "building": "w215631343.0",
+   "category": "restaurant",
+   "id": "w215631343.0/1/0",
+   "kind": "mapped",
+   "seed": 1979906892,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2241.72,
+    1594.43
+   ],
+   "b": [
+    -2236.89,
+    1587.7
+   ],
+   "building": "w231835267.0",
+   "category": "fast_food",
+   "id": "w231835267.0/6/0",
+   "kind": "mapped",
+   "seed": 1143137989,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2209.52,
+    1582.05
+   ],
+   "b": [
+    -2204.39,
+    1574.51
+   ],
+   "building": "w236482688.0",
+   "category": "books_gifts",
+   "id": "w236482688.0/3/0",
+   "kind": "mapped",
+   "seed": 1014233014,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2082.17,
+    1524.29
+   ],
+   "b": [
+    -2087.94,
+    1526.64
+   ],
+   "building": "w236482695.0",
+   "category": "books_gifts",
+   "id": "w236482695.0/1/0",
+   "kind": "mapped",
+   "seed": 3241863513,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2087.94,
+    1526.64
+   ],
+   "b": [
+    -2093.71,
+    1529.0
+   ],
+   "building": "w236482695.0",
+   "category": "books_gifts",
+   "id": "w236482695.0/1/1",
+   "kind": "filler",
+   "seed": 4273220827,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2276.43,
+    1678.97
+   ],
+   "b": [
+    -2271.68,
+    1671.51
+   ],
+   "building": "w236799226.0",
+   "category": "convenience",
+   "chain": "Q3268010",
+   "id": "w236799226.0/2/0",
+   "kind": "mapped",
+   "seed": 2020124127,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2242.6,
+    1619.15
+   ],
+   "b": [
+    -2240.01,
+    1615.1
+   ],
+   "building": "w236799448.0",
+   "category": "fast_food",
+   "id": "w236799448.0/0/0",
+   "kind": "mapped",
+   "seed": 995008381,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2171.94,
+    1562.39
+   ],
+   "b": [
+    -2174.94,
+    1566.85
+   ],
+   "building": "w236799449.0",
+   "category": "home",
+   "id": "w236799449.0/7/0",
+   "kind": "mapped",
+   "seed": 1077389052,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2174.94,
+    1566.85
+   ],
+   "b": [
+    -2177.94,
+    1571.3
+   ],
+   "building": "w236799449.0",
+   "category": "books_gifts",
+   "id": "w236799449.0/7/1",
+   "kind": "mapped",
+   "seed": 3778261668,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2177.94,
+    1571.3
+   ],
+   "b": [
+    -2180.94,
+    1575.76
+   ],
+   "building": "w236799449.0",
+   "category": "cafe",
+   "id": "w236799449.0/7/2",
+   "kind": "mapped",
+   "seed": 3276510715,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2180.94,
+    1575.76
+   ],
+   "b": [
+    -2183.94,
+    1580.21
+   ],
+   "building": "w236799449.0",
+   "category": "fast_food",
+   "id": "w236799449.0/7/3",
+   "kind": "mapped",
+   "seed": 2170806993,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2183.94,
+    1580.21
+   ],
+   "b": [
+    -2186.94,
+    1584.66
+   ],
+   "building": "w236799449.0",
+   "category": "hair_beauty",
+   "id": "w236799449.0/7/4",
+   "kind": "mapped",
+   "seed": 3174318136,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2186.94,
+    1584.66
+   ],
+   "b": [
+    -2189.94,
+    1589.12
+   ],
+   "building": "w236799449.0",
+   "category": "bakery",
+   "id": "w236799449.0/7/5",
+   "kind": "mapped",
+   "seed": 2920160898,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2180.32,
+    1602.75
+   ],
+   "b": [
+    -2178.61,
+    1606.69
+   ],
+   "building": "w236799450.0",
+   "category": "bar",
+   "id": "w236799450.0/16/0",
+   "kind": "mapped",
+   "seed": 532896320,
+   "street": "Irving Avenue"
+  },
+  {
+   "a": [
+    -2118.43,
+    1539.32
+   ],
+   "b": [
+    -2126.09,
+    1542.47
+   ],
+   "building": "w236799451.0",
+   "category": "shop",
+   "id": "w236799451.0/9/0",
+   "kind": "vacant",
+   "seed": 1139173304,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2126.09,
+    1542.47
+   ],
+   "b": [
+    -2133.75,
+    1545.63
+   ],
+   "building": "w236799451.0",
+   "category": "hair_beauty",
+   "id": "w236799451.0/9/1",
+   "kind": "mapped",
+   "seed": 465789965,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2845.23,
+    1646.62
+   ],
+   "b": [
+    -2852.0,
+    1649.77
+   ],
+   "building": "w238117483.0",
+   "category": "convenience",
+   "chain": "Q123410085",
+   "id": "w238117483.0/1/1",
+   "kind": "mapped",
+   "seed": 2048445013,
+   "street": "Scott Street"
+  },
+  {
+   "a": [
+    -2779.78,
+    1616.72
+   ],
+   "b": [
+    -2776.96,
+    1623.27
+   ],
+   "building": "w238117646.0",
+   "category": "auto",
+   "id": "w238117646.0/2/0",
+   "kind": "mapped",
+   "seed": 2827054390,
+   "street": "Pinehurst Avenue"
+  },
+  {
+   "a": [
+    -2776.96,
+    1623.27
+   ],
+   "b": [
+    -2774.15,
+    1629.82
+   ],
+   "building": "w238117646.0",
+   "category": "auto",
+   "id": "w238117646.0/2/1",
+   "kind": "mapped",
+   "seed": 2296948900,
+   "street": "Pinehurst Avenue"
+  },
+  {
+   "a": [
+    -2894.41,
+    1765.33
+   ],
+   "b": [
+    -2888.02,
+    1762.71
+   ],
+   "building": "w238121074.0",
+   "category": "sports_bikes",
+   "id": "w238121074.0/3/0",
+   "kind": "mapped",
+   "seed": 184563242,
+   "street": "Bullman Street"
+  },
+  {
+   "a": [
+    -2970.99,
+    1733.04
+   ],
+   "b": [
+    -2977.95,
+    1735.76
+   ],
+   "building": "w238121191.0",
+   "category": "liquor",
+   "chain": "Q16243674",
+   "id": "w238121191.0/3/0",
+   "kind": "mapped",
+   "seed": 2009897704,
+   "street": "Scott Street"
+  },
+  {
+   "a": [
+    -3015.7,
+    -646.69
+   ],
+   "b": [
+    -3015.51,
+    -653.88
+   ],
+   "building": "w239060118.0",
+   "category": "restaurant",
+   "id": "w239060118.0/0/0",
+   "kind": "mapped",
+   "seed": 331438205,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3017.91,
+    -632.73
+   ],
+   "b": [
+    -3017.49,
+    -643.16
+   ],
+   "building": "w239060119.0",
+   "category": "services",
+   "id": "w239060119.0/0/0",
+   "kind": "mapped",
+   "seed": 787974507,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3017.24,
+    -615.66
+   ],
+   "b": [
+    -3016.62,
+    -625.77
+   ],
+   "building": "w239060120.0",
+   "category": "services",
+   "id": "w239060120.0/1/0",
+   "kind": "filler",
+   "seed": 567600375,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -1931.17,
+    -688.6
+   ],
+   "b": [
+    -1930.75,
+    -680.7
+   ],
+   "building": "w264392480.0",
+   "category": "convenience",
+   "id": "w264392480.0/5/0",
+   "kind": "mapped",
+   "seed": 1646721782,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1930.75,
+    -680.7
+   ],
+   "b": [
+    -1930.33,
+    -672.8
+   ],
+   "building": "w264392480.0",
+   "category": "health",
+   "id": "w264392480.0/5/1",
+   "kind": "filler",
+   "seed": 3897415436,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1930.33,
+    -672.8
+   ],
+   "b": [
+    -1929.91,
+    -664.89
+   ],
+   "building": "w264392480.0",
+   "category": "health",
+   "id": "w264392480.0/5/2",
+   "kind": "mapped",
+   "seed": 707600579,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1929.91,
+    -664.89
+   ],
+   "b": [
+    -1929.48,
+    -656.99
+   ],
+   "building": "w264392480.0",
+   "category": "health",
+   "id": "w264392480.0/5/3",
+   "kind": "filler",
+   "seed": 1489050360,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1929.48,
+    -656.99
+   ],
+   "b": [
+    -1929.06,
+    -649.09
+   ],
+   "building": "w264392480.0",
+   "category": "cafe",
+   "id": "w264392480.0/5/4",
+   "kind": "filler",
+   "seed": 1612492266,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1929.06,
+    -649.09
+   ],
+   "b": [
+    -1928.64,
+    -641.19
+   ],
+   "building": "w264392480.0",
+   "category": "cafe",
+   "chain": "Q862180",
+   "id": "w264392480.0/5/5",
+   "kind": "mapped",
+   "seed": 2891145519,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1925.68,
+    -585.88
+   ],
+   "b": [
+    -1918.12,
+    -586.3
+   ],
+   "building": "w264392480.0",
+   "category": "books_gifts",
+   "id": "w264392480.0/6/0",
+   "kind": "mapped",
+   "seed": 3836671617,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -1880.31,
+    -588.42
+   ],
+   "b": [
+    -1880.71,
+    -595.92
+   ],
+   "building": "w264392480.0",
+   "category": "fast_food",
+   "id": "w264392480.0/7/0",
+   "kind": "mapped",
+   "seed": 158894857,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -2624.19,
+    1519.94
+   ],
+   "b": [
+    -2630.84,
+    1523.51
+   ],
+   "building": "w266483015.0",
+   "category": "bar",
+   "id": "w266483015.0/1/0",
+   "kind": "mapped",
+   "seed": 2642993901,
+   "street": "Scott Street"
+  },
+  {
+   "a": [
+    -2637.49,
+    1527.07
+   ],
+   "b": [
+    -2644.14,
+    1530.64
+   ],
+   "building": "w266483015.0",
+   "category": "hair_beauty",
+   "id": "w266483015.0/1/2",
+   "kind": "mapped",
+   "seed": 2128910165,
+   "street": "Scott Street"
+  },
+  {
+   "a": [
+    -2657.44,
+    1537.78
+   ],
+   "b": [
+    -2664.09,
+    1541.34
+   ],
+   "building": "w266483015.0",
+   "category": "sports_bikes",
+   "id": "w266483015.0/1/5",
+   "kind": "mapped",
+   "seed": 1107637860,
+   "street": "Scott Street"
+  },
+  {
+   "a": [
+    -2607.07,
+    1718.93
+   ],
+   "b": [
+    -2617.65,
+    1723.32
+   ],
+   "building": "w295393026.0",
+   "category": "fast_food",
+   "id": "w295393026.0/5/0",
+   "kind": "mapped",
+   "seed": 2671614547,
+   "street": "Ladouceur Street"
+  },
+  {
+   "a": [
+    -1813.11,
+    -542.49
+   ],
+   "b": [
+    -1805.69,
+    -542.5
+   ],
+   "building": "w295546825.0",
+   "category": "shop",
+   "id": "w295546825.0/2/0",
+   "kind": "filler",
+   "seed": 522848528,
+   "street": "Rue Laurier"
+  },
+  {
+   "a": [
+    -1807.28,
+    -572.5
+   ],
+   "b": [
+    -1816.97,
+    -571.76
+   ],
+   "building": "w295546825.0",
+   "category": "restaurant",
+   "id": "w295546825.0/5/0",
+   "kind": "mapped",
+   "seed": 1096135807,
+   "street": "Promenade du Portage"
+  },
+  {
+   "a": [
+    -3191.64,
+    1429.23
+   ],
+   "b": [
+    -3188.76,
+    1436.3
+   ],
+   "building": "w300112926.0",
+   "category": "cafe",
+   "id": "w300112926.0/28/2",
+   "kind": "mapped",
+   "seed": 251522038,
+   "street": "Tunney's Pasture Driveway"
+  },
+  {
+   "a": [
+    -3185.87,
+    1443.36
+   ],
+   "b": [
+    -3182.99,
+    1450.42
+   ],
+   "building": "w300112926.0",
+   "category": "cafe",
+   "chain": "Q37158",
+   "id": "w300112926.0/28/4",
+   "kind": "mapped",
+   "seed": 467927606,
+   "street": "Tunney's Pasture Driveway"
+  },
+  {
+   "a": [
+    -2589.58,
+    -993.03
+   ],
+   "b": [
+    -2585.98,
+    -986.32
+   ],
+   "building": "w302181481.0",
+   "category": "books_gifts",
+   "id": "w302181481.0/2/2",
+   "kind": "mapped",
+   "seed": 2024083520,
+   "street": "Rue Hanson"
+  },
+  {
+   "a": [
+    -2879.64,
+    -1466.45
+   ],
+   "b": [
+    -2879.85,
+    -1458.15
+   ],
+   "building": "w313344406.0",
+   "category": "auto",
+   "id": "w313344406.0/3/4",
+   "kind": "mapped",
+   "seed": 1382154176,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2874.68,
+    -1535.04
+   ],
+   "b": [
+    -2874.52,
+    -1524.92
+   ],
+   "building": "w313344441.0",
+   "category": "convenience",
+   "id": "w313344441.0/4/0",
+   "kind": "mapped",
+   "seed": 1202734479,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2952.05,
+    -1733.48
+   ],
+   "b": [
+    -2952.35,
+    -1726.57
+   ],
+   "building": "w313345365.0",
+   "category": "health",
+   "id": "w313345365.0/5/3",
+   "kind": "mapped",
+   "seed": 708868678,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -1793.8,
+    -628.44
+   ],
+   "b": [
+    -1793.56,
+    -621.56
+   ],
+   "building": "w314036100.0",
+   "category": "bank",
+   "id": "w314036100.0/4/0",
+   "kind": "filler",
+   "seed": 3898852709,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1793.56,
+    -621.56
+   ],
+   "b": [
+    -1793.31,
+    -614.69
+   ],
+   "building": "w314036100.0",
+   "category": "bank",
+   "id": "w314036100.0/4/1",
+   "kind": "filler",
+   "seed": 1097949747,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1793.31,
+    -614.69
+   ],
+   "b": [
+    -1793.07,
+    -607.81
+   ],
+   "building": "w314036100.0",
+   "category": "bank",
+   "id": "w314036100.0/4/2",
+   "kind": "filler",
+   "seed": 4061573966,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1793.07,
+    -607.81
+   ],
+   "b": [
+    -1792.82,
+    -600.93
+   ],
+   "building": "w314036100.0",
+   "category": "bank",
+   "chain": "Q2933350",
+   "id": "w314036100.0/4/3",
+   "kind": "mapped",
+   "seed": 3116989333,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1777.75,
+    -666.68
+   ],
+   "b": [
+    -1777.4,
+    -657.34
+   ],
+   "building": "w314036101.0",
+   "category": "bank",
+   "id": "w314036101.0/4/0",
+   "kind": "filler",
+   "seed": 706101344,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1777.4,
+    -657.34
+   ],
+   "b": [
+    -1777.04,
+    -647.99
+   ],
+   "building": "w314036101.0",
+   "category": "bank",
+   "id": "w314036101.0/4/1",
+   "kind": "filler",
+   "seed": 1751285081,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -2062.73,
+    1427.71
+   ],
+   "b": [
+    -2066.61,
+    1433.29
+   ],
+   "building": "w314215425.0",
+   "category": "auto",
+   "id": "w314215425.0/0/0",
+   "kind": "mapped",
+   "seed": 3078620050,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2245.17,
+    1713.51
+   ],
+   "b": [
+    -2249.99,
+    1715.31
+   ],
+   "building": "w314215935.0",
+   "category": "hair_beauty",
+   "id": "w314215935.0/5/0",
+   "kind": "mapped",
+   "seed": 3154533563,
+   "street": "Fairmont Avenue"
+  },
+  {
+   "a": [
+    -2021.27,
+    1499.75
+   ],
+   "b": [
+    -2028.83,
+    1502.9
+   ],
+   "building": "w314216020.0",
+   "category": "cafe",
+   "id": "w314216020.0/1/0",
+   "kind": "mapped",
+   "seed": 2683194989,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2263.13,
+    1654.79
+   ],
+   "b": [
+    -2259.45,
+    1649.44
+   ],
+   "building": "w314216075.0",
+   "category": "fast_food",
+   "id": "w314216075.0/0/0",
+   "kind": "mapped",
+   "seed": 2414115418,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2264.33,
+    1662.79
+   ],
+   "b": [
+    -2260.38,
+    1657.09
+   ],
+   "building": "w314798722.0",
+   "category": "restaurant",
+   "id": "w314798722.0/0/0",
+   "kind": "mapped",
+   "seed": 3960108631,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -3020.51,
+    -582.87
+   ],
+   "b": [
+    -3019.78,
+    -593.23
+   ],
+   "building": "w353278631.0",
+   "category": "grocery",
+   "id": "w353278631.0/0/0",
+   "kind": "mapped",
+   "seed": 2690864972,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3049.9,
+    -537.32
+   ],
+   "b": [
+    -3042.49,
+    -536.89
+   ],
+   "building": "w353278633.0",
+   "category": "auto",
+   "id": "w353278633.0/3/0",
+   "kind": "mapped",
+   "seed": 1940416409,
+   "street": "Rue René-Roger"
+  },
+  {
+   "a": [
+    -3023.07,
+    -506.83
+   ],
+   "b": [
+    -3022.83,
+    -515.13
+   ],
+   "building": "w353278659.0",
+   "category": "restaurant",
+   "id": "w353278659.0/2/1",
+   "kind": "mapped",
+   "seed": 1074539739,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3013.87,
+    -726.21
+   ],
+   "b": [
+    -3013.64,
+    -731.84
+   ],
+   "building": "w353278678.0",
+   "category": "hair_beauty",
+   "id": "w353278678.0/0/0",
+   "kind": "mapped",
+   "seed": 2449610266,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3006.35,
+    -903.4
+   ],
+   "b": [
+    -3013.65,
+    -903.77
+   ],
+   "building": "w353283939.0",
+   "category": "cafe",
+   "id": "w353283939.0/5/0",
+   "kind": "filler",
+   "seed": 1113813645,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3013.65,
+    -903.77
+   ],
+   "b": [
+    -3020.96,
+    -904.13
+   ],
+   "building": "w353283939.0",
+   "category": "cafe",
+   "id": "w353283939.0/5/1",
+   "kind": "mapped",
+   "seed": 4181660130,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2858.85,
+    1666.6
+   ],
+   "b": [
+    -2856.23,
+    1672.72
+   ],
+   "building": "w380698093.0",
+   "category": "hair_beauty",
+   "id": "w380698093.0/2/0",
+   "kind": "mapped",
+   "seed": 1672684222,
+   "street": "Parkdale Avenue"
+  },
+  {
+   "a": [
+    -2302.15,
+    1482.67
+   ],
+   "b": [
+    -2306.99,
+    1489.63
+   ],
+   "building": "w384129129.0",
+   "category": "shop",
+   "id": "w384129129.0/10/0",
+   "kind": "vacant",
+   "seed": 1754034689,
+   "street": "Ladouceur Street"
+  },
+  {
+   "a": [
+    -2082.41,
+    1502.51
+   ],
+   "b": [
+    -2072.44,
+    1498.22
+   ],
+   "building": "w384131239.0",
+   "category": "sports_bikes",
+   "id": "w384131239.0/0/0",
+   "kind": "mapped",
+   "seed": 265108511,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2260.46,
+    1549.93
+   ],
+   "b": [
+    -2264.78,
+    1556.34
+   ],
+   "building": "w384131240.0",
+   "category": "shop",
+   "id": "w384131240.0/0/1",
+   "kind": "vacant",
+   "seed": 3315462553,
+   "street": "Armstrong Street"
+  },
+  {
+   "a": [
+    -2096.39,
+    1498.66
+   ],
+   "b": [
+    -2086.69,
+    1494.61
+   ],
+   "building": "w384131242.0",
+   "category": "auto",
+   "id": "w384131242.0/3/0",
+   "kind": "mapped",
+   "seed": 3156356862,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2809.08,
+    1421.98
+   ],
+   "b": [
+    -2811.98,
+    1414.71
+   ],
+   "building": "w384131656.0",
+   "category": "home",
+   "id": "w384131656.0/2/0",
+   "kind": "mapped",
+   "seed": 2907604218,
+   "street": "Hinchey Avenue"
+  },
+  {
+   "a": [
+    -2817.79,
+    1400.16
+   ],
+   "b": [
+    -2823.78,
+    1402.53
+   ],
+   "building": "w384131656.0",
+   "category": "convenience",
+   "id": "w384131656.0/3/0",
+   "kind": "mapped",
+   "seed": 2181342908,
+   "street": "Lyndale Avenue"
+  },
+  {
+   "a": [
+    -2823.78,
+    1402.53
+   ],
+   "b": [
+    -2829.78,
+    1404.9
+   ],
+   "building": "w384131656.0",
+   "category": "hair_beauty",
+   "id": "w384131656.0/3/1",
+   "kind": "mapped",
+   "seed": 194985219,
+   "street": "Lyndale Avenue"
+  },
+  {
+   "a": [
+    -2876.04,
+    1288.19
+   ],
+   "b": [
+    -2877.72,
+    1284.04
+   ],
+   "building": "w384132303.0",
+   "category": "auto",
+   "id": "w384132303.0/2/0",
+   "kind": "mapped",
+   "seed": 1835897689,
+   "street": "Hinchey Avenue"
+  },
+  {
+   "a": [
+    -2764.22,
+    1462.24
+   ],
+   "b": [
+    -2761.58,
+    1468.67
+   ],
+   "building": "w385059259.0",
+   "category": "auto",
+   "id": "w385059259.0/4/0",
+   "kind": "mapped",
+   "seed": 2340531683,
+   "street": "Hinchey Avenue"
+  },
+  {
+   "a": [
+    -2999.5,
+    1156.26
+   ],
+   "b": [
+    -3002.57,
+    1148.96
+   ],
+   "building": "w385064069.0",
+   "category": "convenience",
+   "id": "w385064069.0/2/0",
+   "kind": "mapped",
+   "seed": 319342629,
+   "street": "Forward Avenue"
+  },
+  {
+   "a": [
+    -2787.99,
+    1388.05
+   ],
+   "b": [
+    -2796.01,
+    1391.12
+   ],
+   "building": "w385064079.0",
+   "category": "restaurant",
+   "id": "w385064079.0/5/1",
+   "kind": "mapped",
+   "seed": 2249540946,
+   "street": "Lyndale Avenue"
+  },
+  {
+   "a": [
+    -2796.01,
+    1391.12
+   ],
+   "b": [
+    -2804.02,
+    1394.18
+   ],
+   "building": "w385064079.0",
+   "category": "restaurant",
+   "id": "w385064079.0/5/2",
+   "kind": "filler",
+   "seed": 84237101,
+   "street": "Lyndale Avenue"
+  },
+  {
+   "a": [
+    -1830.18,
+    -712.48
+   ],
+   "b": [
+    -1823.18,
+    -712.61
+   ],
+   "building": "w385159736.0",
+   "category": "hair_beauty",
+   "id": "w385159736.0/3/0",
+   "kind": "mapped",
+   "seed": 2555440968,
+   "street": "Rue Wellington"
+  },
+  {
+   "a": [
+    -1875.22,
+    -754.96
+   ],
+   "b": [
+    -1874.78,
+    -745.84
+   ],
+   "building": "w385159794.0",
+   "category": "hair_beauty",
+   "id": "w385159794.0/1/0",
+   "kind": "mapped",
+   "seed": 853938894,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1919.58,
+    -768.34
+   ],
+   "b": [
+    -1925.0,
+    -768.13
+   ],
+   "building": "w385159819.0",
+   "category": "restaurant",
+   "id": "w385159819.0/0/0",
+   "kind": "filler",
+   "seed": 2386963125,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -1937.18,
+    -767.68
+   ],
+   "b": [
+    -1936.88,
+    -759.37
+   ],
+   "building": "w385159819.0",
+   "category": "shop",
+   "id": "w385159819.0/3/0",
+   "kind": "vacant",
+   "seed": 2881631113,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1953.94,
+    -817.47
+   ],
+   "b": [
+    -1954.22,
+    -824.75
+   ],
+   "building": "w385159839.0",
+   "category": "grocery",
+   "id": "w385159839.0/0/0",
+   "kind": "mapped",
+   "seed": 960500506,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -2030.03,
+    -845.7
+   ],
+   "b": [
+    -2037.21,
+    -845.28
+   ],
+   "building": "w385159857.0",
+   "category": "convenience",
+   "id": "w385159857.0/6/0",
+   "kind": "filler",
+   "seed": 2192262328,
+   "street": "Rue de l'Hôtel-de-Ville"
+  },
+  {
+   "a": [
+    -2037.21,
+    -845.28
+   ],
+   "b": [
+    -2044.4,
+    -844.86
+   ],
+   "building": "w385159857.0",
+   "category": "clothes",
+   "id": "w385159857.0/6/1",
+   "kind": "filler",
+   "seed": 1018562898,
+   "street": "Rue de l'Hôtel-de-Ville"
+  },
+  {
+   "a": [
+    -2044.4,
+    -844.86
+   ],
+   "b": [
+    -2051.59,
+    -844.45
+   ],
+   "building": "w385159857.0",
+   "category": "restaurant",
+   "id": "w385159857.0/6/2",
+   "kind": "filler",
+   "seed": 2422659940,
+   "street": "Rue de l'Hôtel-de-Ville"
+  },
+  {
+   "a": [
+    -2051.59,
+    -844.45
+   ],
+   "b": [
+    -2051.13,
+    -836.71
+   ],
+   "building": "w385159857.0",
+   "category": "auto",
+   "id": "w385159857.0/7/0",
+   "kind": "filler",
+   "seed": 1262741849,
+   "street": "Rue Saint-Rédempteur"
+  },
+  {
+   "a": [
+    -2051.13,
+    -836.71
+   ],
+   "b": [
+    -2050.68,
+    -828.98
+   ],
+   "building": "w385159857.0",
+   "category": "auto",
+   "id": "w385159857.0/7/1",
+   "kind": "mapped",
+   "seed": 649389248,
+   "street": "Rue Saint-Rédempteur"
+  },
+  {
+   "a": [
+    -2050.68,
+    -828.98
+   ],
+   "b": [
+    -2050.23,
+    -821.25
+   ],
+   "building": "w385159857.0",
+   "category": "auto",
+   "id": "w385159857.0/7/2",
+   "kind": "filler",
+   "seed": 1739567225,
+   "street": "Rue Saint-Rédempteur"
+  },
+  {
+   "a": [
+    -1953.54,
+    -795.13
+   ],
+   "b": [
+    -1953.85,
+    -804.76
+   ],
+   "building": "w385159859.0",
+   "category": "cafe",
+   "id": "w385159859.0/0/0",
+   "kind": "mapped",
+   "seed": 2476202047,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1968.56,
+    -794.65
+   ],
+   "b": [
+    -1961.05,
+    -794.89
+   ],
+   "building": "w385159859.0",
+   "category": "clothes",
+   "id": "w385159859.0/3/0",
+   "kind": "filler",
+   "seed": 3686841140,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -1961.05,
+    -794.89
+   ],
+   "b": [
+    -1953.54,
+    -795.13
+   ],
+   "building": "w385159859.0",
+   "category": "clothes",
+   "id": "w385159859.0/3/1",
+   "kind": "filler",
+   "seed": 1552435447,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -1890.7,
+    -775.68
+   ],
+   "b": [
+    -1891.0,
+    -782.07
+   ],
+   "building": "w385159864.0",
+   "category": "restaurant",
+   "id": "w385159864.0/2/1",
+   "kind": "mapped",
+   "seed": 2788548885,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1955.13,
+    -850.96
+   ],
+   "b": [
+    -1963.75,
+    -850.68
+   ],
+   "building": "w385159865.0",
+   "category": "hair_beauty",
+   "id": "w385159865.0/0/0",
+   "kind": "mapped",
+   "seed": 849699526,
+   "street": "Rue de l'Hôtel-de-Ville"
+  },
+  {
+   "a": [
+    -1963.75,
+    -850.68
+   ],
+   "b": [
+    -1972.37,
+    -850.4
+   ],
+   "building": "w385159865.0",
+   "category": "hair_beauty",
+   "id": "w385159865.0/0/1",
+   "kind": "filler",
+   "seed": 4293640493,
+   "street": "Rue de l'Hôtel-de-Ville"
+  },
+  {
+   "a": [
+    -1972.37,
+    -850.4
+   ],
+   "b": [
+    -1980.99,
+    -850.12
+   ],
+   "building": "w385159865.0",
+   "category": "hair_beauty",
+   "id": "w385159865.0/0/2",
+   "kind": "filler",
+   "seed": 1920955145,
+   "street": "Rue de l'Hôtel-de-Ville"
+  },
+  {
+   "a": [
+    -1972.35,
+    -828.23
+   ],
+   "b": [
+    -1963.37,
+    -828.52
+   ],
+   "building": "w385159865.0",
+   "category": "grocery",
+   "id": "w385159865.0/4/0",
+   "kind": "filler",
+   "seed": 2200063406,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1963.37,
+    -828.52
+   ],
+   "b": [
+    -1954.4,
+    -828.82
+   ],
+   "building": "w385159865.0",
+   "category": "grocery",
+   "id": "w385159865.0/4/1",
+   "kind": "filler",
+   "seed": 4133609640,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1954.4,
+    -828.82
+   ],
+   "b": [
+    -1954.64,
+    -836.2
+   ],
+   "building": "w385159865.0",
+   "category": "grocery",
+   "id": "w385159865.0/5/0",
+   "kind": "filler",
+   "seed": 2869009066,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1954.64,
+    -836.2
+   ],
+   "b": [
+    -1954.88,
+    -843.58
+   ],
+   "building": "w385159865.0",
+   "category": "grocery",
+   "id": "w385159865.0/5/1",
+   "kind": "filler",
+   "seed": 2607912197,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1954.88,
+    -843.58
+   ],
+   "b": [
+    -1955.13,
+    -850.96
+   ],
+   "building": "w385159865.0",
+   "category": "grocery",
+   "id": "w385159865.0/5/2",
+   "kind": "filler",
+   "seed": 3606415238,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1921.41,
+    -781.4
+   ],
+   "b": [
+    -1929.02,
+    -781.11
+   ],
+   "building": "w385159866.0",
+   "category": "shop",
+   "id": "w385159866.0/1/0",
+   "kind": "filler",
+   "seed": 2227444302,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -1929.02,
+    -781.11
+   ],
+   "b": [
+    -1936.63,
+    -780.83
+   ],
+   "building": "w385159866.0",
+   "category": "restaurant",
+   "id": "w385159866.0/1/1",
+   "kind": "filler",
+   "seed": 3883447681,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -1936.63,
+    -780.83
+   ],
+   "b": [
+    -1936.39,
+    -774.27
+   ],
+   "building": "w385159866.0",
+   "category": "shop",
+   "id": "w385159866.0/2/0",
+   "kind": "mapped",
+   "seed": 2003893010,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1936.39,
+    -774.27
+   ],
+   "b": [
+    -1936.14,
+    -767.72
+   ],
+   "building": "w385159866.0",
+   "category": "shop",
+   "id": "w385159866.0/2/1",
+   "kind": "filler",
+   "seed": 34315412,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -2263.97,
+    -758.68
+   ],
+   "b": [
+    -2257.24,
+    -761.33
+   ],
+   "building": "w385293151.0",
+   "category": "hair_beauty",
+   "id": "w385293151.0/3/0",
+   "kind": "mapped",
+   "seed": 3204394801,
+   "street": "Rue Wright"
+  },
+  {
+   "a": [
+    -2276.64,
+    -785.82
+   ],
+   "b": [
+    -2274.22,
+    -779.72
+   ],
+   "building": "w385293156.0",
+   "category": "restaurant",
+   "id": "w385293156.0/6/1",
+   "kind": "mapped",
+   "seed": 1396553069,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -1812.04,
+    -638.49
+   ],
+   "b": [
+    -1812.46,
+    -647.31
+   ],
+   "building": "w39451300.0",
+   "category": "restaurant",
+   "id": "w39451300.0/1/0",
+   "kind": "filler",
+   "seed": 2673136045,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1812.46,
+    -647.31
+   ],
+   "b": [
+    -1812.87,
+    -656.01
+   ],
+   "building": "w39451300.0",
+   "category": "restaurant",
+   "id": "w39451300.0/2/0",
+   "kind": "filler",
+   "seed": 3997107479,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1812.87,
+    -656.01
+   ],
+   "b": [
+    -1813.28,
+    -664.71
+   ],
+   "building": "w39451300.0",
+   "category": "fast_food",
+   "id": "w39451300.0/2/1",
+   "kind": "filler",
+   "seed": 2864195861,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1813.28,
+    -664.71
+   ],
+   "b": [
+    -1813.69,
+    -673.42
+   ],
+   "building": "w39451300.0",
+   "category": "restaurant",
+   "id": "w39451300.0/2/2",
+   "kind": "filler",
+   "seed": 1375090123,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1869.27,
+    -670.82
+   ],
+   "b": [
+    -1868.86,
+    -662.09
+   ],
+   "building": "w39451300.0",
+   "category": "restaurant",
+   "id": "w39451300.0/4/0",
+   "kind": "filler",
+   "seed": 1546373690,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1868.86,
+    -662.09
+   ],
+   "b": [
+    -1868.45,
+    -653.36
+   ],
+   "building": "w39451300.0",
+   "category": "shop",
+   "id": "w39451300.0/4/1",
+   "kind": "filler",
+   "seed": 2533118272,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1868.45,
+    -653.36
+   ],
+   "b": [
+    -1868.04,
+    -644.63
+   ],
+   "building": "w39451300.0",
+   "category": "fast_food",
+   "id": "w39451300.0/4/2",
+   "kind": "filler",
+   "seed": 1738952364,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1868.04,
+    -644.63
+   ],
+   "b": [
+    -1867.63,
+    -635.9
+   ],
+   "building": "w39451300.0",
+   "category": "fast_food",
+   "id": "w39451300.0/4/3",
+   "kind": "filler",
+   "seed": 3959714796,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -3019.17,
+    -777.55
+   ],
+   "b": [
+    -3011.4,
+    -777.15
+   ],
+   "building": "w418304632.0",
+   "category": "bakery",
+   "id": "w418304632.0/1/0",
+   "kind": "mapped",
+   "seed": 1774319537,
+   "street": "Rue Lavigne"
+  },
+  {
+   "a": [
+    -3398.16,
+    -1347.91
+   ],
+   "b": [
+    -3398.48,
+    -1340.33
+   ],
+   "building": "w427794778.0",
+   "category": "convenience",
+   "id": "w427794778.0/4/0",
+   "kind": "mapped",
+   "seed": 458418350,
+   "street": "Rue Davies"
+  },
+  {
+   "a": [
+    -3228.6,
+    -1171.5
+   ],
+   "b": [
+    -3236.05,
+    -1171.56
+   ],
+   "building": "w427842970.0",
+   "category": "convenience",
+   "id": "w427842970.0/3/0",
+   "kind": "mapped",
+   "seed": 3987311283,
+   "street": "Rue du Chevalier-De Rouville"
+  },
+  {
+   "a": [
+    -3125.91,
+    -1344.87
+   ],
+   "b": [
+    -3126.35,
+    -1335.29
+   ],
+   "building": "w427845517.0",
+   "category": "hair_beauty",
+   "id": "w427845517.0/2/0",
+   "kind": "mapped",
+   "seed": 3482025446,
+   "street": "Rue Georges-Walker"
+  },
+  {
+   "a": [
+    -2991.22,
+    -1331.32
+   ],
+   "b": [
+    -2991.15,
+    -1338.74
+   ],
+   "building": "w427845528.0",
+   "category": "services",
+   "id": "w427845528.0/0/0",
+   "kind": "mapped",
+   "seed": 2097171246,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3049.48,
+    -1314.32
+   ],
+   "b": [
+    -3049.68,
+    -1307.67
+   ],
+   "building": "w427845531.0",
+   "category": "auto",
+   "chain": "Q6970842",
+   "id": "w427845531.0/8/1",
+   "kind": "mapped",
+   "seed": 2139809701,
+   "street": "Rue Jogues"
+  },
+  {
+   "a": [
+    -2994.16,
+    -1284.81
+   ],
+   "b": [
+    -2994.02,
+    -1289.51
+   ],
+   "building": "w427845537.0",
+   "category": "clothes",
+   "id": "w427845537.0/0/0",
+   "kind": "mapped",
+   "seed": 3161818009,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2991.92,
+    -1289.49
+   ],
+   "b": [
+    -2991.64,
+    -1296.19
+   ],
+   "building": "w427845537.0",
+   "category": "clothes",
+   "id": "w427845537.0/2/0",
+   "kind": "mapped",
+   "seed": 877431466,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3010.1,
+    -1285.06
+   ],
+   "b": [
+    -3002.13,
+    -1284.94
+   ],
+   "building": "w427845537.0",
+   "category": "clothes",
+   "id": "w427845537.0/5/0",
+   "kind": "filler",
+   "seed": 803595807,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3002.13,
+    -1284.94
+   ],
+   "b": [
+    -2994.16,
+    -1284.81
+   ],
+   "building": "w427845537.0",
+   "category": "clothes",
+   "id": "w427845537.0/5/1",
+   "kind": "filler",
+   "seed": 3375531432,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2995.66,
+    -1269.77
+   ],
+   "b": [
+    -2995.27,
+    -1278.33
+   ],
+   "building": "w427845538.0",
+   "category": "clothes",
+   "id": "w427845538.0/0/0",
+   "kind": "filler",
+   "seed": 3165449606,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3009.77,
+    -1263.93
+   ],
+   "b": [
+    -3009.72,
+    -1270.0
+   ],
+   "building": "w427845538.0",
+   "category": "health",
+   "id": "w427845538.0/4/0",
+   "kind": "mapped",
+   "seed": 782873698,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3189.89,
+    -1337.0
+   ],
+   "b": [
+    -3189.6,
+    -1346.82
+   ],
+   "building": "w427927578.0",
+   "category": "bakery",
+   "id": "w427927578.0/0/0",
+   "kind": "mapped",
+   "seed": 3296528417,
+   "street": "Rue Laramée"
+  },
+  {
+   "a": [
+    -2995.8,
+    -1258.61
+   ],
+   "b": [
+    -3005.06,
+    -1258.85
+   ],
+   "building": "w427998713.0",
+   "category": "health",
+   "id": "w427998713.0/6/0",
+   "kind": "mapped",
+   "seed": 3380077207,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2995.72,
+    -1232.05
+   ],
+   "b": [
+    -2995.56,
+    -1237.71
+   ],
+   "building": "w427998715.0",
+   "category": "sports_bikes",
+   "id": "w427998715.0/6/0",
+   "kind": "mapped",
+   "seed": 2729339298,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2998.34,
+    -1211.66
+   ],
+   "b": [
+    -2998.12,
+    -1218.5
+   ],
+   "building": "w427998716.0",
+   "category": "books_gifts",
+   "id": "w427998716.0/4/0",
+   "kind": "mapped",
+   "seed": 2120574492,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2995.61,
+    -1183.85
+   ],
+   "b": [
+    -2995.51,
+    -1188.23
+   ],
+   "building": "w427998723.0",
+   "category": "hair_beauty",
+   "id": "w427998723.0/4/0",
+   "kind": "mapped",
+   "seed": 853993788,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2999.1,
+    -1165.81
+   ],
+   "b": [
+    -2998.86,
+    -1172.9
+   ],
+   "building": "w427998724.0",
+   "category": "health",
+   "id": "w427998724.0/0/1",
+   "kind": "mapped",
+   "seed": 1501241009,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3008.01,
+    -1146.54
+   ],
+   "b": [
+    -3000.86,
+    -1146.16
+   ],
+   "building": "w427998725.0",
+   "category": "services",
+   "id": "w427998725.0/3/1",
+   "kind": "mapped",
+   "seed": 760145570,
+   "street": "Rue De Lorimier"
+  },
+  {
+   "a": [
+    -2935.0,
+    -1299.68
+   ],
+   "b": [
+    -2925.9,
+    -1295.69
+   ],
+   "building": "w428000202.0",
+   "category": "restaurant",
+   "id": "w428000202.0/3/0",
+   "kind": "filler",
+   "seed": 401392957,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2921.92,
+    -1316.99
+   ],
+   "b": [
+    -2922.13,
+    -1309.18
+   ],
+   "building": "w428000203.0",
+   "category": "restaurant",
+   "id": "w428000203.0/4/0",
+   "kind": "filler",
+   "seed": 3445886527,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2922.13,
+    -1309.18
+   ],
+   "b": [
+    -2922.34,
+    -1301.37
+   ],
+   "building": "w428000203.0",
+   "category": "restaurant",
+   "id": "w428000203.0/4/1",
+   "kind": "filler",
+   "seed": 2348203894,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2922.34,
+    -1301.37
+   ],
+   "b": [
+    -2922.55,
+    -1293.56
+   ],
+   "building": "w428000203.0",
+   "category": "restaurant",
+   "id": "w428000203.0/4/2",
+   "kind": "filler",
+   "seed": 1212875594,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2922.55,
+    -1293.56
+   ],
+   "b": [
+    -2916.6,
+    -1291.0
+   ],
+   "building": "w428000203.0",
+   "category": "restaurant",
+   "id": "w428000203.0/5/0",
+   "kind": "mapped",
+   "seed": 2328098177,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2916.6,
+    -1291.0
+   ],
+   "b": [
+    -2910.65,
+    -1288.44
+   ],
+   "building": "w428000203.0",
+   "category": "restaurant",
+   "id": "w428000203.0/5/1",
+   "kind": "filler",
+   "seed": 4132638525,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2895.4,
+    -1287.39
+   ],
+   "b": [
+    -2895.61,
+    -1280.35
+   ],
+   "building": "w428000205.0",
+   "category": "hair_beauty",
+   "id": "w428000205.0/3/2",
+   "kind": "mapped",
+   "seed": 3053376899,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2895.61,
+    -1280.35
+   ],
+   "b": [
+    -2889.06,
+    -1277.78
+   ],
+   "building": "w428000205.0",
+   "category": "hair_beauty",
+   "id": "w428000205.0/4/0",
+   "kind": "filler",
+   "seed": 1503123441,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2889.06,
+    -1277.78
+   ],
+   "b": [
+    -2882.5,
+    -1275.21
+   ],
+   "building": "w428000205.0",
+   "category": "hair_beauty",
+   "id": "w428000205.0/4/1",
+   "kind": "filler",
+   "seed": 3624237965,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2882.5,
+    -1275.21
+   ],
+   "b": [
+    -2875.95,
+    -1272.65
+   ],
+   "building": "w428000205.0",
+   "category": "hair_beauty",
+   "id": "w428000205.0/4/2",
+   "kind": "mapped",
+   "seed": 247002101,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2847.55,
+    -1258.38
+   ],
+   "b": [
+    -2846.92,
+    -1265.83
+   ],
+   "building": "w428000206.0",
+   "category": "restaurant",
+   "id": "w428000206.0/0/0",
+   "kind": "mapped",
+   "seed": 3834044943,
+   "street": "Rue Crémazie"
+  },
+  {
+   "a": [
+    -2988.57,
+    -995.99
+   ],
+   "b": [
+    -2988.97,
+    -986.57
+   ],
+   "building": "w428000211.0",
+   "category": "services",
+   "id": "w428000211.0/8/0",
+   "kind": "mapped",
+   "seed": 2693011357,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2903.35,
+    -1259.41
+   ],
+   "b": [
+    -2903.61,
+    -1251.8
+   ],
+   "building": "w428087733.0",
+   "category": "bar",
+   "id": "w428087733.0/1/0",
+   "kind": "filler",
+   "seed": 822641521,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2903.61,
+    -1251.8
+   ],
+   "b": [
+    -2903.86,
+    -1244.2
+   ],
+   "building": "w428087733.0",
+   "category": "bar",
+   "id": "w428087733.0/1/1",
+   "kind": "mapped",
+   "seed": 2081479834,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2998.84,
+    -1103.99
+   ],
+   "b": [
+    -2998.4,
+    -1114.26
+   ],
+   "building": "w428089532.0",
+   "category": "hair_beauty",
+   "id": "w428089532.0/1/0",
+   "kind": "mapped",
+   "seed": 3207776937,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3015.06,
+    -1044.13
+   ],
+   "b": [
+    -3014.66,
+    -1052.18
+   ],
+   "building": "w428089536.0",
+   "category": "auto",
+   "id": "w428089536.0/9/0",
+   "kind": "mapped",
+   "seed": 3493124717,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3011.76,
+    -1029.34
+   ],
+   "b": [
+    -3004.85,
+    -1029.17
+   ],
+   "building": "w428089538.0",
+   "category": "hair_beauty",
+   "id": "w428089538.0/1/0",
+   "kind": "mapped",
+   "seed": 3031956547,
+   "street": "Rue Saint-Jean-Bosco"
+  },
+  {
+   "a": [
+    -2981.11,
+    -1111.77
+   ],
+   "b": [
+    -2981.43,
+    -1103.72
+   ],
+   "building": "w428089551.0",
+   "category": "hair_beauty",
+   "id": "w428089551.0/2/0",
+   "kind": "mapped",
+   "seed": 3881347595,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2981.72,
+    -1087.37
+   ],
+   "b": [
+    -2982.05,
+    -1080.28
+   ],
+   "building": "w428089567.0",
+   "category": "convenience",
+   "id": "w428089567.0/4/0",
+   "kind": "mapped",
+   "seed": 2959287435,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3006.32,
+    -939.67
+   ],
+   "b": [
+    -3006.05,
+    -946.56
+   ],
+   "building": "w428090680.0",
+   "category": "hair_beauty",
+   "id": "w428090680.0/2/0",
+   "kind": "mapped",
+   "seed": 2993079541,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3006.05,
+    -946.56
+   ],
+   "b": [
+    -3005.77,
+    -953.46
+   ],
+   "building": "w428090680.0",
+   "category": "fast_food",
+   "id": "w428090680.0/2/1",
+   "kind": "mapped",
+   "seed": 2216640897,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3004.53,
+    -977.01
+   ],
+   "b": [
+    -3004.19,
+    -984.02
+   ],
+   "building": "w428090685.0",
+   "category": "clothes",
+   "id": "w428090685.0/4/0",
+   "kind": "mapped",
+   "seed": 3450071879,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2954.54,
+    -1686.91
+   ],
+   "b": [
+    -2954.73,
+    -1677.29
+   ],
+   "building": "w428193254.0",
+   "category": "fast_food",
+   "chain": "Q5515791",
+   "id": "w428193254.0/3/0",
+   "kind": "mapped",
+   "seed": 3224582867,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2956.67,
+    -1660.26
+   ],
+   "b": [
+    -2950.9,
+    -1660.31
+   ],
+   "building": "w428193256.0",
+   "category": "fast_food",
+   "id": "w428193256.0/1/0",
+   "kind": "filler",
+   "seed": 1097808106,
+   "street": "Rue Wìgwàs"
+  },
+  {
+   "a": [
+    -2950.91,
+    -1659.05
+   ],
+   "b": [
+    -2942.89,
+    -1658.98
+   ],
+   "building": "w428193256.0",
+   "category": "fast_food",
+   "id": "w428193256.0/3/0",
+   "kind": "mapped",
+   "seed": 2730082354,
+   "street": "Rue Wìgwàs"
+  },
+  {
+   "a": [
+    -2956.9,
+    -1646.99
+   ],
+   "b": [
+    -2950.65,
+    -1646.9
+   ],
+   "building": "w428193258.0",
+   "category": "health",
+   "id": "w428193258.0/3/0",
+   "kind": "mapped",
+   "seed": 811282284,
+   "street": "Rue Wìgwàs"
+  },
+  {
+   "a": [
+    -2950.65,
+    -1646.9
+   ],
+   "b": [
+    -2944.41,
+    -1646.82
+   ],
+   "building": "w428193258.0",
+   "category": "health",
+   "id": "w428193258.0/3/1",
+   "kind": "filler",
+   "seed": 2651622004,
+   "street": "Rue Wìgwàs"
+  },
+  {
+   "a": [
+    -2959.12,
+    -1617.01
+   ],
+   "b": [
+    -2959.4,
+    -1605.51
+   ],
+   "building": "w428195963.0",
+   "category": "fast_food",
+   "id": "w428195963.0/2/0",
+   "kind": "mapped",
+   "seed": 3792197,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2964.36,
+    -1511.65
+   ],
+   "b": [
+    -2964.63,
+    -1504.78
+   ],
+   "building": "w428195975.0",
+   "category": "restaurant",
+   "id": "w428195975.0/2/0",
+   "kind": "mapped",
+   "seed": 1710377613,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2963.29,
+    -1502.04
+   ],
+   "b": [
+    -2963.54,
+    -1493.33
+   ],
+   "building": "w428195977.0",
+   "category": "convenience",
+   "id": "w428195977.0/2/0",
+   "kind": "mapped",
+   "seed": 2258244198,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2964.24,
+    -1490.57
+   ],
+   "b": [
+    -2964.15,
+    -1482.03
+   ],
+   "building": "w428195979.0",
+   "category": "hair_beauty",
+   "id": "w428195979.0/4/0",
+   "kind": "mapped",
+   "seed": 3999921103,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2965.27,
+    -1478.27
+   ],
+   "b": [
+    -2965.45,
+    -1468.46
+   ],
+   "building": "w428195984.0",
+   "category": "clothes",
+   "id": "w428195984.0/2/0",
+   "kind": "mapped",
+   "seed": 4231018160,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2965.4,
+    -1463.77
+   ],
+   "b": [
+    -2965.33,
+    -1454.23
+   ],
+   "building": "w428195986.0",
+   "category": "restaurant",
+   "id": "w428195986.0/4/0",
+   "kind": "filler",
+   "seed": 4258906753,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2965.33,
+    -1453.31
+   ],
+   "b": [
+    -2965.42,
+    -1444.34
+   ],
+   "building": "w428195988.0",
+   "category": "restaurant",
+   "id": "w428195988.0/8/0",
+   "kind": "mapped",
+   "seed": 226654326,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2964.38,
+    -1437.63
+   ],
+   "b": [
+    -2964.88,
+    -1429.76
+   ],
+   "building": "w428195990.0",
+   "category": "hair_beauty",
+   "id": "w428195990.0/2/0",
+   "kind": "mapped",
+   "seed": 4000221412,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2989.15,
+    -1472.39
+   ],
+   "b": [
+    -2988.92,
+    -1480.62
+   ],
+   "building": "w428199324.0",
+   "category": "pharmacy",
+   "id": "w428199324.0/4/0",
+   "kind": "mapped",
+   "seed": 3223813240,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2985.95,
+    -1448.17
+   ],
+   "b": [
+    -2985.48,
+    -1457.7
+   ],
+   "building": "w428199326.0",
+   "category": "fast_food",
+   "id": "w428199326.0/0/0",
+   "kind": "mapped",
+   "seed": 380899827,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2986.49,
+    -1436.18
+   ],
+   "b": [
+    -2986.2,
+    -1442.49
+   ],
+   "building": "w428199327.0",
+   "category": "bar",
+   "id": "w428199327.0/0/1",
+   "kind": "mapped",
+   "seed": 1142562797,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2986.2,
+    -1442.49
+   ],
+   "b": [
+    -2985.95,
+    -1448.17
+   ],
+   "building": "w428199328.0",
+   "category": "convenience",
+   "id": "w428199328.0/0/0",
+   "kind": "mapped",
+   "seed": 276128791,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2174.98,
+    1680.32
+   ],
+   "b": [
+    -2179.35,
+    1669.7
+   ],
+   "building": "w441861827.0",
+   "category": "shop",
+   "id": "w441861827.0/0/0",
+   "kind": "mapped",
+   "seed": 907151784,
+   "street": "Irving Avenue"
+  },
+  {
+   "a": [
+    -2234.71,
+    1737.03
+   ],
+   "b": [
+    -2227.69,
+    1734.15
+   ],
+   "building": "w441861905.0",
+   "category": "hair_beauty",
+   "id": "w441861905.0/1/0",
+   "kind": "vacant",
+   "seed": 3139808646,
+   "street": "Fairmont Avenue"
+  },
+  {
+   "a": [
+    -1831.53,
+    1618.93
+   ],
+   "b": [
+    -1827.19,
+    1629.62
+   ],
+   "building": "w441865440.0",
+   "category": "auto",
+   "id": "w441865440.0/1/0",
+   "kind": "mapped",
+   "seed": 22713341,
+   "street": "Breezehill Avenue North"
+  },
+  {
+   "a": [
+    -2133.46,
+    1546.26
+   ],
+   "b": [
+    -2143.26,
+    1550.32
+   ],
+   "building": "w441980661.0",
+   "category": "clothes",
+   "id": "w441980661.0/6/0",
+   "kind": "mapped",
+   "seed": 4017531504,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1897.73,
+    -919.13
+   ],
+   "b": [
+    -1898.19,
+    -927.52
+   ],
+   "building": "w450678603.0",
+   "category": "hair_beauty",
+   "id": "w450678603.0/2/0",
+   "kind": "filler",
+   "seed": 2071225371,
+   "street": "Rue Saint-Jacques"
+  },
+  {
+   "a": [
+    -1898.19,
+    -927.52
+   ],
+   "b": [
+    -1905.98,
+    -927.09
+   ],
+   "building": "w450678603.0",
+   "category": "restaurant",
+   "id": "w450678603.0/3/0",
+   "kind": "filler",
+   "seed": 1881939865,
+   "street": "Rue Vaudreuil"
+  },
+  {
+   "a": [
+    -1905.98,
+    -927.09
+   ],
+   "b": [
+    -1913.76,
+    -926.66
+   ],
+   "building": "w450678603.0",
+   "category": "convenience",
+   "id": "w450678603.0/3/1",
+   "kind": "filler",
+   "seed": 3812513464,
+   "street": "Rue Vaudreuil"
+  },
+  {
+   "a": [
+    -1913.76,
+    -926.66
+   ],
+   "b": [
+    -1921.54,
+    -926.23
+   ],
+   "building": "w450678603.0",
+   "category": "clothes",
+   "id": "w450678603.0/3/2",
+   "kind": "filler",
+   "seed": 490375546,
+   "street": "Rue Vaudreuil"
+  },
+  {
+   "a": [
+    -1921.65,
+    -928.11
+   ],
+   "b": [
+    -1929.4,
+    -927.68
+   ],
+   "building": "w450678603.0",
+   "category": "hair_beauty",
+   "id": "w450678603.0/5/0",
+   "kind": "filler",
+   "seed": 1687190741,
+   "street": "Rue Vaudreuil"
+  },
+  {
+   "a": [
+    -1929.4,
+    -927.68
+   ],
+   "b": [
+    -1937.15,
+    -927.26
+   ],
+   "building": "w450678603.0",
+   "category": "restaurant",
+   "id": "w450678603.0/5/1",
+   "kind": "filler",
+   "seed": 692422746,
+   "street": "Rue Vaudreuil"
+  },
+  {
+   "a": [
+    -1937.15,
+    -927.26
+   ],
+   "b": [
+    -1944.91,
+    -926.83
+   ],
+   "building": "w450678603.0",
+   "category": "cafe",
+   "id": "w450678603.0/5/2",
+   "kind": "filler",
+   "seed": 1418747064,
+   "street": "Rue Vaudreuil"
+  },
+  {
+   "a": [
+    -1944.91,
+    -926.83
+   ],
+   "b": [
+    -1944.51,
+    -919.74
+   ],
+   "building": "w450678603.0",
+   "category": "shop",
+   "id": "w450678603.0/6/0",
+   "kind": "mapped",
+   "seed": 3150260542,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1944.51,
+    -919.74
+   ],
+   "b": [
+    -1944.12,
+    -912.65
+   ],
+   "building": "w450678603.0",
+   "category": "shop",
+   "id": "w450678603.0/6/1",
+   "kind": "filler",
+   "seed": 3369152597,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1944.12,
+    -912.65
+   ],
+   "b": [
+    -1943.72,
+    -905.55
+   ],
+   "building": "w450678603.0",
+   "category": "shop",
+   "id": "w450678603.0/6/2",
+   "kind": "filler",
+   "seed": 4180723980,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1943.72,
+    -905.55
+   ],
+   "b": [
+    -1943.33,
+    -898.46
+   ],
+   "building": "w450678603.0",
+   "category": "shop",
+   "id": "w450678603.0/6/3",
+   "kind": "filler",
+   "seed": 1500148873,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1942.78,
+    -896.69
+   ],
+   "b": [
+    -1942.57,
+    -888.33
+   ],
+   "building": "w450678797.0",
+   "category": "books_gifts",
+   "id": "w450678797.0/2/0",
+   "kind": "filler",
+   "seed": 2174794600,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -2393.19,
+    -1240.07
+   ],
+   "b": [
+    -2392.96,
+    -1232.5
+   ],
+   "building": "w453786448.0",
+   "category": "convenience",
+   "id": "w453786448.0/6/0",
+   "kind": "mapped",
+   "seed": 2760832293,
+   "street": "Rue Morin"
+  },
+  {
+   "a": [
+    -1942.38,
+    -879.44
+   ],
+   "b": [
+    -1942.16,
+    -872.61
+   ],
+   "building": "w459087829.0",
+   "category": "books_gifts",
+   "id": "w459087829.0/13/1",
+   "kind": "mapped",
+   "seed": 2426496233,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1941.95,
+    -865.77
+   ],
+   "b": [
+    -1934.64,
+    -865.91
+   ],
+   "building": "w459087829.0",
+   "category": "home",
+   "id": "w459087829.0/14/0",
+   "kind": "mapped",
+   "seed": 1532677452,
+   "street": "Rue de l'Hôtel-de-Ville"
+  },
+  {
+   "a": [
+    -1961.01,
+    -946.48
+   ],
+   "b": [
+    -1961.35,
+    -955.05
+   ],
+   "building": "w459088450.0",
+   "category": "convenience",
+   "id": "w459088450.0/9/0",
+   "kind": "mapped",
+   "seed": 766264700,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1977.22,
+    -1173.79
+   ],
+   "b": [
+    -1977.62,
+    -1181.61
+   ],
+   "building": "w459089266.0",
+   "category": "cafe",
+   "id": "w459089266.0/4/1",
+   "kind": "mapped",
+   "seed": 2472674145,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1976.92,
+    -1161.01
+   ],
+   "b": [
+    -1976.81,
+    -1165.98
+   ],
+   "building": "w459089267.0",
+   "category": "home",
+   "id": "w459089267.0/2/0",
+   "kind": "mapped",
+   "seed": 567788027,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1975.64,
+    -1154.11
+   ],
+   "b": [
+    -1976.02,
+    -1160.29
+   ],
+   "building": "w459089268.0",
+   "category": "fast_food",
+   "id": "w459089268.0/9/0",
+   "kind": "mapped",
+   "seed": 3454526366,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1970.01,
+    -1060.9
+   ],
+   "b": [
+    -1970.75,
+    -1068.3
+   ],
+   "building": "w459089461.0",
+   "category": "books_gifts",
+   "id": "w459089461.0/1/0",
+   "kind": "filler",
+   "seed": 115921906,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1970.75,
+    -1068.3
+   ],
+   "b": [
+    -1971.49,
+    -1075.71
+   ],
+   "building": "w459089461.0",
+   "category": "books_gifts",
+   "id": "w459089461.0/1/1",
+   "kind": "mapped",
+   "seed": 3346590239,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1971.49,
+    -1075.71
+   ],
+   "b": [
+    -1972.23,
+    -1083.11
+   ],
+   "building": "w459089461.0",
+   "category": "sports_bikes",
+   "id": "w459089461.0/1/2",
+   "kind": "mapped",
+   "seed": 3428579190,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1951.17,
+    -1027.9
+   ],
+   "b": [
+    -1950.55,
+    -1018.21
+   ],
+   "building": "w459089464.0",
+   "category": "convenience",
+   "id": "w459089464.0/4/0",
+   "kind": "mapped",
+   "seed": 248846800,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1942.26,
+    -1018.13
+   ],
+   "b": [
+    -1932.66,
+    -1018.26
+   ],
+   "building": "w459089465.0",
+   "category": "hair_beauty",
+   "id": "w459089465.0/3/0",
+   "kind": "filler",
+   "seed": 4121321440,
+   "street": "Rue Frontenac"
+  },
+  {
+   "a": [
+    -1953.99,
+    -1056.46
+   ],
+   "b": [
+    -1953.53,
+    -1050.93
+   ],
+   "building": "w459089727.0",
+   "category": "hair_beauty",
+   "id": "w459089727.0/4/0",
+   "kind": "mapped",
+   "seed": 1147902939,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1953.32,
+    -1076.39
+   ],
+   "b": [
+    -1952.52,
+    -1067.78
+   ],
+   "building": "w459089729.0",
+   "category": "sports_bikes",
+   "id": "w459089729.0/4/0",
+   "kind": "mapped",
+   "seed": 3433969513,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1955.99,
+    -1109.06
+   ],
+   "b": [
+    -1955.47,
+    -1099.4
+   ],
+   "building": "w459089732.0",
+   "category": "clothes",
+   "id": "w459089732.0/2/0",
+   "kind": "mapped",
+   "seed": 3835324437,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1952.1,
+    -1128.4
+   ],
+   "b": [
+    -1958.84,
+    -1128.28
+   ],
+   "building": "w459089734.0",
+   "category": "hair_beauty",
+   "id": "w459089734.0/3/1",
+   "kind": "mapped",
+   "seed": 2634605862,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -2063.24,
+    -1420.78
+   ],
+   "b": [
+    -2053.85,
+    -1420.92
+   ],
+   "building": "w462110500.0",
+   "category": "convenience",
+   "chain": "Q2836957",
+   "id": "w462110500.0/0/0",
+   "kind": "mapped",
+   "seed": 2834819282,
+   "street": "Boulevard des Allumettières"
+  },
+  {
+   "a": [
+    -1956.77,
+    -1296.35
+   ],
+   "b": [
+    -1956.42,
+    -1284.69
+   ],
+   "building": "w462124159.0",
+   "category": "services",
+   "id": "w462124159.0/0/0",
+   "kind": "filler",
+   "seed": 3215832908,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1965.52,
+    -1279.82
+   ],
+   "b": [
+    -1965.36,
+    -1274.26
+   ],
+   "building": "w462124159.0",
+   "category": "services",
+   "id": "w462124159.0/4/0",
+   "kind": "filler",
+   "seed": 681150478,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1965.33,
+    -1273.2
+   ],
+   "b": [
+    -1959.54,
+    -1273.37
+   ],
+   "building": "w462124159.0",
+   "category": "fast_food",
+   "id": "w462124159.0/6/0",
+   "kind": "filler",
+   "seed": 94973874,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1959.52,
+    -1272.38
+   ],
+   "b": [
+    -1954.19,
+    -1272.54
+   ],
+   "building": "w462124159.0",
+   "category": "clothes",
+   "id": "w462124159.0/8/0",
+   "kind": "filler",
+   "seed": 4215355980,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1822.88,
+    -1217.04
+   ],
+   "b": [
+    -1822.32,
+    -1207.66
+   ],
+   "building": "w462124161.0",
+   "category": "convenience",
+   "id": "w462124161.0/0/0",
+   "kind": "mapped",
+   "seed": 3895795481,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1965.15,
+    -1258.42
+   ],
+   "b": [
+    -1964.7,
+    -1247.2
+   ],
+   "building": "w462124163.0",
+   "category": "services",
+   "id": "w462124163.0/0/0",
+   "kind": "mapped",
+   "seed": 432558725,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1948.01,
+    -1259.16
+   ],
+   "b": [
+    -1956.58,
+    -1258.79
+   ],
+   "building": "w462124163.0",
+   "category": "clothes",
+   "id": "w462124163.0/3/0",
+   "kind": "filler",
+   "seed": 1182555051,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1956.58,
+    -1258.79
+   ],
+   "b": [
+    -1965.15,
+    -1258.42
+   ],
+   "building": "w462124163.0",
+   "category": "clothes",
+   "id": "w462124163.0/3/1",
+   "kind": "mapped",
+   "seed": 1673471406,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1964.2,
+    -1244.96
+   ],
+   "b": [
+    -1963.83,
+    -1233.75
+   ],
+   "building": "w462124164.0",
+   "category": "services",
+   "id": "w462124164.0/0/0",
+   "kind": "filler",
+   "seed": 127221993,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1945.91,
+    -1245.55
+   ],
+   "b": [
+    -1955.05,
+    -1245.26
+   ],
+   "building": "w462124164.0",
+   "category": "clothes",
+   "id": "w462124164.0/3/0",
+   "kind": "filler",
+   "seed": 519464605,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1955.05,
+    -1245.26
+   ],
+   "b": [
+    -1964.2,
+    -1244.96
+   ],
+   "building": "w462124164.0",
+   "category": "clothes",
+   "id": "w462124164.0/3/1",
+   "kind": "filler",
+   "seed": 3718025325,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1963.46,
+    -1218.38
+   ],
+   "b": [
+    -1962.77,
+    -1207.48
+   ],
+   "building": "w462124166.0",
+   "category": "restaurant",
+   "id": "w462124166.0/0/0",
+   "kind": "mapped",
+   "seed": 1827479084,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1961.38,
+    -1205.69
+   ],
+   "b": [
+    -1952.89,
+    -1205.71
+   ],
+   "building": "w462124166.0",
+   "category": "hair_beauty",
+   "id": "w462124166.0/2/0",
+   "kind": "filler",
+   "seed": 376833469,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -1968.13,
+    -1313.8
+   ],
+   "b": [
+    -1967.76,
+    -1307.69
+   ],
+   "building": "w462124168.0",
+   "category": "services",
+   "id": "w462124168.0/0/0",
+   "kind": "mapped",
+   "seed": 2283506392,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1955.53,
+    -1308.29
+   ],
+   "b": [
+    -1955.23,
+    -1302.23
+   ],
+   "building": "w462124168.0",
+   "category": "services",
+   "id": "w462124168.0/2/0",
+   "kind": "filler",
+   "seed": 168854750,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1954.63,
+    -1328.75
+   ],
+   "b": [
+    -1961.79,
+    -1328.33
+   ],
+   "building": "w462124171.0",
+   "category": "clothes",
+   "id": "w462124171.0/1/0",
+   "kind": "filler",
+   "seed": 1459588763,
+   "street": "Rue Charlevoix"
+  },
+  {
+   "a": [
+    -1961.79,
+    -1328.33
+   ],
+   "b": [
+    -1968.96,
+    -1327.91
+   ],
+   "building": "w462124171.0",
+   "category": "fast_food",
+   "id": "w462124171.0/1/1",
+   "kind": "filler",
+   "seed": 1320250178,
+   "street": "Rue Charlevoix"
+  },
+  {
+   "a": [
+    -1968.96,
+    -1327.91
+   ],
+   "b": [
+    -1968.55,
+    -1320.86
+   ],
+   "building": "w462124171.0",
+   "category": "books_gifts",
+   "id": "w462124171.0/2/0",
+   "kind": "mapped",
+   "seed": 2625093240,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1968.55,
+    -1320.86
+   ],
+   "b": [
+    -1968.13,
+    -1313.8
+   ],
+   "building": "w462124171.0",
+   "category": "hair_beauty",
+   "id": "w462124171.0/2/1",
+   "kind": "mapped",
+   "seed": 1613977002,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1950.11,
+    -1329.87
+   ],
+   "b": [
+    -1954.68,
+    -1329.6
+   ],
+   "building": "w462124171.0",
+   "category": "fast_food",
+   "id": "w462124171.0/6/0",
+   "kind": "filler",
+   "seed": 3662376363,
+   "street": "Rue Charlevoix"
+  },
+  {
+   "a": [
+    -1961.54,
+    -1184.66
+   ],
+   "b": [
+    -1961.18,
+    -1177.61
+   ],
+   "building": "w462124791.0",
+   "category": "pharmacy",
+   "chain": "Q3408523",
+   "id": "w462124791.0/0/0",
+   "kind": "mapped",
+   "seed": 4260925305,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1961.18,
+    -1177.61
+   ],
+   "b": [
+    -1960.81,
+    -1170.55
+   ],
+   "building": "w462124791.0",
+   "category": "pharmacy",
+   "id": "w462124791.0/0/1",
+   "kind": "filler",
+   "seed": 622584306,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1941.59,
+    -1185.48
+   ],
+   "b": [
+    -1948.24,
+    -1185.21
+   ],
+   "building": "w462124791.0",
+   "category": "restaurant",
+   "id": "w462124791.0/7/0",
+   "kind": "filler",
+   "seed": 3043056514,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -1948.24,
+    -1185.21
+   ],
+   "b": [
+    -1954.89,
+    -1184.94
+   ],
+   "building": "w462124791.0",
+   "category": "shop",
+   "id": "w462124791.0/7/1",
+   "kind": "filler",
+   "seed": 1947279984,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -1954.89,
+    -1184.94
+   ],
+   "b": [
+    -1961.54,
+    -1184.66
+   ],
+   "building": "w462124791.0",
+   "category": "restaurant",
+   "id": "w462124791.0/7/2",
+   "kind": "filler",
+   "seed": 3635840909,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -2154.5,
+    -1206.28
+   ],
+   "b": [
+    -2148.71,
+    -1206.56
+   ],
+   "building": "w462132000.0",
+   "category": "services",
+   "id": "w462132000.0/9/0",
+   "kind": "mapped",
+   "seed": 322595200,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -2000.9,
+    -1271.34
+   ],
+   "b": [
+    -1991.7,
+    -1271.87
+   ],
+   "building": "w462132017.0",
+   "category": "convenience",
+   "id": "w462132017.0/5/0",
+   "kind": "filler",
+   "seed": 4232919667,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1991.7,
+    -1271.87
+   ],
+   "b": [
+    -1982.51,
+    -1272.4
+   ],
+   "building": "w462132017.0",
+   "category": "fast_food",
+   "id": "w462132017.0/5/1",
+   "kind": "filler",
+   "seed": 738010093,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1982.51,
+    -1272.4
+   ],
+   "b": [
+    -1982.98,
+    -1280.52
+   ],
+   "building": "w462132017.0",
+   "category": "convenience",
+   "id": "w462132017.0/6/0",
+   "kind": "mapped",
+   "seed": 3539467204,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1985.09,
+    -1280.98
+   ],
+   "b": [
+    -1985.29,
+    -1285.09
+   ],
+   "building": "w462132028.0",
+   "category": "convenience",
+   "id": "w462132028.0/2/0",
+   "kind": "filler",
+   "seed": 3444734789,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1993.64,
+    -1339.5
+   ],
+   "b": [
+    -1984.48,
+    -1340.08
+   ],
+   "building": "w462132032.0",
+   "category": "clothes",
+   "id": "w462132032.0/1/0",
+   "kind": "filler",
+   "seed": 2266589041,
+   "street": "Rue Charlevoix"
+  },
+  {
+   "a": [
+    -1984.48,
+    -1340.08
+   ],
+   "b": [
+    -1984.95,
+    -1348.7
+   ],
+   "building": "w462132032.0",
+   "category": "restaurant",
+   "id": "w462132032.0/2/0",
+   "kind": "mapped",
+   "seed": 1132568597,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1984.95,
+    -1348.7
+   ],
+   "b": [
+    -1985.42,
+    -1357.31
+   ],
+   "building": "w462132032.0",
+   "category": "restaurant",
+   "id": "w462132032.0/2/1",
+   "kind": "filler",
+   "seed": 4087361137,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1985.42,
+    -1357.31
+   ],
+   "b": [
+    -1994.58,
+    -1356.73
+   ],
+   "building": "w462132032.0",
+   "category": "restaurant",
+   "id": "w462132032.0/3/0",
+   "kind": "filler",
+   "seed": 3644503997,
+   "street": "Boulevard des Allumettières"
+  },
+  {
+   "a": [
+    -1984.35,
+    -1302.08
+   ],
+   "b": [
+    -1984.72,
+    -1313.53
+   ],
+   "building": "w462132035.0",
+   "category": "electronics",
+   "id": "w462132035.0/2/0",
+   "kind": "mapped",
+   "seed": 3432030391,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1984.72,
+    -1313.53
+   ],
+   "b": [
+    -1991.49,
+    -1313.31
+   ],
+   "building": "w462132035.0",
+   "category": "convenience",
+   "id": "w462132035.0/3/0",
+   "kind": "filler",
+   "seed": 160112404,
+   "street": "Rue Charlevoix"
+  },
+  {
+   "a": [
+    -1991.49,
+    -1313.31
+   ],
+   "b": [
+    -1998.26,
+    -1313.1
+   ],
+   "building": "w462132035.0",
+   "category": "fast_food",
+   "id": "w462132035.0/3/1",
+   "kind": "filler",
+   "seed": 3029499811,
+   "street": "Rue Charlevoix"
+  },
+  {
+   "a": [
+    -1981.54,
+    -1240.84
+   ],
+   "b": [
+    -1981.91,
+    -1251.73
+   ],
+   "building": "w462132036.0",
+   "category": "bar",
+   "id": "w462132036.0/2/0",
+   "kind": "filler",
+   "seed": 2894732296,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1981.91,
+    -1251.73
+   ],
+   "b": [
+    -1982.1,
+    -1256.51
+   ],
+   "building": "w462132036.0",
+   "category": "convenience",
+   "id": "w462132036.0/3/0",
+   "kind": "filler",
+   "seed": 983448971,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1982.1,
+    -1256.51
+   ],
+   "b": [
+    -1991.14,
+    -1256.15
+   ],
+   "building": "w462132036.0",
+   "category": "home",
+   "id": "w462132036.0/4/0",
+   "kind": "filler",
+   "seed": 3890604597,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1991.14,
+    -1256.15
+   ],
+   "b": [
+    -2000.18,
+    -1255.78
+   ],
+   "building": "w462132036.0",
+   "category": "home",
+   "id": "w462132036.0/4/1",
+   "kind": "mapped",
+   "seed": 4271753960,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1990.81,
+    -1315.14
+   ],
+   "b": [
+    -1990.92,
+    -1319.92
+   ],
+   "building": "w462132045.0",
+   "category": "electronics",
+   "id": "w462132045.0/2/0",
+   "kind": "filler",
+   "seed": 2466528840,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1987.09,
+    -1320.0
+   ],
+   "b": [
+    -1987.34,
+    -1326.44
+   ],
+   "building": "w462132045.0",
+   "category": "electronics",
+   "id": "w462132045.0/4/0",
+   "kind": "filler",
+   "seed": 2721297729,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1987.34,
+    -1326.44
+   ],
+   "b": [
+    -1998.61,
+    -1325.88
+   ],
+   "building": "w462132045.0",
+   "category": "shop",
+   "id": "w462132045.0/5/0",
+   "kind": "filler",
+   "seed": 2197559447,
+   "street": "Rue Charlevoix"
+  },
+  {
+   "a": [
+    -1990.24,
+    -1204.25
+   ],
+   "b": [
+    -1979.98,
+    -1204.72
+   ],
+   "building": "w462132046.0",
+   "category": "restaurant",
+   "id": "w462132046.0/3/0",
+   "kind": "filler",
+   "seed": 3942244468,
+   "street": "Rue Papineau"
+  },
+  {
+   "a": [
+    -1979.98,
+    -1204.72
+   ],
+   "b": [
+    -1980.27,
+    -1213.01
+   ],
+   "building": "w462132046.0",
+   "category": "bar",
+   "id": "w462132046.0/4/0",
+   "kind": "filler",
+   "seed": 2554864412,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1980.27,
+    -1213.01
+   ],
+   "b": [
+    -1980.56,
+    -1221.31
+   ],
+   "building": "w462132046.0",
+   "category": "bar",
+   "id": "w462132046.0/4/1",
+   "kind": "mapped",
+   "seed": 3458224438,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1980.56,
+    -1221.31
+   ],
+   "b": [
+    -1980.86,
+    -1229.61
+   ],
+   "building": "w462132046.0",
+   "category": "bar",
+   "id": "w462132046.0/4/2",
+   "kind": "filler",
+   "seed": 4236671968,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -2082.95,
+    -1254.53
+   ],
+   "b": [
+    -2082.74,
+    -1246.6
+   ],
+   "building": "w462132048.0",
+   "category": "convenience",
+   "id": "w462132048.0/1/0",
+   "kind": "mapped",
+   "seed": 821467937,
+   "street": "Rue Saint-Rédempteur"
+  },
+  {
+   "a": [
+    -1999.57,
+    -1289.0
+   ],
+   "b": [
+    -1991.74,
+    -1289.37
+   ],
+   "building": "w462132057.0",
+   "category": "clothes",
+   "id": "w462132057.0/3/0",
+   "kind": "filler",
+   "seed": 1198846015,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1991.74,
+    -1289.37
+   ],
+   "b": [
+    -1983.91,
+    -1289.75
+   ],
+   "building": "w462132057.0",
+   "category": "restaurant",
+   "id": "w462132057.0/3/1",
+   "kind": "filler",
+   "seed": 463142149,
+   "street": "Rue Garneau"
+  },
+  {
+   "a": [
+    -1983.91,
+    -1289.75
+   ],
+   "b": [
+    -1984.38,
+    -1298.42
+   ],
+   "building": "w462132057.0",
+   "category": "electronics",
+   "id": "w462132057.0/4/0",
+   "kind": "filler",
+   "seed": 690534952,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -2257.15,
+    1650.49
+   ],
+   "b": [
+    -2253.21,
+    1644.57
+   ],
+   "building": "w465221463.0",
+   "category": "fast_food",
+   "id": "w465221463.0/0/0",
+   "kind": "filler",
+   "seed": 3923531771,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2204.6,
+    1608.66
+   ],
+   "b": [
+    -2209.25,
+    1615.56
+   ],
+   "building": "w465222771.0",
+   "category": "bakery",
+   "id": "w465222771.0/3/0",
+   "kind": "mapped",
+   "seed": 4075507428,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2213.91,
+    1622.45
+   ],
+   "b": [
+    -2218.57,
+    1629.34
+   ],
+   "building": "w465222771.0",
+   "category": "clothes",
+   "id": "w465222771.0/3/2",
+   "kind": "mapped",
+   "seed": 619131702,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2218.57,
+    1629.34
+   ],
+   "b": [
+    -2223.23,
+    1636.24
+   ],
+   "building": "w465222771.0",
+   "category": "liquor",
+   "chain": "Q28407839",
+   "id": "w465222771.0/3/3",
+   "kind": "mapped",
+   "seed": 809341971,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -1948.23,
+    -971.19
+   ],
+   "b": [
+    -1947.7,
+    -961.19
+   ],
+   "building": "w478081252.0",
+   "category": "bakery",
+   "id": "w478081252.0/2/0",
+   "kind": "filler",
+   "seed": 69908659,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1949.02,
+    -1001.67
+   ],
+   "b": [
+    -1948.81,
+    -994.51
+   ],
+   "building": "w478081395.0",
+   "category": "convenience",
+   "id": "w478081395.0/0/0",
+   "kind": "filler",
+   "seed": 1379402098,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1948.81,
+    -994.51
+   ],
+   "b": [
+    -1948.6,
+    -987.34
+   ],
+   "building": "w478081395.0",
+   "category": "convenience",
+   "id": "w478081395.0/0/1",
+   "kind": "filler",
+   "seed": 2474289805,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1948.6,
+    -987.34
+   ],
+   "b": [
+    -1948.11,
+    -981.78
+   ],
+   "building": "w478081395.0",
+   "category": "bakery",
+   "id": "w478081395.0/1/0",
+   "kind": "filler",
+   "seed": 3113606827,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1941.9,
+    -1002.17
+   ],
+   "b": [
+    -1949.02,
+    -1001.67
+   ],
+   "building": "w478081395.0",
+   "category": "restaurant",
+   "id": "w478081395.0/12/0",
+   "kind": "mapped",
+   "seed": 988685383,
+   "street": "Rue Frontenac"
+  },
+  {
+   "a": [
+    -1815.24,
+    -1037.03
+   ],
+   "b": [
+    -1814.7,
+    -1027.69
+   ],
+   "building": "w478081396.0",
+   "category": "convenience",
+   "id": "w478081396.0/8/0",
+   "kind": "mapped",
+   "seed": 1049384083,
+   "street": "Rue Leduc"
+  },
+  {
+   "a": [
+    -1932.37,
+    -1018.52
+   ],
+   "b": [
+    -1927.83,
+    -1018.82
+   ],
+   "building": "w478081416.0",
+   "category": "restaurant",
+   "id": "w478081416.0/1/0",
+   "kind": "filler",
+   "seed": 2925798135,
+   "street": "Rue Frontenac"
+  },
+  {
+   "a": [
+    -1927.83,
+    -1018.82
+   ],
+   "b": [
+    -1923.6,
+    -1019.11
+   ],
+   "building": "w478081416.0",
+   "category": "fast_food",
+   "id": "w478081416.0/2/0",
+   "kind": "filler",
+   "seed": 660326382,
+   "street": "Rue Frontenac"
+  },
+  {
+   "a": [
+    -1946.09,
+    -951.36
+   ],
+   "b": [
+    -1945.86,
+    -942.14
+   ],
+   "building": "w478081424.0",
+   "category": "bar",
+   "id": "w478081424.0/0/0",
+   "kind": "mapped",
+   "seed": 516618202,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1945.86,
+    -942.14
+   ],
+   "b": [
+    -1938.66,
+    -942.41
+   ],
+   "building": "w478081424.0",
+   "category": "clothes",
+   "id": "w478081424.0/1/0",
+   "kind": "filler",
+   "seed": 3591816112,
+   "street": "Rue Vaudreuil"
+  },
+  {
+   "a": [
+    -1956.79,
+    1440.11
+   ],
+   "b": [
+    -1952.72,
+    1448.7
+   ],
+   "building": "w481217609.0",
+   "category": "bakery",
+   "id": "w481217609.0/3/0",
+   "kind": "filler",
+   "seed": 1567688501,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1952.72,
+    1448.7
+   ],
+   "b": [
+    -1945.02,
+    1445.1
+   ],
+   "building": "w481217609.0",
+   "category": "bakery",
+   "id": "w481217609.0/4/0",
+   "kind": "filler",
+   "seed": 1395190539,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1936.14,
+    1441.4
+   ],
+   "b": [
+    -1931.75,
+    1439.6
+   ],
+   "building": "w549191472.0",
+   "category": "health",
+   "id": "w549191472.0/3/0",
+   "kind": "mapped",
+   "seed": 397616109,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1959.96,
+    1450.88
+   ],
+   "b": [
+    -1955.22,
+    1448.69
+   ],
+   "building": "w598652095.0",
+   "category": "bakery",
+   "id": "w598652095.0/3/0",
+   "kind": "mapped",
+   "seed": 3600342974,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2100.17,
+    1531.63
+   ],
+   "b": [
+    -2095.62,
+    1542.71
+   ],
+   "building": "w598657018.0",
+   "category": "home",
+   "id": "w598657018.0/0/0",
+   "kind": "mapped",
+   "seed": 3155053938,
+   "street": "Spadina Avenue"
+  },
+  {
+   "a": [
+    -2093.71,
+    1529.0
+   ],
+   "b": [
+    -2100.17,
+    1531.63
+   ],
+   "building": "w598657018.0",
+   "category": "books_gifts",
+   "id": "w598657018.0/3/0",
+   "kind": "filler",
+   "seed": 2808170698,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -2227.88,
+    1643.13
+   ],
+   "b": [
+    -2232.39,
+    1649.9
+   ],
+   "building": "w620498832.0",
+   "category": "cafe",
+   "id": "w620498832.0/2/0",
+   "kind": "mapped",
+   "seed": 1717687784,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -2232.39,
+    1649.9
+   ],
+   "b": [
+    -2236.9,
+    1656.67
+   ],
+   "building": "w620498832.0",
+   "category": "services",
+   "id": "w620498832.0/2/1",
+   "kind": "mapped",
+   "seed": 3376309010,
+   "street": "Wellington Street West"
+  },
+  {
+   "a": [
+    -3022.13,
+    1262.47
+   ],
+   "b": [
+    -3015.05,
+    1259.52
+   ],
+   "building": "w633050360.0",
+   "category": "cafe",
+   "id": "w633050360.0/4/0",
+   "kind": "mapped",
+   "seed": 327210884,
+   "street": "Burnside Avenue"
+  },
+  {
+   "a": [
+    -1911.29,
+    -711.24
+   ],
+   "b": [
+    -1904.13,
+    -711.54
+   ],
+   "building": "w669034364.0",
+   "category": "health",
+   "id": "w669034364.0/8/0",
+   "kind": "mapped",
+   "seed": 2438453877,
+   "street": "Rue Wellington"
+  },
+  {
+   "a": [
+    -1895.97,
+    -709.91
+   ],
+   "b": [
+    -1887.88,
+    -710.37
+   ],
+   "building": "w669034364.0",
+   "category": "cafe",
+   "chain": "Q37158",
+   "id": "w669034364.0/10/1",
+   "kind": "mapped",
+   "seed": 920574629,
+   "street": "Rue Wellington"
+  },
+  {
+   "a": [
+    -1946.62,
+    -961.18
+   ],
+   "b": [
+    -1946.09,
+    -951.36
+   ],
+   "building": "w681930708.0",
+   "category": "bakery",
+   "id": "w681930708.0/5/0",
+   "kind": "mapped",
+   "seed": 2135161159,
+   "street": "Rue Eddy"
+  },
+  {
+   "a": [
+    -1868.79,
+    1396.36
+   ],
+   "b": [
+    -1866.28,
+    1394.24
+   ],
+   "building": "w68588382.0",
+   "category": "shop",
+   "id": "w68588382.0/53/0",
+   "kind": "mapped",
+   "seed": 4210743991,
+   "street": "Somerset Street West"
+  },
+  {
+   "a": [
+    -1873.88,
+    1513.58
+   ],
+   "b": [
+    -1870.52,
+    1520.91
+   ],
+   "building": "w68588549.0",
+   "category": "auto",
+   "id": "w68588549.0/0/1",
+   "kind": "mapped",
+   "seed": 556053035,
+   "street": "Breezehill Avenue North"
+  },
+  {
+   "a": [
+    -2790.0,
+    -1627.7
+   ],
+   "b": [
+    -2797.92,
+    -1628.11
+   ],
+   "building": "w68588611.0",
+   "category": "auto",
+   "id": "w68588611.0/3/6",
+   "kind": "mapped",
+   "seed": 1339831005,
+   "street": "Rue Wìgwàs"
+  },
+  {
+   "a": [
+    -2546.66,
+    -1125.0
+   ],
+   "b": [
+    -2540.61,
+    -1122.24
+   ],
+   "building": "w68588641.0",
+   "category": "pharmacy",
+   "id": "w68588641.0/1/0",
+   "kind": "filler",
+   "seed": 2003322123,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2540.61,
+    -1122.24
+   ],
+   "b": [
+    -2534.56,
+    -1119.48
+   ],
+   "building": "w68588641.0",
+   "category": "pharmacy",
+   "id": "w68588641.0/1/1",
+   "kind": "mapped",
+   "seed": 2538317608,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2903.87,
+    -1560.7
+   ],
+   "b": [
+    -2903.43,
+    -1568.34
+   ],
+   "building": "w68588663.0",
+   "category": "auto",
+   "id": "w68588663.0/10/2",
+   "kind": "mapped",
+   "seed": 2470074543,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2903.43,
+    -1568.34
+   ],
+   "b": [
+    -2903.0,
+    -1575.98
+   ],
+   "building": "w68588663.0",
+   "category": "auto",
+   "id": "w68588663.0/10/3",
+   "kind": "filler",
+   "seed": 1030491613,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2903.0,
+    -1575.98
+   ],
+   "b": [
+    -2902.56,
+    -1583.63
+   ],
+   "building": "w68588663.0",
+   "category": "books_gifts",
+   "id": "w68588663.0/10/4",
+   "kind": "mapped",
+   "seed": 3400523603,
+   "street": "Rue Lois"
+  },
+  {
+   "a": [
+    -2430.21,
+    1284.86
+   ],
+   "b": [
+    -2434.82,
+    1280.65
+   ],
+   "building": "w68588714.0",
+   "category": "home",
+   "id": "w68588714.0/11/0",
+   "kind": "mapped",
+   "seed": 1935381875,
+   "street": "Bayview Station Road"
+  },
+  {
+   "a": [
+    -3066.94,
+    1790.44
+   ],
+   "b": [
+    -3068.84,
+    1794.93
+   ],
+   "building": "w68657413.0",
+   "category": "fast_food",
+   "chain": "Q244457",
+   "id": "w68657413.0/18/0",
+   "kind": "mapped",
+   "seed": 1456359248,
+   "street": "Holland Avenue"
+  },
+  {
+   "a": [
+    -3094.43,
+    1663.54
+   ],
+   "b": [
+    -3091.87,
+    1670.07
+   ],
+   "building": "w68657427.0",
+   "category": "bank",
+   "chain": "Q4736322",
+   "id": "w68657427.0/3/3",
+   "kind": "mapped",
+   "seed": 1935687561,
+   "street": "Tunney's Pasture Driveway"
+  },
+  {
+   "a": [
+    -2331.14,
+    -923.21
+   ],
+   "b": [
+    -2327.68,
+    -915.27
+   ],
+   "building": "w688066050.0",
+   "category": "home",
+   "id": "w688066050.0/0/4",
+   "kind": "mapped",
+   "seed": 1135617859,
+   "street": "Rue Montcalm"
+  },
+  {
+   "a": [
+    -2811.98,
+    -1278.74
+   ],
+   "b": [
+    -2812.18,
+    -1271.43
+   ],
+   "building": "w688995210.0",
+   "category": "health",
+   "id": "w688995210.0/2/1",
+   "kind": "mapped",
+   "seed": 736885240,
+   "street": "Rue Crémazie"
+  },
+  {
+   "a": [
+    -2952.35,
+    -1726.57
+   ],
+   "b": [
+    -2952.82,
+    -1718.09
+   ],
+   "building": "w689188916.0",
+   "category": "health",
+   "id": "w689188916.0/2/0",
+   "kind": "filler",
+   "seed": 2551880206,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2952.82,
+    -1718.09
+   ],
+   "b": [
+    -2953.29,
+    -1709.6
+   ],
+   "building": "w689188916.0",
+   "category": "health",
+   "id": "w689188916.0/2/1",
+   "kind": "filler",
+   "seed": 2852549933,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2953.29,
+    -1709.6
+   ],
+   "b": [
+    -2953.75,
+    -1701.11
+   ],
+   "building": "w689188916.0",
+   "category": "health",
+   "id": "w689188916.0/2/2",
+   "kind": "mapped",
+   "seed": 1021212056,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -2953.75,
+    -1701.11
+   ],
+   "b": [
+    -2954.22,
+    -1692.63
+   ],
+   "building": "w689188916.0",
+   "category": "health",
+   "id": "w689188916.0/2/3",
+   "kind": "filler",
+   "seed": 4001394174,
+   "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3139.21,
+    1784.72
+   ],
+   "b": [
+    -3133.17,
+    1781.13
+   ],
+   "building": "w724761916.0",
+   "category": "cafe",
+   "id": "w724761916.0/2/0",
+   "kind": "mapped",
+   "seed": 846802699,
+   "street": "Scott Street"
+  },
+  {
+   "a": [
+    -1833.19,
+    73.85
+   ],
+   "b": [
+    -1826.38,
+    70.54
+   ],
+   "building": "w742299496.0",
+   "category": "convenience",
+   "id": "w742299496.0/6/2",
+   "kind": "mapped",
+   "seed": 1876338156,
+   "street": "Chaudière Private"
+  },
+  {
+   "a": [
+    -2973.08,
+    -1003.5
+   ],
+   "b": [
+    -2980.47,
+    -1003.82
+   ],
+   "building": "w793638075.0",
+   "category": "clothes",
+   "id": "w793638075.0/0/0",
+   "kind": "mapped",
+   "seed": 2431051680,
+   "street": "Rue Saint-Jean-Bosco"
+  },
+  {
+   "a": [
+    -3136.33,
+    1536.16
+   ],
+   "b": [
+    -3133.69,
+    1542.68
+   ],
+   "building": "w79879851.0",
+   "category": "cafe",
+   "id": "w79879851.0/14/1",
+   "kind": "mapped",
+   "seed": 2924747063,
+   "street": "Tunney's Pasture Driveway"
+  }
+ ],
+ "schema_version": 0,
+ "units": "metres, x east, z south; a to b runs along the face with the street on the right"
+}

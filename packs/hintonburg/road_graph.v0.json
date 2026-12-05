@@ -95586,6 +95586,22 @@
     "osm_base_timestamp": "2026-10-22T23:49:01Z",
     "query": "[out:json][timeout:120];(nwr[\"amenity\"~\"^(police|hospital|fire_station|clinic)$\"](45.4035858,-75.7410173,45.43599,-75.7176992);nwr[\"aeroway\"~\"^(helipad|heliport)$\"](45.4035858,-75.7410173,45.43599,-75.7176992);nwr[\"emergency\"=\"ambulance_station\"](45.4035858,-75.7410173,45.43599,-75.7176992););out center tags;",
     "url": "https://overpass-api.de/api/interpreter"
+   },
+   {
+    "attribution": "© OpenStreetMap contributors",
+    "bbox": [
+     45.4035858,
+     -75.7410173,
+     45.43599,
+     -75.7176992
+    ],
+    "fetched_at": "2026-12-05T14:44:27+00:00",
+    "kind": "overpass",
+    "layer": "storefronts",
+    "license": "ODbL-1.0",
+    "osm_base_timestamp": "2026-12-05T14:42:51Z",
+    "query": "[out:json][timeout:180];(nwr[\"shop\"](45.4035858,-75.7410173,45.43599,-75.7176992);nwr[\"disused:shop\"](45.4035858,-75.7410173,45.43599,-75.7176992);nwr[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|nightclub|pharmacy|bank|bureau_de_change|cinema|dentist|doctors|veterinary|post_office|car_rental)$\"](45.4035858,-75.7410173,45.43599,-75.7176992););out tags center;(way[\"landuse\"=\"retail\"](45.4035858,-75.7410173,45.43599,-75.7176992);relation[\"landuse\"=\"retail\"](45.4035858,-75.7410173,45.43599,-75.7176992););out geom;",
+    "url": "https://overpass-api.de/api/interpreter"
    }
   ],
   "units": "metres, x east, y up, z south"
