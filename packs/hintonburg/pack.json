@@ -7,13 +7,14 @@
   "Code 430 contributors"
  ],
  "build": {
-  "importer": "1581501c74fa",
+  "importer": "75ee47b7381c",
   "inputs": {
    "bridges": "2026-10-22T23:47:01Z",
    "buildings": "2026-10-22T23:47:01Z",
    "parking": "2026-10-22T23:47:56Z",
    "roads": "2026-10-22T23:45:53Z",
    "services": "2026-10-22T23:49:01Z",
+   "storefronts": "2026-12-05T14:42:51Z",
    "vegetation": "2026-10-22T23:47:56Z",
    "water": "2026-10-22T23:45:53Z"
   }
@@ -49,5 +50,5 @@
  "name": "Ottawa Hintonburg",
  "schema_version": 0,
  "type": "map",
- "version": "0.5.1"
+ "version": "0.6.0"
 }

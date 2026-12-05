@@ -1,0 +1,9019 @@
+{
+ "bays": [
+  {
+   "a": [
+    -460.48,
+    1886.9
+   ],
+   "b": [
+    -457.11,
+    1893.66
+   ],
+   "building": "w1032984141.0",
+   "category": "home",
+   "id": "w1032984141.0/3/1",
+   "kind": "mapped",
+   "seed": 3615479025,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -1055.12,
+    2424.04
+   ],
+   "b": [
+    -1058.37,
+    2415.17
+   ],
+   "building": "w1334848838.0",
+   "category": "convenience",
+   "chain": "Q123410085",
+   "id": "w1334848838.0/7/0",
+   "kind": "mapped",
+   "seed": 1600056409,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1439.2,
+    2697.97
+   ],
+   "b": [
+    -1443.29,
+    2691.32
+   ],
+   "building": "w133893353.0",
+   "category": "grocery",
+   "id": "w133893353.0/0/0",
+   "kind": "mapped",
+   "seed": 796540553,
+   "street": "Sherwood Drive"
+  },
+  {
+   "a": [
+    -1443.29,
+    2691.32
+   ],
+   "b": [
+    -1447.38,
+    2684.67
+   ],
+   "building": "w133893353.0",
+   "category": "fast_food",
+   "id": "w133893353.0/0/1",
+   "kind": "mapped",
+   "seed": 3461220669,
+   "street": "Sherwood Drive"
+  },
+  {
+   "a": [
+    -1447.38,
+    2684.67
+   ],
+   "b": [
+    -1453.71,
+    2682.54
+   ],
+   "building": "w133893353.0",
+   "category": "fast_food",
+   "id": "w133893353.0/1/0",
+   "kind": "filler",
+   "seed": 81251787,
+   "street": "Sherwood Drive"
+  },
+  {
+   "a": [
+    -1453.71,
+    2682.54
+   ],
+   "b": [
+    -1460.04,
+    2680.41
+   ],
+   "building": "w133893353.0",
+   "category": "fast_food",
+   "id": "w133893353.0/1/1",
+   "kind": "filler",
+   "seed": 86577255,
+   "street": "Sherwood Drive"
+  },
+  {
+   "a": [
+    -1491.18,
+    2712.36
+   ],
+   "b": [
+    -1487.41,
+    2718.62
+   ],
+   "building": "w133893353.0",
+   "category": "services",
+   "id": "w133893353.0/7/0",
+   "kind": "mapped",
+   "seed": 2177863686,
+   "street": "Bayswater Avenue"
+  },
+  {
+   "a": [
+    -1487.41,
+    2718.62
+   ],
+   "b": [
+    -1483.63,
+    2724.88
+   ],
+   "building": "w133893353.0",
+   "category": "convenience",
+   "id": "w133893353.0/7/1",
+   "kind": "mapped",
+   "seed": 4137975470,
+   "street": "Bayswater Avenue"
+  },
+  {
+   "a": [
+    -1215.61,
+    1957.77
+   ],
+   "b": [
+    -1212.24,
+    1965.84
+   ],
+   "building": "w160492386.0",
+   "category": "restaurant",
+   "id": "w160492386.0/11/0",
+   "kind": "mapped",
+   "seed": 533257247,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1212.24,
+    1965.84
+   ],
+   "b": [
+    -1208.86,
+    1973.9
+   ],
+   "building": "w160492386.0",
+   "category": "cafe",
+   "id": "w160492386.0/11/1",
+   "kind": "mapped",
+   "seed": 3743946667,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1208.86,
+    1973.9
+   ],
+   "b": [
+    -1205.49,
+    1981.97
+   ],
+   "building": "w160492386.0",
+   "category": "convenience",
+   "id": "w160492386.0/11/2",
+   "kind": "mapped",
+   "seed": 2585087419,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1196.61,
+    2004.05
+   ],
+   "b": [
+    -1193.75,
+    2010.88
+   ],
+   "building": "w160492386.0",
+   "category": "cafe",
+   "id": "w160492386.0/23/0",
+   "kind": "filler",
+   "seed": 119509086,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1193.75,
+    2010.88
+   ],
+   "b": [
+    -1190.89,
+    2017.72
+   ],
+   "building": "w160492386.0",
+   "category": "cafe",
+   "chain": "Q37158",
+   "id": "w160492386.0/23/1",
+   "kind": "mapped",
+   "seed": 760944022,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1190.89,
+    2017.72
+   ],
+   "b": [
+    -1188.03,
+    2024.55
+   ],
+   "building": "w160492386.0",
+   "category": "restaurant",
+   "id": "w160492386.0/23/2",
+   "kind": "mapped",
+   "seed": 2414431175,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1188.03,
+    2024.55
+   ],
+   "b": [
+    -1185.17,
+    2031.38
+   ],
+   "building": "w160492386.0",
+   "category": "health",
+   "id": "w160492386.0/23/3",
+   "kind": "mapped",
+   "seed": 3795864690,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1185.17,
+    2031.38
+   ],
+   "b": [
+    -1182.32,
+    2038.22
+   ],
+   "building": "w160492386.0",
+   "category": "hair_beauty",
+   "id": "w160492386.0/23/4",
+   "kind": "mapped",
+   "seed": 2430799737,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1182.32,
+    2038.22
+   ],
+   "b": [
+    -1179.46,
+    2045.05
+   ],
+   "building": "w160492386.0",
+   "category": "bar",
+   "id": "w160492386.0/23/5",
+   "kind": "filler",
+   "seed": 1334672030,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1179.46,
+    2045.05
+   ],
+   "b": [
+    -1176.6,
+    2051.89
+   ],
+   "building": "w160492386.0",
+   "category": "bar",
+   "id": "w160492386.0/23/6",
+   "kind": "mapped",
+   "seed": 597540999,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    475.04,
+    1916.35
+   ],
+   "b": [
+    470.31,
+    1919.16
+   ],
+   "building": "w197584248.0",
+   "category": "books_gifts",
+   "id": "w197584248.0/1/0",
+   "kind": "mapped",
+   "seed": 801384403,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    529.74,
+    1938.12
+   ],
+   "b": [
+    533.08,
+    1945.89
+   ],
+   "building": "w197584249.0",
+   "category": "services",
+   "id": "w197584249.0/2/0",
+   "kind": "mapped",
+   "seed": 337461304,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    533.08,
+    1945.89
+   ],
+   "b": [
+    536.43,
+    1953.66
+   ],
+   "building": "w197584249.0",
+   "category": "bakery",
+   "id": "w197584249.0/2/1",
+   "kind": "mapped",
+   "seed": 945624411,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    536.43,
+    1953.66
+   ],
+   "b": [
+    543.84,
+    1949.25
+   ],
+   "building": "w197584249.0",
+   "category": "bar",
+   "id": "w197584249.0/3/0",
+   "kind": "filler",
+   "seed": 3216211927,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    543.84,
+    1949.25
+   ],
+   "b": [
+    551.25,
+    1944.85
+   ],
+   "building": "w197584249.0",
+   "category": "bar",
+   "id": "w197584249.0/3/1",
+   "kind": "filler",
+   "seed": 1317481446,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    526.09,
+    1928.13
+   ],
+   "b": [
+    529.48,
+    1937.69
+   ],
+   "building": "w197584250.0",
+   "category": "books_gifts",
+   "id": "w197584250.0/2/0",
+   "kind": "mapped",
+   "seed": 1470686198,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    479.8,
+    1914.74
+   ],
+   "b": [
+    483.54,
+    1921.27
+   ],
+   "building": "w197584251.0",
+   "category": "books_gifts",
+   "id": "w197584251.0/1/0",
+   "kind": "filler",
+   "seed": 1336032377,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    483.54,
+    1921.27
+   ],
+   "b": [
+    487.28,
+    1927.8
+   ],
+   "building": "w197584251.0",
+   "category": "books_gifts",
+   "id": "w197584251.0/1/1",
+   "kind": "filler",
+   "seed": 567444289,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    509.31,
+    1932.77
+   ],
+   "b": [
+    507.03,
+    1926.97
+   ],
+   "building": "w197584251.0",
+   "category": "clothes",
+   "id": "w197584251.0/18/0",
+   "kind": "mapped",
+   "seed": 1745299063,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    507.03,
+    1926.97
+   ],
+   "b": [
+    504.74,
+    1921.17
+   ],
+   "building": "w197584251.0",
+   "category": "shop",
+   "id": "w197584251.0/18/1",
+   "kind": "mapped",
+   "seed": 3620624048,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    504.74,
+    1921.17
+   ],
+   "b": [
+    502.46,
+    1915.38
+   ],
+   "building": "w197584251.0",
+   "category": "health",
+   "id": "w197584251.0/18/2",
+   "kind": "mapped",
+   "seed": 3007475687,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    502.46,
+    1915.38
+   ],
+   "b": [
+    500.18,
+    1909.58
+   ],
+   "building": "w197584251.0",
+   "category": "shop",
+   "id": "w197584251.0/18/3",
+   "kind": "mapped",
+   "seed": 376051130,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    500.18,
+    1909.58
+   ],
+   "b": [
+    497.9,
+    1903.78
+   ],
+   "building": "w197584251.0",
+   "category": "grocery",
+   "id": "w197584251.0/18/4",
+   "kind": "mapped",
+   "seed": 545910977,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    497.9,
+    1903.78
+   ],
+   "b": [
+    489.6,
+    1908.49
+   ],
+   "building": "w197584251.0",
+   "category": "books_gifts",
+   "id": "w197584251.0/19/0",
+   "kind": "filler",
+   "seed": 433685691,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    489.6,
+    1908.49
+   ],
+   "b": [
+    481.3,
+    1913.19
+   ],
+   "building": "w197584251.0",
+   "category": "books_gifts",
+   "id": "w197584251.0/19/1",
+   "kind": "filler",
+   "seed": 3190540228,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    519.37,
+    1911.14
+   ],
+   "b": [
+    521.99,
+    1917.47
+   ],
+   "building": "w199282373.0",
+   "category": "clothes",
+   "id": "w199282373.0/6/0",
+   "kind": "mapped",
+   "seed": 3502958039,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    521.99,
+    1917.47
+   ],
+   "b": [
+    524.61,
+    1923.8
+   ],
+   "building": "w199282373.0",
+   "category": "cafe",
+   "id": "w199282373.0/6/1",
+   "kind": "mapped",
+   "seed": 2127516735,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    830.71,
+    2886.55
+   ],
+   "b": [
+    837.22,
+    2882.69
+   ],
+   "building": "w230610467.0",
+   "category": "pharmacy",
+   "id": "w230610467.0/10/0",
+   "kind": "filler",
+   "seed": 2645748157,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    837.22,
+    2882.69
+   ],
+   "b": [
+    843.73,
+    2878.83
+   ],
+   "building": "w230610467.0",
+   "category": "pharmacy",
+   "id": "w230610467.0/10/1",
+   "kind": "filler",
+   "seed": 127126470,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    843.73,
+    2878.83
+   ],
+   "b": [
+    850.24,
+    2874.97
+   ],
+   "building": "w230610467.0",
+   "category": "pharmacy",
+   "id": "w230610467.0/10/2",
+   "kind": "filler",
+   "seed": 460888084,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    850.24,
+    2874.97
+   ],
+   "b": [
+    856.75,
+    2871.1
+   ],
+   "building": "w230610467.0",
+   "category": "pharmacy",
+   "chain": "Q1820137",
+   "id": "w230610467.0/10/3",
+   "kind": "mapped",
+   "seed": 270467213,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    856.25,
+    2870.29
+   ],
+   "b": [
+    864.99,
+    2865.12
+   ],
+   "building": "w230610467.0",
+   "category": "pharmacy",
+   "id": "w230610467.0/12/0",
+   "kind": "filler",
+   "seed": 159464847,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    864.23,
+    2863.8
+   ],
+   "b": [
+    868.73,
+    2861.21
+   ],
+   "building": "w230610467.0",
+   "category": "pharmacy",
+   "id": "w230610467.0/14/0",
+   "kind": "filler",
+   "seed": 3263789875,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    868.73,
+    2861.21
+   ],
+   "b": [
+    865.05,
+    2851.73
+   ],
+   "building": "w230610467.0",
+   "category": "entertainment",
+   "id": "w230610467.0/15/0",
+   "kind": "filler",
+   "seed": 2711794851,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    866.39,
+    2851.19
+   ],
+   "b": [
+    863.67,
+    2844.11
+   ],
+   "building": "w230610467.0",
+   "category": "entertainment",
+   "id": "w230610467.0/17/0",
+   "kind": "filler",
+   "seed": 3952272805,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    863.67,
+    2844.11
+   ],
+   "b": [
+    860.95,
+    2837.03
+   ],
+   "building": "w230610467.0",
+   "category": "entertainment",
+   "id": "w230610467.0/17/1",
+   "kind": "filler",
+   "seed": 3142282734,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    915.78,
+    2971.49
+   ],
+   "b": [
+    911.92,
+    2964.79
+   ],
+   "building": "w230610936.0",
+   "category": "clothes",
+   "id": "w230610936.0/0/0",
+   "kind": "mapped",
+   "seed": 2019421001,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    911.92,
+    2964.79
+   ],
+   "b": [
+    908.06,
+    2958.09
+   ],
+   "building": "w230610936.0",
+   "category": "clothes",
+   "id": "w230610936.0/0/1",
+   "kind": "filler",
+   "seed": 2466123935,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    908.06,
+    2958.09
+   ],
+   "b": [
+    902.22,
+    2961.45
+   ],
+   "building": "w230610936.0",
+   "category": "cafe",
+   "id": "w230610936.0/1/0",
+   "kind": "mapped",
+   "seed": 3598476610,
+   "street": "Hopewell Avenue"
+  },
+  {
+   "a": [
+    902.22,
+    2961.45
+   ],
+   "b": [
+    896.37,
+    2964.8
+   ],
+   "building": "w230610936.0",
+   "category": "cafe",
+   "id": "w230610936.0/1/1",
+   "kind": "filler",
+   "seed": 4168100655,
+   "street": "Hopewell Avenue"
+  },
+  {
+   "a": [
+    896.37,
+    2964.8
+   ],
+   "b": [
+    890.52,
+    2968.16
+   ],
+   "building": "w230610936.0",
+   "category": "cafe",
+   "id": "w230610936.0/1/2",
+   "kind": "filler",
+   "seed": 1753849581,
+   "street": "Hopewell Avenue"
+  },
+  {
+   "a": [
+    842.82,
+    2824.43
+   ],
+   "b": [
+    840.2,
+    2819.75
+   ],
+   "building": "w230610937.0",
+   "category": "clothes",
+   "id": "w230610937.0/1/0",
+   "kind": "filler",
+   "seed": 1459700175,
+   "street": "Euclid Avenue"
+  },
+  {
+   "a": [
+    840.2,
+    2819.75
+   ],
+   "b": [
+    834.46,
+    2822.92
+   ],
+   "building": "w230610937.0",
+   "category": "fast_food",
+   "id": "w230610937.0/2/0",
+   "kind": "filler",
+   "seed": 310471457,
+   "street": "Euclid Avenue"
+  },
+  {
+   "a": [
+    837.08,
+    2827.72
+   ],
+   "b": [
+    833.46,
+    2829.91
+   ],
+   "building": "w230610937.0",
+   "category": "clothes",
+   "id": "w230610937.0/4/0",
+   "kind": "filler",
+   "seed": 2250449799,
+   "street": "Euclid Avenue"
+  },
+  {
+   "a": [
+    832.41,
+    2823.79
+   ],
+   "b": [
+    829.7,
+    2829.54
+   ],
+   "building": "w230610937.0",
+   "category": "shop",
+   "id": "w230610937.0/7/0",
+   "kind": "filler",
+   "seed": 2392139266,
+   "street": "Euclid Avenue"
+  },
+  {
+   "a": [
+    832.12,
+    2830.57
+   ],
+   "b": [
+    828.34,
+    2832.76
+   ],
+   "building": "w230610937.0",
+   "category": "clothes",
+   "id": "w230610937.0/9/0",
+   "kind": "filler",
+   "seed": 3338283098,
+   "street": "Euclid Avenue"
+  },
+  {
+   "a": [
+    860.65,
+    2835.14
+   ],
+   "b": [
+    857.36,
+    2826.67
+   ],
+   "building": "w230610937.0",
+   "category": "entertainment",
+   "id": "w230610937.0/12/0",
+   "kind": "mapped",
+   "seed": 1455759924,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    857.36,
+    2826.67
+   ],
+   "b": [
+    854.07,
+    2818.2
+   ],
+   "building": "w230610937.0",
+   "category": "hair_beauty",
+   "id": "w230610937.0/12/1",
+   "kind": "mapped",
+   "seed": 2716668325,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    854.07,
+    2818.2
+   ],
+   "b": [
+    852.23,
+    2812.85
+   ],
+   "building": "w230610937.0",
+   "category": "bar",
+   "id": "w230610937.0/13/0",
+   "kind": "mapped",
+   "seed": 316255028,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    852.23,
+    2812.85
+   ],
+   "b": [
+    842.01,
+    2818.65
+   ],
+   "building": "w230610937.0",
+   "category": "restaurant",
+   "id": "w230610937.0/14/0",
+   "kind": "filler",
+   "seed": 4210225776,
+   "street": "Euclid Avenue"
+  },
+  {
+   "a": [
+    -1298.69,
+    1846.93
+   ],
+   "b": [
+    -1292.25,
+    1844.32
+   ],
+   "building": "w237108425.0",
+   "category": "hair_beauty",
+   "id": "w237108425.0/17/1",
+   "kind": "mapped",
+   "seed": 3534287966,
+   "street": "St. Anthony Street"
+  },
+  {
+   "a": [
+    -1293.5,
+    1834.33
+   ],
+   "b": [
+    -1296.03,
+    1827.99
+   ],
+   "building": "w237108425.0",
+   "category": "grocery",
+   "id": "w237108425.0/19/1",
+   "kind": "mapped",
+   "seed": 3446278591,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1135.75,
+    2162.74
+   ],
+   "b": [
+    -1132.71,
+    2169.72
+   ],
+   "building": "w237109083.0",
+   "category": "restaurant",
+   "id": "w237109083.0/7/2",
+   "kind": "mapped",
+   "seed": 1531712233,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1132.71,
+    2169.72
+   ],
+   "b": [
+    -1129.67,
+    2176.7
+   ],
+   "building": "w237109083.0",
+   "category": "restaurant",
+   "id": "w237109083.0/7/3",
+   "kind": "filler",
+   "seed": 134662040,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1171.83,
+    2173.23
+   ],
+   "b": [
+    -1175.99,
+    2174.87
+   ],
+   "building": "w237109085.0",
+   "category": "restaurant",
+   "id": "w237109085.0/6/0",
+   "kind": "mapped",
+   "seed": 2397440420,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1149.18,
+    2185.31
+   ],
+   "b": [
+    -1151.87,
+    2179.08
+   ],
+   "building": "w237109086.0",
+   "category": "restaurant",
+   "id": "w237109086.0/1/0",
+   "kind": "mapped",
+   "seed": 2387197569,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1125.51,
+    2183.53
+   ],
+   "b": [
+    -1121.6,
+    2193.56
+   ],
+   "building": "w237109105.0",
+   "category": "shop",
+   "id": "w237109105.0/1/0",
+   "kind": "mapped",
+   "seed": 1114029521,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1243.27,
+    1968.3
+   ],
+   "b": [
+    -1244.29,
+    1965.83
+   ],
+   "building": "w237109321.0",
+   "category": "services",
+   "id": "w237109321.0/0/0",
+   "kind": "mapped",
+   "seed": 525355848,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1244.29,
+    1965.83
+   ],
+   "b": [
+    -1245.32,
+    1963.35
+   ],
+   "building": "w237109321.0",
+   "category": "cafe",
+   "id": "w237109321.0/0/1",
+   "kind": "mapped",
+   "seed": 3994260779,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1246.36,
+    1963.18
+   ],
+   "b": [
+    -1248.35,
+    1958.35
+   ],
+   "building": "w237109322.0",
+   "category": "restaurant",
+   "id": "w237109322.0/0/0",
+   "kind": "mapped",
+   "seed": 2346354927,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1247.7,
+    1957.97
+   ],
+   "b": [
+    -1249.86,
+    1952.79
+   ],
+   "building": "w237109322.0",
+   "category": "restaurant",
+   "id": "w237109322.0/2/0",
+   "kind": "mapped",
+   "seed": 1967168395,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1250.7,
+    1953.17
+   ],
+   "b": [
+    -1252.24,
+    1949.18
+   ],
+   "building": "w237109322.0",
+   "category": "hair_beauty",
+   "id": "w237109322.0/4/0",
+   "kind": "mapped",
+   "seed": 1744647559,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1471.97,
+    2644.42
+   ],
+   "b": [
+    -1461.72,
+    2647.75
+   ],
+   "building": "w241187698.0",
+   "category": "convenience",
+   "id": "w241187698.0/1/0",
+   "kind": "mapped",
+   "seed": 2905413670,
+   "street": "Sherwood Drive"
+  },
+  {
+   "a": [
+    -1444.76,
+    2641.1
+   ],
+   "b": [
+    -1442.12,
+    2633.38
+   ],
+   "building": "w241187698.0",
+   "category": "hair_beauty",
+   "id": "w241187698.0/4/0",
+   "kind": "mapped",
+   "seed": 3409092361,
+   "street": "Breezehill Avenue South"
+  },
+  {
+   "a": [
+    -1442.12,
+    2633.38
+   ],
+   "b": [
+    -1439.48,
+    2625.67
+   ],
+   "building": "w241187698.0",
+   "category": "hair_beauty",
+   "id": "w241187698.0/4/1",
+   "kind": "filler",
+   "seed": 3496827890,
+   "street": "Breezehill Avenue South"
+  },
+  {
+   "a": [
+    -1439.48,
+    2625.67
+   ],
+   "b": [
+    -1446.35,
+    2623.41
+   ],
+   "building": "w241187698.0",
+   "category": "hair_beauty",
+   "id": "w241187698.0/5/0",
+   "kind": "filler",
+   "seed": 173400929,
+   "street": "Breezehill Avenue South"
+  },
+  {
+   "a": [
+    -1446.35,
+    2623.41
+   ],
+   "b": [
+    -1453.23,
+    2621.15
+   ],
+   "building": "w241187698.0",
+   "category": "health",
+   "id": "w241187698.0/5/1",
+   "kind": "filler",
+   "seed": 783884243,
+   "street": "Breezehill Avenue South"
+  },
+  {
+   "a": [
+    -1453.23,
+    2621.15
+   ],
+   "b": [
+    -1460.1,
+    2618.89
+   ],
+   "building": "w241187698.0",
+   "category": "health",
+   "id": "w241187698.0/5/2",
+   "kind": "mapped",
+   "seed": 3744807717,
+   "street": "Breezehill Avenue South"
+  },
+  {
+   "a": [
+    -366.4,
+    2209.42
+   ],
+   "b": [
+    -369.48,
+    2204.17
+   ],
+   "building": "w242714992.0",
+   "category": "pharmacy",
+   "id": "w242714992.0/6/0",
+   "kind": "mapped",
+   "seed": 2488075371,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -420.3,
+    2132.6
+   ],
+   "b": [
+    -428.36,
+    2137.18
+   ],
+   "building": "w242714995.0",
+   "category": "shop",
+   "id": "w242714995.0/3/0",
+   "kind": "mapped",
+   "seed": 1396032884,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    608.02,
+    2253.08
+   ],
+   "b": [
+    613.47,
+    2251.09
+   ],
+   "building": "w250694723.0",
+   "category": "fast_food",
+   "id": "w250694723.0/0/0",
+   "kind": "filler",
+   "seed": 990258502,
+   "street": "Holmwood Avenue"
+  },
+  {
+   "a": [
+    612.66,
+    2248.86
+   ],
+   "b": [
+    619.63,
+    2246.32
+   ],
+   "building": "w250694723.0",
+   "category": "restaurant",
+   "id": "w250694723.0/2/0",
+   "kind": "filler",
+   "seed": 242839479,
+   "street": "Holmwood Avenue"
+  },
+  {
+   "a": [
+    619.63,
+    2246.32
+   ],
+   "b": [
+    616.62,
+    2239.26
+   ],
+   "building": "w250694723.0",
+   "category": "fast_food",
+   "id": "w250694723.0/3/0",
+   "kind": "filler",
+   "seed": 2626583400,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    616.62,
+    2239.26
+   ],
+   "b": [
+    613.62,
+    2232.21
+   ],
+   "building": "w250694723.0",
+   "category": "fast_food",
+   "id": "w250694723.0/3/1",
+   "kind": "mapped",
+   "seed": 3251044610,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    613.62,
+    2232.21
+   ],
+   "b": [
+    610.61,
+    2225.16
+   ],
+   "building": "w250694723.0",
+   "category": "fast_food",
+   "id": "w250694723.0/3/2",
+   "kind": "filler",
+   "seed": 4283564681,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    718.13,
+    2476.49
+   ],
+   "b": [
+    715.22,
+    2468.21
+   ],
+   "building": "w250696133.0",
+   "category": "hair_beauty",
+   "id": "w250696133.0/10/0",
+   "kind": "mapped",
+   "seed": 2804424499,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    -1039.96,
+    2460.51
+   ],
+   "b": [
+    -1042.47,
+    2454.49
+   ],
+   "building": "w258269293.0",
+   "category": "bank",
+   "chain": "Q666694",
+   "id": "w258269293.0/10/2",
+   "kind": "mapped",
+   "seed": 4018413561,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1041.6,
+    2453.61
+   ],
+   "b": [
+    -1045.82,
+    2443.57
+   ],
+   "building": "w258269293.0",
+   "category": "bank",
+   "id": "w258269293.0/14/0",
+   "kind": "filler",
+   "seed": 1277426522,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1106.74,
+    2284.39
+   ],
+   "b": [
+    -1109.67,
+    2277.16
+   ],
+   "building": "w258269793.0",
+   "category": "restaurant",
+   "id": "w258269793.0/0/0",
+   "kind": "filler",
+   "seed": 3618428980,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1113.43,
+    2287.25
+   ],
+   "b": [
+    -1106.74,
+    2284.39
+   ],
+   "building": "w258269793.0",
+   "category": "books_gifts",
+   "id": "w258269793.0/4/3",
+   "kind": "mapped",
+   "seed": 4060305472,
+   "street": "Pamilla Street"
+  },
+  {
+   "a": [
+    -1106.69,
+    2221.77
+   ],
+   "b": [
+    -1104.15,
+    2227.79
+   ],
+   "building": "w258269796.0",
+   "category": "bank",
+   "id": "w258269796.0/2/0",
+   "kind": "filler",
+   "seed": 3100604736,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1104.15,
+    2227.79
+   ],
+   "b": [
+    -1101.62,
+    2233.81
+   ],
+   "building": "w258269796.0",
+   "category": "bank",
+   "chain": "Q451476",
+   "id": "w258269796.0/2/1",
+   "kind": "mapped",
+   "seed": 2353023054,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1101.62,
+    2233.81
+   ],
+   "b": [
+    -1099.08,
+    2239.83
+   ],
+   "building": "w258269796.0",
+   "category": "health",
+   "id": "w258269796.0/2/2",
+   "kind": "mapped",
+   "seed": 451668717,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1125.18,
+    2242.51
+   ],
+   "b": [
+    -1128.02,
+    2235.5
+   ],
+   "building": "w258269797.0",
+   "category": "restaurant",
+   "id": "w258269797.0/3/0",
+   "kind": "filler",
+   "seed": 393698962,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1128.02,
+    2235.5
+   ],
+   "b": [
+    -1130.87,
+    2228.49
+   ],
+   "building": "w258269797.0",
+   "category": "restaurant",
+   "id": "w258269797.0/3/1",
+   "kind": "mapped",
+   "seed": 951246337,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1222.68,
+    2006.47
+   ],
+   "b": [
+    -1226.36,
+    2008.02
+   ],
+   "building": "w258269889.0",
+   "category": "cafe",
+   "id": "w258269889.0/3/0",
+   "kind": "mapped",
+   "seed": 3385302949,
+   "street": "George Street West"
+  },
+  {
+   "a": [
+    -1226.36,
+    2008.02
+   ],
+   "b": [
+    -1230.04,
+    2009.57
+   ],
+   "building": "w258269889.0",
+   "category": "cafe",
+   "id": "w258269889.0/3/1",
+   "kind": "mapped",
+   "seed": 2071303894,
+   "street": "George Street West"
+  },
+  {
+   "a": [
+    -1147.26,
+    2131.05
+   ],
+   "b": [
+    -1141.2,
+    2128.67
+   ],
+   "building": "w258270128.0",
+   "category": "shop",
+   "id": "w258270128.0/2/0",
+   "kind": "vacant",
+   "seed": 2812563085,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1096.12,
+    2138.95
+   ],
+   "b": [
+    -1102.44,
+    2141.46
+   ],
+   "building": "w258270130.0",
+   "category": "auto",
+   "id": "w258270130.0/1/0",
+   "kind": "mapped",
+   "seed": 1805150249,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1068.24,
+    2119.5
+   ],
+   "b": [
+    -1074.25,
+    2121.96
+   ],
+   "building": "w258271690.0",
+   "category": "bakery",
+   "id": "w258271690.0/2/0",
+   "kind": "filler",
+   "seed": 3383010601,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1074.25,
+    2121.96
+   ],
+   "b": [
+    -1080.27,
+    2124.41
+   ],
+   "building": "w258271690.0",
+   "category": "auto",
+   "id": "w258271690.0/2/1",
+   "kind": "filler",
+   "seed": 2961270969,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1080.27,
+    2124.41
+   ],
+   "b": [
+    -1086.28,
+    2126.87
+   ],
+   "building": "w258271690.0",
+   "category": "auto",
+   "id": "w258271690.0/2/2",
+   "kind": "filler",
+   "seed": 1835703334,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1021.51,
+    2100.94
+   ],
+   "b": [
+    -1029.59,
+    2104.22
+   ],
+   "building": "w258271691.0",
+   "category": "restaurant",
+   "id": "w258271691.0/0/0",
+   "kind": "mapped",
+   "seed": 2125533136,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1014.61,
+    2097.33
+   ],
+   "b": [
+    -1021.07,
+    2099.93
+   ],
+   "building": "w258271692.0",
+   "category": "restaurant",
+   "id": "w258271692.0/1/0",
+   "kind": "filler",
+   "seed": 3191870236,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1022.4,
+    2123.8
+   ],
+   "b": [
+    -1031.35,
+    2127.07
+   ],
+   "building": "w258271693.0",
+   "category": "auto",
+   "id": "w258271693.0/2/0",
+   "kind": "mapped",
+   "seed": 2892616651,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -998.12,
+    2091.18
+   ],
+   "b": [
+    -1008.2,
+    2095.12
+   ],
+   "building": "w258271694.0",
+   "category": "cafe",
+   "id": "w258271694.0/2/0",
+   "kind": "mapped",
+   "seed": 1288748471,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -988.56,
+    2106.86
+   ],
+   "b": [
+    -991.91,
+    2098.66
+   ],
+   "building": "w258271696.0",
+   "category": "restaurant",
+   "id": "w258271696.0/1/0",
+   "kind": "mapped",
+   "seed": 4160307037,
+   "street": "Rochester Street"
+  },
+  {
+   "a": [
+    -991.91,
+    2098.66
+   ],
+   "b": [
+    -999.83,
+    2101.87
+   ],
+   "building": "w258271696.0",
+   "category": "cafe",
+   "id": "w258271696.0/2/0",
+   "kind": "filler",
+   "seed": 2960138105,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -999.83,
+    2101.87
+   ],
+   "b": [
+    -1007.74,
+    2105.08
+   ],
+   "building": "w258271696.0",
+   "category": "cafe",
+   "id": "w258271696.0/2/1",
+   "kind": "filler",
+   "seed": 1560306213,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1094.99,
+    2312.08
+   ],
+   "b": [
+    -1096.79,
+    2307.59
+   ],
+   "building": "w258271962.0",
+   "category": "bar",
+   "id": "w258271962.0/1/0",
+   "kind": "filler",
+   "seed": 1590032721,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1096.79,
+    2307.59
+   ],
+   "b": [
+    -1104.69,
+    2310.73
+   ],
+   "building": "w258271962.0",
+   "category": "shop",
+   "id": "w258271962.0/2/0",
+   "kind": "vacant",
+   "seed": 1954195584,
+   "street": "Pamilla Street"
+  },
+  {
+   "a": [
+    -1092.84,
+    2317.8
+   ],
+   "b": [
+    -1094.87,
+    2312.6
+   ],
+   "building": "w258271963.0",
+   "category": "bar",
+   "id": "w258271963.0/1/0",
+   "kind": "mapped",
+   "seed": 2310345592,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1090.56,
+    2323.82
+   ],
+   "b": [
+    -1092.58,
+    2319.01
+   ],
+   "building": "w258271964.0",
+   "category": "clothes",
+   "id": "w258271964.0/1/0",
+   "kind": "mapped",
+   "seed": 981684655,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1367.58,
+    2215.82
+   ],
+   "b": [
+    -1359.53,
+    2212.7
+   ],
+   "building": "w258320391.0",
+   "category": "grocery",
+   "id": "w258320391.0/2/0",
+   "kind": "mapped",
+   "seed": 3835070685,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1060.52,
+    2323.0
+   ],
+   "b": [
+    -1058.46,
+    2328.15
+   ],
+   "building": "w258322170.0",
+   "category": "restaurant",
+   "id": "w258322170.0/2/0",
+   "kind": "mapped",
+   "seed": 4045742749,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1072.03,
+    2292.02
+   ],
+   "b": [
+    -1078.47,
+    2294.75
+   ],
+   "building": "w258479288.0",
+   "category": "home",
+   "id": "w258479288.0/6/1",
+   "kind": "mapped",
+   "seed": 2506854330,
+   "street": "Pamilla Street"
+  },
+  {
+   "a": [
+    -1091.34,
+    2439.72
+   ],
+   "b": [
+    -1083.8,
+    2436.68
+   ],
+   "building": "w258479296.0",
+   "category": "clothes",
+   "id": "w258479296.0/16/0",
+   "kind": "mapped",
+   "seed": 2431525646,
+   "street": "Sidney Street"
+  },
+  {
+   "a": [
+    -1082.22,
+    2435.92
+   ],
+   "b": [
+    -1077.43,
+    2433.96
+   ],
+   "building": "w258479296.0",
+   "category": "hair_beauty",
+   "id": "w258479296.0/20/0",
+   "kind": "mapped",
+   "seed": 3311690037,
+   "street": "Sidney Street"
+  },
+  {
+   "a": [
+    1158.68,
+    3289.02
+   ],
+   "b": [
+    1152.9,
+    3282.58
+   ],
+   "building": "w259456329.0",
+   "category": "fast_food",
+   "id": "w259456329.0/3/0",
+   "kind": "filler",
+   "seed": 2515470468,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1152.9,
+    3282.58
+   ],
+   "b": [
+    1147.13,
+    3276.15
+   ],
+   "building": "w259456329.0",
+   "category": "fast_food",
+   "id": "w259456329.0/3/1",
+   "kind": "filler",
+   "seed": 4278280776,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1103.1,
+    3267.39
+   ],
+   "b": [
+    1110.02,
+    3261.45
+   ],
+   "building": "w259456330.0",
+   "category": "convenience",
+   "id": "w259456330.0/1/0",
+   "kind": "filler",
+   "seed": 1257778533,
+   "street": "Chesley Street"
+  },
+  {
+   "a": [
+    1110.02,
+    3261.45
+   ],
+   "b": [
+    1116.93,
+    3255.5
+   ],
+   "building": "w259456330.0",
+   "category": "cafe",
+   "id": "w259456330.0/1/1",
+   "kind": "filler",
+   "seed": 2950767813,
+   "street": "Chesley Street"
+  },
+  {
+   "a": [
+    1116.93,
+    3255.5
+   ],
+   "b": [
+    1123.84,
+    3249.56
+   ],
+   "building": "w259456330.0",
+   "category": "cafe",
+   "id": "w259456330.0/1/2",
+   "kind": "filler",
+   "seed": 2063462128,
+   "street": "Chesley Street"
+  },
+  {
+   "a": [
+    1123.84,
+    3249.56
+   ],
+   "b": [
+    1119.4,
+    3244.56
+   ],
+   "building": "w259456330.0",
+   "category": "shop",
+   "id": "w259456330.0/2/0",
+   "kind": "mapped",
+   "seed": 1783709349,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1119.4,
+    3244.56
+   ],
+   "b": [
+    1114.95,
+    3239.56
+   ],
+   "building": "w259456330.0",
+   "category": "shop",
+   "id": "w259456330.0/2/1",
+   "kind": "filler",
+   "seed": 3952372135,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1114.95,
+    3239.56
+   ],
+   "b": [
+    1110.51,
+    3234.56
+   ],
+   "building": "w259456330.0",
+   "category": "books_gifts",
+   "id": "w259456330.0/2/2",
+   "kind": "filler",
+   "seed": 2110468070,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1173.32,
+    3307.75
+   ],
+   "b": [
+    1168.8,
+    3302.48
+   ],
+   "building": "w259456820.0",
+   "category": "fast_food",
+   "id": "w259456820.0/0/0",
+   "kind": "filler",
+   "seed": 4259108870,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1168.8,
+    3302.48
+   ],
+   "b": [
+    1164.28,
+    3297.21
+   ],
+   "building": "w259456820.0",
+   "category": "fast_food",
+   "chain": "Q1141226",
+   "id": "w259456820.0/0/1",
+   "kind": "mapped",
+   "seed": 3325325901,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1208.97,
+    3297.22
+   ],
+   "b": [
+    1213.86,
+    3292.99
+   ],
+   "building": "w259456821.0",
+   "category": "auto",
+   "chain": "Q6192247",
+   "id": "w259456821.0/3/0",
+   "kind": "mapped",
+   "seed": 2636817900,
+   "street": "Riverdale Avenue"
+  },
+  {
+   "a": [
+    1213.86,
+    3292.99
+   ],
+   "b": [
+    1218.75,
+    3288.75
+   ],
+   "building": "w259456821.0",
+   "category": "auto",
+   "id": "w259456821.0/3/1",
+   "kind": "filler",
+   "seed": 2534708961,
+   "street": "Riverdale Avenue"
+  },
+  {
+   "a": [
+    1218.75,
+    3288.75
+   ],
+   "b": [
+    1211.39,
+    3280.36
+   ],
+   "building": "w259456821.0",
+   "category": "auto",
+   "id": "w259456821.0/4/0",
+   "kind": "filler",
+   "seed": 3850127988,
+   "street": "Riverdale Avenue"
+  },
+  {
+   "a": [
+    1198.06,
+    3292.02
+   ],
+   "b": [
+    1204.03,
+    3298.85
+   ],
+   "building": "w259456821.0",
+   "category": "fast_food",
+   "id": "w259456821.0/6/0",
+   "kind": "filler",
+   "seed": 400172026,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1160.23,
+    3262.27
+   ],
+   "b": [
+    1164.42,
+    3267.19
+   ],
+   "building": "w259456822.0",
+   "category": "fast_food",
+   "id": "w259456822.0/5/0",
+   "kind": "mapped",
+   "seed": 3398039667,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    -1239.79,
+    1996.1
+   ],
+   "b": [
+    -1234.19,
+    1993.88
+   ],
+   "building": "w262858626.0",
+   "category": "liquor",
+   "id": "w262858626.0/3/0",
+   "kind": "mapped",
+   "seed": 3106233399,
+   "street": "George Street West"
+  },
+  {
+   "a": [
+    -1246.53,
+    1988.34
+   ],
+   "b": [
+    -1240.11,
+    1985.79
+   ],
+   "building": "w262859156.0",
+   "category": "shop",
+   "id": "w262859156.0/0/0",
+   "kind": "vacant",
+   "seed": 1877945073,
+   "street": "George Street West"
+  },
+  {
+   "a": [
+    -1240.11,
+    1985.79
+   ],
+   "b": [
+    -1233.69,
+    1983.23
+   ],
+   "building": "w262859156.0",
+   "category": "hair_beauty",
+   "id": "w262859156.0/0/1",
+   "kind": "filler",
+   "seed": 3562365728,
+   "street": "George Street West"
+  },
+  {
+   "a": [
+    -1249.26,
+    1980.52
+   ],
+   "b": [
+    -1238.47,
+    1975.82
+   ],
+   "building": "w262859158.0",
+   "category": "hair_beauty",
+   "id": "w262859158.0/1/0",
+   "kind": "mapped",
+   "seed": 2971315921,
+   "street": "George Street West"
+  },
+  {
+   "a": [
+    -1238.47,
+    1975.82
+   ],
+   "b": [
+    -1240.91,
+    1970.25
+   ],
+   "building": "w262859158.0",
+   "category": "fast_food",
+   "id": "w262859158.0/2/0",
+   "kind": "mapped",
+   "seed": 3494279034,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1300.76,
+    1950.95
+   ],
+   "b": [
+    -1308.73,
+    1954.1
+   ],
+   "building": "w262859823.0",
+   "category": "auto",
+   "id": "w262859823.0/0/0",
+   "kind": "mapped",
+   "seed": 1028731836,
+   "street": "Young Street East"
+  },
+  {
+   "a": [
+    -1296.03,
+    1827.99
+   ],
+   "b": [
+    -1299.05,
+    1820.45
+   ],
+   "building": "w262861357.0",
+   "category": "fast_food",
+   "chain": "Q550258",
+   "id": "w262861357.0/3/0",
+   "kind": "mapped",
+   "seed": 2430955657,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1299.05,
+    1820.45
+   ],
+   "b": [
+    -1302.07,
+    1812.91
+   ],
+   "building": "w262861357.0",
+   "category": "health",
+   "id": "w262861357.0/3/1",
+   "kind": "mapped",
+   "seed": 2386789520,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1210.67,
+    2069.52
+   ],
+   "b": [
+    -1204.19,
+    2066.53
+   ],
+   "building": "w262866731.0",
+   "category": "restaurant",
+   "id": "w262866731.0/1/0",
+   "kind": "mapped",
+   "seed": 3675986979,
+   "street": "Aberdeen Street"
+  },
+  {
+   "a": [
+    -1208.36,
+    2042.49
+   ],
+   "b": [
+    -1210.47,
+    2036.96
+   ],
+   "building": "w262866732.0",
+   "category": "restaurant",
+   "id": "w262866732.0/3/0",
+   "kind": "filler",
+   "seed": 904765205,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1210.47,
+    2036.96
+   ],
+   "b": [
+    -1217.15,
+    2039.44
+   ],
+   "building": "w262866732.0",
+   "category": "restaurant",
+   "id": "w262866732.0/4/0",
+   "kind": "mapped",
+   "seed": 3239495812,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1216.48,
+    2037.65
+   ],
+   "b": [
+    -1218.34,
+    2033.31
+   ],
+   "building": "w262866733.0",
+   "category": "restaurant",
+   "id": "w262866733.0/0/0",
+   "kind": "mapped",
+   "seed": 884740029,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1175.5,
+    1971.24
+   ],
+   "b": [
+    -1174.19,
+    1973.58
+   ],
+   "building": "w262866932.0",
+   "category": "health",
+   "id": "w262866932.0/5/0",
+   "kind": "mapped",
+   "seed": 4269306869,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -448.53,
+    2113.82
+   ],
+   "b": [
+    -441.45,
+    2109.55
+   ],
+   "building": "w262867474.0",
+   "category": "health",
+   "id": "w262867474.0/0/0",
+   "kind": "mapped",
+   "seed": 3063988086,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1203.16,
+    2054.89
+   ],
+   "b": [
+    -1205.31,
+    2049.47
+   ],
+   "building": "w262918700.0",
+   "category": "hair_beauty",
+   "id": "w262918700.0/5/0",
+   "kind": "mapped",
+   "seed": 159226592,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1200.37,
+    2086.9
+   ],
+   "b": [
+    -1210.44,
+    2091.02
+   ],
+   "building": "w262919064.0",
+   "category": "auto",
+   "id": "w262919064.0/1/0",
+   "kind": "mapped",
+   "seed": 3413117910,
+   "street": "Aberdeen Street"
+  },
+  {
+   "a": [
+    -1066.78,
+    2383.06
+   ],
+   "b": [
+    -1069.45,
+    2376.55
+   ],
+   "building": "w262919656.0",
+   "category": "health",
+   "id": "w262919656.0/3/0",
+   "kind": "mapped",
+   "seed": 1163353096,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    917.69,
+    2866.25
+   ],
+   "b": [
+    910.89,
+    2870.32
+   ],
+   "building": "w264160375.0",
+   "category": "hair_beauty",
+   "id": "w264160375.0/3/0",
+   "kind": "filler",
+   "seed": 3864843260,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    896.53,
+    2878.52
+   ],
+   "b": [
+    899.85,
+    2886.98
+   ],
+   "building": "w264160375.0",
+   "category": "hair_beauty",
+   "id": "w264160375.0/5/0",
+   "kind": "mapped",
+   "seed": 1888917985,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    908.04,
+    2864.44
+   ],
+   "b": [
+    901.02,
+    2868.33
+   ],
+   "building": "w264161430.0",
+   "category": "cafe",
+   "id": "w264161430.0/0/0",
+   "kind": "filler",
+   "seed": 3378624284,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    901.02,
+    2868.33
+   ],
+   "b": [
+    894.0,
+    2872.22
+   ],
+   "building": "w264161430.0",
+   "category": "convenience",
+   "id": "w264161430.0/0/1",
+   "kind": "filler",
+   "seed": 2733760565,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    894.0,
+    2872.22
+   ],
+   "b": [
+    896.53,
+    2878.52
+   ],
+   "building": "w264161430.0",
+   "category": "restaurant",
+   "id": "w264161430.0/1/0",
+   "kind": "mapped",
+   "seed": 88181932,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    910.89,
+    2870.32
+   ],
+   "b": [
+    908.04,
+    2864.44
+   ],
+   "building": "w264161430.0",
+   "category": "convenience",
+   "id": "w264161430.0/3/0",
+   "kind": "filler",
+   "seed": 3769213473,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    917.35,
+    2930.4
+   ],
+   "b": [
+    921.75,
+    2941.43
+   ],
+   "building": "w264161431.0",
+   "category": "sports_bikes",
+   "id": "w264161431.0/5/0",
+   "kind": "mapped",
+   "seed": 3794606314,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    424.01,
+    1831.15
+   ],
+   "b": [
+    428.41,
+    1828.67
+   ],
+   "building": "w289201001.0",
+   "category": "restaurant",
+   "id": "w289201001.0/0/0",
+   "kind": "mapped",
+   "seed": 2611794405,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    428.41,
+    1828.67
+   ],
+   "b": [
+    432.82,
+    1826.19
+   ],
+   "building": "w289201001.0",
+   "category": "bakery",
+   "id": "w289201001.0/0/1",
+   "kind": "mapped",
+   "seed": 4291202591,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    432.82,
+    1826.19
+   ],
+   "b": [
+    437.22,
+    1823.71
+   ],
+   "building": "w289201001.0",
+   "category": "restaurant",
+   "id": "w289201001.0/0/2",
+   "kind": "mapped",
+   "seed": 1384665000,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    437.87,
+    1821.27
+   ],
+   "b": [
+    444.63,
+    1817.44
+   ],
+   "building": "w289201002.0",
+   "category": "restaurant",
+   "id": "w289201002.0/6/0",
+   "kind": "filler",
+   "seed": 1985602780,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    444.32,
+    1816.88
+   ],
+   "b": [
+    447.86,
+    1814.8
+   ],
+   "building": "w289201002.0",
+   "category": "restaurant",
+   "id": "w289201002.0/8/0",
+   "kind": "filler",
+   "seed": 2126345030,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    449.48,
+    1817.71
+   ],
+   "b": [
+    455.26,
+    1814.42
+   ],
+   "building": "w289201002.0",
+   "category": "restaurant",
+   "id": "w289201002.0/10/0",
+   "kind": "filler",
+   "seed": 1284433586,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    455.26,
+    1814.42
+   ],
+   "b": [
+    461.04,
+    1811.14
+   ],
+   "building": "w289201002.0",
+   "category": "restaurant",
+   "id": "w289201002.0/10/1",
+   "kind": "filler",
+   "seed": 4083946278,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    460.44,
+    1808.13
+   ],
+   "b": [
+    457.49,
+    1800.69
+   ],
+   "building": "w289201002.0",
+   "category": "restaurant",
+   "id": "w289201002.0/13/0",
+   "kind": "mapped",
+   "seed": 1976381945,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    457.49,
+    1800.69
+   ],
+   "b": [
+    454.53,
+    1793.24
+   ],
+   "building": "w289201002.0",
+   "category": "shop",
+   "id": "w289201002.0/13/1",
+   "kind": "mapped",
+   "seed": 1225092971,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    454.53,
+    1793.24
+   ],
+   "b": [
+    451.57,
+    1785.79
+   ],
+   "building": "w289201002.0",
+   "category": "hair_beauty",
+   "id": "w289201002.0/13/2",
+   "kind": "mapped",
+   "seed": 3440757086,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    451.57,
+    1785.79
+   ],
+   "b": [
+    448.61,
+    1778.35
+   ],
+   "building": "w289201002.0",
+   "category": "shop",
+   "id": "w289201002.0/13/3",
+   "kind": "mapped",
+   "seed": 2700925748,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    448.61,
+    1778.35
+   ],
+   "b": [
+    445.66,
+    1770.9
+   ],
+   "building": "w289201002.0",
+   "category": "home",
+   "chain": "Q3139611",
+   "id": "w289201002.0/13/4",
+   "kind": "mapped",
+   "seed": 892293360,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    592.66,
+    2044.53
+   ],
+   "b": [
+    587.1,
+    2047.86
+   ],
+   "building": "w289487214.0",
+   "category": "convenience",
+   "id": "w289487214.0/0/0",
+   "kind": "filler",
+   "seed": 3859293274,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    587.1,
+    2047.86
+   ],
+   "b": [
+    581.55,
+    2051.2
+   ],
+   "building": "w289487214.0",
+   "category": "liquor",
+   "id": "w289487214.0/0/1",
+   "kind": "filler",
+   "seed": 315669930,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    581.55,
+    2051.2
+   ],
+   "b": [
+    576.0,
+    2054.54
+   ],
+   "building": "w289487214.0",
+   "category": "liquor",
+   "id": "w289487214.0/0/2",
+   "kind": "filler",
+   "seed": 1856957257,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    576.0,
+    2054.54
+   ],
+   "b": [
+    578.11,
+    2059.92
+   ],
+   "building": "w289487214.0",
+   "category": "fast_food",
+   "chain": "Q38076",
+   "id": "w289487214.0/1/0",
+   "kind": "mapped",
+   "seed": 1161705639,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    578.11,
+    2059.92
+   ],
+   "b": [
+    580.23,
+    2065.3
+   ],
+   "building": "w289487214.0",
+   "category": "fast_food",
+   "chain": "Q191615",
+   "id": "w289487214.0/1/1",
+   "kind": "mapped",
+   "seed": 2876406358,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    580.23,
+    2065.3
+   ],
+   "b": [
+    582.34,
+    2070.68
+   ],
+   "building": "w289487214.0",
+   "category": "pharmacy",
+   "id": "w289487214.0/1/2",
+   "kind": "mapped",
+   "seed": 3188068572,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    582.34,
+    2070.68
+   ],
+   "b": [
+    584.45,
+    2076.06
+   ],
+   "building": "w289487214.0",
+   "category": "hair_beauty",
+   "id": "w289487214.0/1/3",
+   "kind": "mapped",
+   "seed": 1567097636,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    595.46,
+    2037.18
+   ],
+   "b": [
+    590.21,
+    2039.98
+   ],
+   "building": "w289487214.0",
+   "category": "hair_beauty",
+   "id": "w289487214.0/5/0",
+   "kind": "filler",
+   "seed": 2859743164,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    590.21,
+    2039.98
+   ],
+   "b": [
+    592.66,
+    2044.53
+   ],
+   "building": "w289487214.0",
+   "category": "clothes",
+   "id": "w289487214.0/6/0",
+   "kind": "filler",
+   "seed": 279822994,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    555.37,
+    1964.94
+   ],
+   "b": [
+    549.98,
+    1967.78
+   ],
+   "building": "w289487260.0",
+   "category": "bank",
+   "id": "w289487260.0/3/0",
+   "kind": "filler",
+   "seed": 3233847959,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    549.98,
+    1967.78
+   ],
+   "b": [
+    544.6,
+    1970.62
+   ],
+   "building": "w289487260.0",
+   "category": "bank",
+   "id": "w289487260.0/3/1",
+   "kind": "filler",
+   "seed": 2822082050,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    543.56,
+    1973.06
+   ],
+   "b": [
+    546.06,
+    1979.45
+   ],
+   "building": "w289487260.0",
+   "category": "restaurant",
+   "id": "w289487260.0/5/0",
+   "kind": "mapped",
+   "seed": 1785793011,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    546.06,
+    1979.45
+   ],
+   "b": [
+    548.56,
+    1985.85
+   ],
+   "building": "w289487260.0",
+   "category": "restaurant",
+   "id": "w289487260.0/5/1",
+   "kind": "mapped",
+   "seed": 649691861,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    548.56,
+    1985.85
+   ],
+   "b": [
+    551.06,
+    1992.24
+   ],
+   "building": "w289487260.0",
+   "category": "bakery",
+   "id": "w289487260.0/5/2",
+   "kind": "mapped",
+   "seed": 2882727315,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    551.06,
+    1992.24
+   ],
+   "b": [
+    553.55,
+    1998.64
+   ],
+   "building": "w289487260.0",
+   "category": "fast_food",
+   "chain": "Q64840990",
+   "id": "w289487260.0/5/3",
+   "kind": "mapped",
+   "seed": 102651749,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    553.55,
+    1998.64
+   ],
+   "b": [
+    556.05,
+    2005.04
+   ],
+   "building": "w289487260.0",
+   "category": "health",
+   "id": "w289487260.0/5/4",
+   "kind": "mapped",
+   "seed": 2237213994,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    556.05,
+    2005.04
+   ],
+   "b": [
+    558.55,
+    2011.43
+   ],
+   "building": "w289487260.0",
+   "category": "clothes",
+   "id": "w289487260.0/5/5",
+   "kind": "mapped",
+   "seed": 3988100103,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    558.55,
+    2011.43
+   ],
+   "b": [
+    561.05,
+    2017.83
+   ],
+   "building": "w289487260.0",
+   "category": "convenience",
+   "id": "w289487260.0/5/6",
+   "kind": "mapped",
+   "seed": 962235909,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    561.05,
+    2017.83
+   ],
+   "b": [
+    563.55,
+    2024.22
+   ],
+   "building": "w289487260.0",
+   "category": "cafe",
+   "id": "w289487260.0/5/7",
+   "kind": "mapped",
+   "seed": 3530990814,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    563.55,
+    2024.22
+   ],
+   "b": [
+    567.95,
+    2021.82
+   ],
+   "building": "w289487260.0",
+   "category": "convenience",
+   "id": "w289487260.0/6/0",
+   "kind": "filler",
+   "seed": 1939558415,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    568.65,
+    2023.16
+   ],
+   "b": [
+    573.76,
+    2020.2
+   ],
+   "building": "w289487260.0",
+   "category": "convenience",
+   "id": "w289487260.0/8/0",
+   "kind": "filler",
+   "seed": 1937117109,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    572.91,
+    2018.86
+   ],
+   "b": [
+    577.38,
+    2016.11
+   ],
+   "building": "w289487260.0",
+   "category": "restaurant",
+   "id": "w289487260.0/10/0",
+   "kind": "filler",
+   "seed": 2650934700,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    556.6,
+    1873.97
+   ],
+   "b": [
+    550.82,
+    1877.13
+   ],
+   "building": "w292444375.0",
+   "category": "services",
+   "chain": "Q1032001",
+   "id": "w292444375.0/0/0",
+   "kind": "mapped",
+   "seed": 2123187790,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    550.82,
+    1877.13
+   ],
+   "b": [
+    545.04,
+    1880.29
+   ],
+   "building": "w292444375.0",
+   "category": "restaurant",
+   "id": "w292444375.0/0/1",
+   "kind": "mapped",
+   "seed": 357713787,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    487.22,
+    1878.71
+   ],
+   "b": [
+    484.49,
+    1870.51
+   ],
+   "building": "w292444389.0",
+   "category": "hair_beauty",
+   "id": "w292444389.0/0/0",
+   "kind": "mapped",
+   "seed": 97971758,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    535.51,
+    2004.6
+   ],
+   "b": [
+    532.52,
+    1999.26
+   ],
+   "building": "w292444526.0",
+   "category": "hair_beauty",
+   "id": "w292444526.0/0/0",
+   "kind": "filler",
+   "seed": 2936967792,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    532.52,
+    1999.26
+   ],
+   "b": [
+    529.53,
+    1993.92
+   ],
+   "building": "w292444526.0",
+   "category": "hair_beauty",
+   "id": "w292444526.0/0/1",
+   "kind": "filler",
+   "seed": 2497846815,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    529.53,
+    1993.92
+   ],
+   "b": [
+    523.11,
+    1997.68
+   ],
+   "building": "w292444526.0",
+   "category": "bank",
+   "id": "w292444526.0/1/0",
+   "kind": "filler",
+   "seed": 1177425925,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    523.11,
+    1997.68
+   ],
+   "b": [
+    516.68,
+    2001.43
+   ],
+   "building": "w292444526.0",
+   "category": "bank",
+   "chain": "Q451476",
+   "id": "w292444526.0/1/1",
+   "kind": "mapped",
+   "seed": 3748775991,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    516.68,
+    2001.43
+   ],
+   "b": [
+    510.26,
+    2005.18
+   ],
+   "building": "w292444526.0",
+   "category": "bank",
+   "id": "w292444526.0/1/2",
+   "kind": "filler",
+   "seed": 2764104574,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    580.3,
+    2116.99
+   ],
+   "b": [
+    577.79,
+    2110.6
+   ],
+   "building": "w292444562.0",
+   "category": "fast_food",
+   "chain": "Q244457",
+   "id": "w292444562.0/0/0",
+   "kind": "mapped",
+   "seed": 517513094,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    577.79,
+    2110.6
+   ],
+   "b": [
+    575.27,
+    2104.21
+   ],
+   "building": "w292444562.0",
+   "category": "hair_beauty",
+   "id": "w292444562.0/0/1",
+   "kind": "mapped",
+   "seed": 2532987491,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    575.27,
+    2104.21
+   ],
+   "b": [
+    572.76,
+    2097.82
+   ],
+   "building": "w292444562.0",
+   "category": "clothes",
+   "id": "w292444562.0/0/2",
+   "kind": "mapped",
+   "seed": 3365126326,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    572.76,
+    2097.82
+   ],
+   "b": [
+    570.25,
+    2091.43
+   ],
+   "building": "w292444562.0",
+   "category": "books_gifts",
+   "id": "w292444562.0/0/3",
+   "kind": "mapped",
+   "seed": 4266081433,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    570.25,
+    2091.43
+   ],
+   "b": [
+    567.74,
+    2085.04
+   ],
+   "building": "w292444562.0",
+   "category": "clothes",
+   "id": "w292444562.0/0/4",
+   "kind": "mapped",
+   "seed": 1195174479,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    567.74,
+    2085.04
+   ],
+   "b": [
+    565.23,
+    2078.64
+   ],
+   "building": "w292444562.0",
+   "category": "clothes",
+   "id": "w292444562.0/0/5",
+   "kind": "mapped",
+   "seed": 2751278613,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    558.99,
+    2125.31
+   ],
+   "b": [
+    566.09,
+    2122.54
+   ],
+   "building": "w292444562.0",
+   "category": "bakery",
+   "id": "w292444562.0/3/0",
+   "kind": "filler",
+   "seed": 3644643407,
+   "street": "Thornton Avenue"
+  },
+  {
+   "a": [
+    566.09,
+    2122.54
+   ],
+   "b": [
+    573.2,
+    2119.77
+   ],
+   "building": "w292444562.0",
+   "category": "bakery",
+   "id": "w292444562.0/3/1",
+   "kind": "filler",
+   "seed": 3127012321,
+   "street": "Thornton Avenue"
+  },
+  {
+   "a": [
+    573.2,
+    2119.77
+   ],
+   "b": [
+    580.3,
+    2116.99
+   ],
+   "building": "w292444562.0",
+   "category": "bakery",
+   "id": "w292444562.0/3/2",
+   "kind": "mapped",
+   "seed": 3945006859,
+   "street": "Thornton Avenue"
+  },
+  {
+   "a": [
+    614.16,
+    2110.65
+   ],
+   "b": [
+    607.51,
+    2114.31
+   ],
+   "building": "w296486456.0",
+   "category": "convenience",
+   "id": "w296486456.0/0/0",
+   "kind": "filler",
+   "seed": 714768765,
+   "street": "Regent Street"
+  },
+  {
+   "a": [
+    607.51,
+    2114.31
+   ],
+   "b": [
+    600.87,
+    2117.98
+   ],
+   "building": "w296486456.0",
+   "category": "hair_beauty",
+   "id": "w296486456.0/0/1",
+   "kind": "filler",
+   "seed": 2676738650,
+   "street": "Regent Street"
+  },
+  {
+   "a": [
+    600.87,
+    2117.98
+   ],
+   "b": [
+    603.43,
+    2124.5
+   ],
+   "building": "w296486456.0",
+   "category": "grocery",
+   "id": "w296486456.0/1/0",
+   "kind": "mapped",
+   "seed": 2162170377,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    603.43,
+    2124.5
+   ],
+   "b": [
+    606.0,
+    2131.02
+   ],
+   "building": "w296486456.0",
+   "category": "restaurant",
+   "id": "w296486456.0/1/1",
+   "kind": "filler",
+   "seed": 2389553047,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    608.2,
+    2129.71
+   ],
+   "b": [
+    610.59,
+    2133.84
+   ],
+   "building": "w298460054.0",
+   "category": "restaurant",
+   "id": "w298460054.0/2/0",
+   "kind": "mapped",
+   "seed": 1300615395,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    610.04,
+    2134.17
+   ],
+   "b": [
+    612.28,
+    2138.08
+   ],
+   "building": "w298460054.0",
+   "category": "hair_beauty",
+   "id": "w298460054.0/4/0",
+   "kind": "filler",
+   "seed": 1420847747,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    611.73,
+    2138.4
+   ],
+   "b": [
+    613.78,
+    2142.61
+   ],
+   "building": "w298460054.0",
+   "category": "hair_beauty",
+   "id": "w298460054.0/6/0",
+   "kind": "mapped",
+   "seed": 1254055810,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    610.89,
+    2144.29
+   ],
+   "b": [
+    611.94,
+    2146.81
+   ],
+   "building": "w298460055.0",
+   "category": "bar",
+   "id": "w298460055.0/5/0",
+   "kind": "mapped",
+   "seed": 251178867,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    611.94,
+    2146.81
+   ],
+   "b": [
+    612.98,
+    2149.33
+   ],
+   "building": "w298460055.0",
+   "category": "hair_beauty",
+   "id": "w298460055.0/5/1",
+   "kind": "mapped",
+   "seed": 3217949653,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    612.98,
+    2149.33
+   ],
+   "b": [
+    614.02,
+    2151.85
+   ],
+   "building": "w298460055.0",
+   "category": "clothes",
+   "id": "w298460055.0/5/2",
+   "kind": "mapped",
+   "seed": 4192955798,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    614.02,
+    2151.85
+   ],
+   "b": [
+    615.07,
+    2154.37
+   ],
+   "building": "w298460055.0",
+   "category": "clothes",
+   "id": "w298460055.0/5/3",
+   "kind": "mapped",
+   "seed": 2731194788,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    615.07,
+    2154.37
+   ],
+   "b": [
+    616.11,
+    2156.89
+   ],
+   "building": "w298460055.0",
+   "category": "convenience",
+   "id": "w298460055.0/5/4",
+   "kind": "vacant",
+   "seed": 3885933841,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    616.11,
+    2156.89
+   ],
+   "b": [
+    621.46,
+    2153.82
+   ],
+   "building": "w298460055.0",
+   "category": "fast_food",
+   "id": "w298460055.0/6/0",
+   "kind": "mapped",
+   "seed": 3944147255,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    626.09,
+    2161.75
+   ],
+   "b": [
+    629.86,
+    2159.56
+   ],
+   "building": "w298460056.0",
+   "category": "restaurant",
+   "id": "w298460056.0/0/0",
+   "kind": "mapped",
+   "seed": 721160421,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    629.86,
+    2159.56
+   ],
+   "b": [
+    632.25,
+    2163.69
+   ],
+   "building": "w298460056.0",
+   "category": "restaurant",
+   "id": "w298460056.0/1/0",
+   "kind": "filler",
+   "seed": 1385411066,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    632.25,
+    2163.69
+   ],
+   "b": [
+    638.15,
+    2160.3
+   ],
+   "building": "w298460056.0",
+   "category": "restaurant",
+   "id": "w298460056.0/2/0",
+   "kind": "filler",
+   "seed": 1633938893,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    638.15,
+    2160.3
+   ],
+   "b": [
+    644.05,
+    2156.9
+   ],
+   "building": "w298460056.0",
+   "category": "restaurant",
+   "id": "w298460056.0/2/1",
+   "kind": "filler",
+   "seed": 2881046751,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    621.46,
+    2153.82
+   ],
+   "b": [
+    626.09,
+    2161.75
+   ],
+   "building": "w298460056.0",
+   "category": "clothes",
+   "id": "w298460056.0/8/0",
+   "kind": "filler",
+   "seed": 2809259962,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    -487.16,
+    1893.28
+   ],
+   "b": [
+    -489.49,
+    1887.37
+   ],
+   "building": "w300577496.0",
+   "category": "fast_food",
+   "chain": "Q38076",
+   "id": "w300577496.0/9/0",
+   "kind": "mapped",
+   "seed": 1709793908,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -489.49,
+    1887.37
+   ],
+   "b": [
+    -491.83,
+    1881.46
+   ],
+   "building": "w300577496.0",
+   "category": "fast_food",
+   "id": "w300577496.0/9/1",
+   "kind": "filler",
+   "seed": 3241450483,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    472.91,
+    1897.31
+   ],
+   "b": [
+    478.89,
+    1893.57
+   ],
+   "building": "w300676035.0",
+   "category": "cafe",
+   "id": "w300676035.0/0/0",
+   "kind": "filler",
+   "seed": 785208242,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    478.89,
+    1893.57
+   ],
+   "b": [
+    484.88,
+    1889.83
+   ],
+   "building": "w300676035.0",
+   "category": "cafe",
+   "id": "w300676035.0/0/1",
+   "kind": "filler",
+   "seed": 3322256888,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    484.88,
+    1889.83
+   ],
+   "b": [
+    490.86,
+    1886.09
+   ],
+   "building": "w300676035.0",
+   "category": "cafe",
+   "id": "w300676035.0/0/2",
+   "kind": "filler",
+   "seed": 1004367239,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    490.86,
+    1886.09
+   ],
+   "b": [
+    487.99,
+    1879.19
+   ],
+   "building": "w300676035.0",
+   "category": "clothes",
+   "id": "w300676035.0/1/0",
+   "kind": "mapped",
+   "seed": 3855932059,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    469.23,
+    1890.64
+   ],
+   "b": [
+    472.91,
+    1897.31
+   ],
+   "building": "w300676035.0",
+   "category": "cafe",
+   "id": "w300676035.0/3/0",
+   "kind": "filler",
+   "seed": 1411461273,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    531.24,
+    2050.51
+   ],
+   "b": [
+    537.56,
+    2046.92
+   ],
+   "building": "w300676288.0",
+   "category": "shop",
+   "id": "w300676288.0/2/0",
+   "kind": "filler",
+   "seed": 164785704,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    537.56,
+    2046.92
+   ],
+   "b": [
+    543.89,
+    2043.33
+   ],
+   "building": "w300676288.0",
+   "category": "hair_beauty",
+   "id": "w300676288.0/2/1",
+   "kind": "filler",
+   "seed": 655831265,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    543.89,
+    2043.33
+   ],
+   "b": [
+    550.21,
+    2039.74
+   ],
+   "building": "w300676288.0",
+   "category": "shop",
+   "id": "w300676288.0/2/2",
+   "kind": "filler",
+   "seed": 1402439842,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    550.21,
+    2039.74
+   ],
+   "b": [
+    547.0,
+    2031.66
+   ],
+   "building": "w300676288.0",
+   "category": "books_gifts",
+   "id": "w300676288.0/3/0",
+   "kind": "mapped",
+   "seed": 607521669,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    547.0,
+    2031.66
+   ],
+   "b": [
+    543.79,
+    2023.58
+   ],
+   "building": "w300676288.0",
+   "category": "shop",
+   "id": "w300676288.0/3/1",
+   "kind": "mapped",
+   "seed": 3153934275,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    952.05,
+    3037.7
+   ],
+   "b": [
+    947.57,
+    3029.85
+   ],
+   "building": "w300679221.0",
+   "category": "sports_bikes",
+   "id": "w300679221.0/2/0",
+   "kind": "filler",
+   "seed": 4222069919,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    947.57,
+    3029.85
+   ],
+   "b": [
+    941.4,
+    3033.36
+   ],
+   "building": "w300679221.0",
+   "category": "cafe",
+   "id": "w300679221.0/3/0",
+   "kind": "filler",
+   "seed": 3689598705,
+   "street": "Glen Avenue"
+  },
+  {
+   "a": [
+    941.4,
+    3033.36
+   ],
+   "b": [
+    935.22,
+    3036.87
+   ],
+   "building": "w300679221.0",
+   "category": "cafe",
+   "id": "w300679221.0/3/1",
+   "kind": "mapped",
+   "seed": 2469561112,
+   "street": "Glen Avenue"
+  },
+  {
+   "a": [
+    935.22,
+    3036.87
+   ],
+   "b": [
+    929.05,
+    3040.38
+   ],
+   "building": "w300679221.0",
+   "category": "cafe",
+   "id": "w300679221.0/3/2",
+   "kind": "filler",
+   "seed": 1977965271,
+   "street": "Glen Avenue"
+  },
+  {
+   "a": [
+    929.05,
+    3040.38
+   ],
+   "b": [
+    922.87,
+    3043.89
+   ],
+   "building": "w300679221.0",
+   "category": "cafe",
+   "id": "w300679221.0/3/3",
+   "kind": "filler",
+   "seed": 2488788824,
+   "street": "Glen Avenue"
+  },
+  {
+   "a": [
+    998.67,
+    3104.53
+   ],
+   "b": [
+    993.12,
+    3097.95
+   ],
+   "building": "w300679287.0",
+   "category": "services",
+   "chain": "Q57985699",
+   "id": "w300679287.0/3/1",
+   "kind": "mapped",
+   "seed": 3022183587,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    987.56,
+    3091.37
+   ],
+   "b": [
+    981.71,
+    3094.59
+   ],
+   "building": "w300679287.0",
+   "category": "cafe",
+   "chain": "Q4966509",
+   "id": "w300679287.0/4/0",
+   "kind": "mapped",
+   "seed": 1350103291,
+   "street": "Grove Avenue"
+  },
+  {
+   "a": [
+    884.18,
+    2837.45
+   ],
+   "b": [
+    891.66,
+    2833.18
+   ],
+   "building": "w305186012.0",
+   "category": "bar",
+   "id": "w305186012.0/0/0",
+   "kind": "mapped",
+   "seed": 2011087962,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    891.66,
+    2833.18
+   ],
+   "b": [
+    899.13,
+    2828.91
+   ],
+   "building": "w305186012.0",
+   "category": "bar",
+   "id": "w305186012.0/0/1",
+   "kind": "filler",
+   "seed": 778857784,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    899.13,
+    2828.91
+   ],
+   "b": [
+    906.61,
+    2824.64
+   ],
+   "building": "w305186012.0",
+   "category": "sports_bikes",
+   "id": "w305186012.0/0/2",
+   "kind": "mapped",
+   "seed": 2371322913,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    906.61,
+    2824.64
+   ],
+   "b": [
+    914.09,
+    2820.37
+   ],
+   "building": "w305186012.0",
+   "category": "sports_bikes",
+   "id": "w305186012.0/0/3",
+   "kind": "filler",
+   "seed": 3086420075,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    877.24,
+    2827.38
+   ],
+   "b": [
+    879.46,
+    2833.13
+   ],
+   "building": "w305186012.0",
+   "category": "shop",
+   "id": "w305186012.0/4/0",
+   "kind": "mapped",
+   "seed": 1817066293,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    879.46,
+    2833.13
+   ],
+   "b": [
+    881.68,
+    2838.87
+   ],
+   "building": "w305186012.0",
+   "category": "shop",
+   "id": "w305186012.0/4/1",
+   "kind": "filler",
+   "seed": 2894098746,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    866.51,
+    2799.53
+   ],
+   "b": [
+    869.13,
+    2806.33
+   ],
+   "building": "w305186076.0",
+   "category": "hair_beauty",
+   "id": "w305186076.0/6/0",
+   "kind": "mapped",
+   "seed": 842827366,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    869.13,
+    2806.33
+   ],
+   "b": [
+    871.75,
+    2813.13
+   ],
+   "building": "w305186076.0",
+   "category": "fast_food",
+   "chain": "Q17111672",
+   "id": "w305186076.0/6/1",
+   "kind": "mapped",
+   "seed": 2928975728,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    874.5,
+    2820.25
+   ],
+   "b": [
+    877.24,
+    2827.38
+   ],
+   "building": "w305186077.0",
+   "category": "books_gifts",
+   "id": "w305186077.0/3/0",
+   "kind": "mapped",
+   "seed": 1108089133,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1229.45,
+    3387.16
+   ],
+   "b": [
+    1221.64,
+    3380.83
+   ],
+   "building": "w307234997.0",
+   "category": "sports_bikes",
+   "id": "w307234997.0/7/0",
+   "kind": "mapped",
+   "seed": 1453562215,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1221.29,
+    3360.44
+   ],
+   "b": [
+    1216.76,
+    3355.09
+   ],
+   "building": "w307234997.0",
+   "category": "home",
+   "id": "w307234997.0/18/0",
+   "kind": "filler",
+   "seed": 4076842018,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1216.76,
+    3355.09
+   ],
+   "b": [
+    1212.23,
+    3349.74
+   ],
+   "building": "w307234997.0",
+   "category": "home",
+   "id": "w307234997.0/18/1",
+   "kind": "mapped",
+   "seed": 2271099001,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1212.23,
+    3349.74
+   ],
+   "b": [
+    1207.7,
+    3344.39
+   ],
+   "building": "w307234997.0",
+   "category": "home",
+   "id": "w307234997.0/18/2",
+   "kind": "filler",
+   "seed": 3980799618,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1207.7,
+    3344.39
+   ],
+   "b": [
+    1202.85,
+    3348.51
+   ],
+   "building": "w307234997.0",
+   "category": "home",
+   "id": "w307234997.0/19/0",
+   "kind": "filler",
+   "seed": 818593971,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1202.85,
+    3348.51
+   ],
+   "b": [
+    1198.0,
+    3352.64
+   ],
+   "building": "w307234997.0",
+   "category": "home",
+   "id": "w307234997.0/19/1",
+   "kind": "filler",
+   "seed": 2316716653,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1089.5,
+    3182.49
+   ],
+   "b": [
+    1095.47,
+    3179.0
+   ],
+   "building": "w307235064.0",
+   "category": "shop",
+   "id": "w307235064.0/0/0",
+   "kind": "filler",
+   "seed": 1491962583,
+   "street": "Cameron Avenue"
+  },
+  {
+   "a": [
+    1095.47,
+    3179.0
+   ],
+   "b": [
+    1101.44,
+    3175.52
+   ],
+   "building": "w307235064.0",
+   "category": "shop",
+   "id": "w307235064.0/0/1",
+   "kind": "filler",
+   "seed": 3401256003,
+   "street": "Cameron Avenue"
+  },
+  {
+   "a": [
+    1101.44,
+    3175.52
+   ],
+   "b": [
+    1107.4,
+    3172.03
+   ],
+   "building": "w307235064.0",
+   "category": "shop",
+   "id": "w307235064.0/0/2",
+   "kind": "filler",
+   "seed": 3862389455,
+   "street": "Cameron Avenue"
+  },
+  {
+   "a": [
+    1083.78,
+    3175.43
+   ],
+   "b": [
+    1089.5,
+    3182.49
+   ],
+   "building": "w307235064.0",
+   "category": "fast_food",
+   "id": "w307235064.0/5/0",
+   "kind": "mapped",
+   "seed": 476297187,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1123.6,
+    3178.09
+   ],
+   "b": [
+    1116.76,
+    3182.25
+   ],
+   "building": "w307235092.0",
+   "category": "cafe",
+   "id": "w307235092.0/3/0",
+   "kind": "filler",
+   "seed": 1637897226,
+   "street": "Cameron Avenue"
+  },
+  {
+   "a": [
+    1122.04,
+    3188.52
+   ],
+   "b": [
+    1115.49,
+    3194.24
+   ],
+   "building": "w307235092.0",
+   "category": "cafe",
+   "id": "w307235092.0/5/0",
+   "kind": "filler",
+   "seed": 3112968614,
+   "street": "Cameron Avenue"
+  },
+  {
+   "a": [
+    1117.45,
+    3199.93
+   ],
+   "b": [
+    1120.53,
+    3208.63
+   ],
+   "building": "w307235092.0",
+   "category": "fast_food",
+   "id": "w307235092.0/8/0",
+   "kind": "filler",
+   "seed": 1491247405,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1135.24,
+    3227.71
+   ],
+   "b": [
+    1138.99,
+    3232.14
+   ],
+   "building": "w307235093.0",
+   "category": "grocery",
+   "id": "w307235093.0/3/0",
+   "kind": "filler",
+   "seed": 3378891556,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1136.26,
+    3234.71
+   ],
+   "b": [
+    1142.32,
+    3242.13
+   ],
+   "building": "w307235093.0",
+   "category": "grocery",
+   "id": "w307235093.0/5/0",
+   "kind": "filler",
+   "seed": 1278681245,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1142.32,
+    3242.13
+   ],
+   "b": [
+    1148.38,
+    3249.55
+   ],
+   "building": "w307235093.0",
+   "category": "grocery",
+   "id": "w307235093.0/5/1",
+   "kind": "mapped",
+   "seed": 3343292910,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1019.53,
+    3094.79
+   ],
+   "b": [
+    1024.58,
+    3101.07
+   ],
+   "building": "w307235129.0",
+   "category": "home",
+   "id": "w307235129.0/3/0",
+   "kind": "mapped",
+   "seed": 1538788370,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1024.58,
+    3101.07
+   ],
+   "b": [
+    1029.62,
+    3107.34
+   ],
+   "building": "w307235129.0",
+   "category": "bakery",
+   "id": "w307235129.0/3/1",
+   "kind": "mapped",
+   "seed": 1079905721,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1029.62,
+    3107.34
+   ],
+   "b": [
+    1034.67,
+    3113.62
+   ],
+   "building": "w307235129.0",
+   "category": "pharmacy",
+   "id": "w307235129.0/3/2",
+   "kind": "mapped",
+   "seed": 2335969373,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1034.67,
+    3113.62
+   ],
+   "b": [
+    1039.71,
+    3119.89
+   ],
+   "building": "w307235129.0",
+   "category": "health",
+   "id": "w307235129.0/3/3",
+   "kind": "filler",
+   "seed": 376456244,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1039.71,
+    3119.89
+   ],
+   "b": [
+    1044.76,
+    3126.17
+   ],
+   "building": "w307235129.0",
+   "category": "health",
+   "id": "w307235129.0/3/4",
+   "kind": "mapped",
+   "seed": 4205516783,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    977.63,
+    3043.73
+   ],
+   "b": [
+    983.53,
+    3053.0
+   ],
+   "building": "w307235138.0",
+   "category": "bar",
+   "id": "w307235138.0/6/0",
+   "kind": "mapped",
+   "seed": 1657845428,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    983.53,
+    3053.0
+   ],
+   "b": [
+    989.68,
+    3060.93
+   ],
+   "building": "w307235138.0",
+   "category": "bar",
+   "id": "w307235138.0/7/0",
+   "kind": "mapped",
+   "seed": 355989197,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    989.98,
+    3061.78
+   ],
+   "b": [
+    993.73,
+    3066.24
+   ],
+   "building": "w307235138.0",
+   "category": "cafe",
+   "chain": "Q66023886",
+   "id": "w307235138.0/9/0",
+   "kind": "mapped",
+   "seed": 145901112,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    993.73,
+    3066.24
+   ],
+   "b": [
+    997.49,
+    3070.7
+   ],
+   "building": "w307235138.0",
+   "category": "restaurant",
+   "id": "w307235138.0/9/1",
+   "kind": "mapped",
+   "seed": 1029032921,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    997.49,
+    3070.7
+   ],
+   "b": [
+    1001.24,
+    3075.15
+   ],
+   "building": "w307235138.0",
+   "category": "hair_beauty",
+   "id": "w307235138.0/9/2",
+   "kind": "mapped",
+   "seed": 3657253300,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1001.24,
+    3075.15
+   ],
+   "b": [
+    1004.99,
+    3079.61
+   ],
+   "building": "w307235138.0",
+   "category": "books_gifts",
+   "id": "w307235138.0/9/3",
+   "kind": "mapped",
+   "seed": 1425971963,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    948.56,
+    3083.87
+   ],
+   "b": [
+    952.66,
+    3081.24
+   ],
+   "building": "w307235243.0",
+   "category": "services",
+   "id": "w307235243.0/2/0",
+   "kind": "filler",
+   "seed": 3072383175,
+   "street": "Grove Avenue"
+  },
+  {
+   "a": [
+    952.66,
+    3081.24
+   ],
+   "b": [
+    955.23,
+    3079.41
+   ],
+   "building": "w307235243.0",
+   "category": "services",
+   "chain": "Q1032001",
+   "id": "w307235243.0/3/0",
+   "kind": "mapped",
+   "seed": 2185754300,
+   "street": "Grove Avenue"
+  },
+  {
+   "a": [
+    955.23,
+    3079.41
+   ],
+   "b": [
+    957.81,
+    3077.59
+   ],
+   "building": "w307235243.0",
+   "category": "convenience",
+   "chain": "Q123410085",
+   "id": "w307235243.0/3/1",
+   "kind": "mapped",
+   "seed": 722832562,
+   "street": "Grove Avenue"
+  },
+  {
+   "a": [
+    957.84,
+    3047.81
+   ],
+   "b": [
+    952.05,
+    3037.7
+   ],
+   "building": "w307235244.0",
+   "category": "sports_bikes",
+   "chain": "Q703557",
+   "id": "w307235244.0/1/0",
+   "kind": "mapped",
+   "seed": 3791232037,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    924.85,
+    3018.78
+   ],
+   "b": [
+    934.05,
+    3013.64
+   ],
+   "building": "w307235262.0",
+   "category": "cafe",
+   "id": "w307235262.0/0/0",
+   "kind": "mapped",
+   "seed": 32724872,
+   "street": "Glen Avenue"
+  },
+  {
+   "a": [
+    936.18,
+    3012.32
+   ],
+   "b": [
+    933.56,
+    3007.3
+   ],
+   "building": "w307235262.0",
+   "category": "shop",
+   "id": "w307235262.0/5/0",
+   "kind": "filler",
+   "seed": 1876782034,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    933.16,
+    3007.63
+   ],
+   "b": [
+    929.01,
+    2999.04
+   ],
+   "building": "w307235262.0",
+   "category": "shop",
+   "id": "w307235262.0/7/0",
+   "kind": "mapped",
+   "seed": 1018728704,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    943.83,
+    2986.72
+   ],
+   "b": [
+    945.74,
+    2990.36
+   ],
+   "building": "w307235263.0",
+   "category": "bank",
+   "id": "w307235263.0/0/0",
+   "kind": "filler",
+   "seed": 3480848420,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    945.74,
+    2990.36
+   ],
+   "b": [
+    949.68,
+    2997.88
+   ],
+   "building": "w307235263.0",
+   "category": "bank",
+   "chain": "Q451476",
+   "id": "w307235263.0/1/0",
+   "kind": "mapped",
+   "seed": 3785599296,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1049.62,
+    3194.85
+   ],
+   "b": [
+    1056.97,
+    3190.58
+   ],
+   "building": "w307235610.0",
+   "category": "shop",
+   "id": "w307235610.0/2/0",
+   "kind": "filler",
+   "seed": 1027342304,
+   "street": "Cameron Avenue"
+  },
+  {
+   "a": [
+    1056.97,
+    3190.58
+   ],
+   "b": [
+    1064.31,
+    3186.31
+   ],
+   "building": "w307235610.0",
+   "category": "shop",
+   "id": "w307235610.0/2/1",
+   "kind": "mapped",
+   "seed": 2914759590,
+   "street": "Cameron Avenue"
+  },
+  {
+   "a": [
+    1065.38,
+    3182.58
+   ],
+   "b": [
+    1061.2,
+    3177.68
+   ],
+   "building": "w307235610.0",
+   "category": "fast_food",
+   "chain": "Q133228353",
+   "id": "w307235610.0/4/0",
+   "kind": "mapped",
+   "seed": 3347525312,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1061.2,
+    3177.68
+   ],
+   "b": [
+    1057.01,
+    3172.77
+   ],
+   "building": "w307235610.0",
+   "category": "hair_beauty",
+   "id": "w307235610.0/4/1",
+   "kind": "mapped",
+   "seed": 2943125130,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1057.01,
+    3172.77
+   ],
+   "b": [
+    1052.83,
+    3167.87
+   ],
+   "building": "w307235610.0",
+   "category": "books_gifts",
+   "id": "w307235610.0/4/2",
+   "kind": "mapped",
+   "seed": 4176567437,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1052.83,
+    3167.87
+   ],
+   "b": [
+    1048.58,
+    3162.97
+   ],
+   "building": "w307235610.0",
+   "category": "hair_beauty",
+   "id": "w307235610.0/5/0",
+   "kind": "mapped",
+   "seed": 3103968007,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1048.58,
+    3162.97
+   ],
+   "b": [
+    1044.34,
+    3158.06
+   ],
+   "building": "w307235610.0",
+   "category": "restaurant",
+   "id": "w307235610.0/5/1",
+   "kind": "mapped",
+   "seed": 1095135911,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1044.34,
+    3158.06
+   ],
+   "b": [
+    1040.1,
+    3153.16
+   ],
+   "building": "w307235610.0",
+   "category": "restaurant",
+   "id": "w307235610.0/5/2",
+   "kind": "mapped",
+   "seed": 3428940018,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1040.1,
+    3153.16
+   ],
+   "b": [
+    1037.49,
+    3150.05
+   ],
+   "building": "w307235610.0",
+   "category": "books_gifts",
+   "id": "w307235610.0/6/0",
+   "kind": "mapped",
+   "seed": 1469613017,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1037.49,
+    3150.05
+   ],
+   "b": [
+    1034.87,
+    3146.93
+   ],
+   "building": "w307235610.0",
+   "category": "fast_food",
+   "id": "w307235610.0/6/1",
+   "kind": "mapped",
+   "seed": 667653230,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1034.87,
+    3146.93
+   ],
+   "b": [
+    1032.26,
+    3143.82
+   ],
+   "building": "w307235610.0",
+   "category": "services",
+   "id": "w307235610.0/6/2",
+   "kind": "mapped",
+   "seed": 1507984716,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1032.26,
+    3143.82
+   ],
+   "b": [
+    1025.06,
+    3148.01
+   ],
+   "building": "w307235610.0",
+   "category": "liquor",
+   "id": "w307235610.0/7/0",
+   "kind": "mapped",
+   "seed": 2419924662,
+   "street": "Ossington Avenue"
+  },
+  {
+   "a": [
+    1025.06,
+    3148.01
+   ],
+   "b": [
+    1017.87,
+    3152.21
+   ],
+   "building": "w307235610.0",
+   "category": "liquor",
+   "id": "w307235610.0/7/1",
+   "kind": "filler",
+   "seed": 1152412006,
+   "street": "Ossington Avenue"
+  },
+  {
+   "a": [
+    -1375.93,
+    2670.01
+   ],
+   "b": [
+    -1369.15,
+    2667.3
+   ],
+   "building": "w313041589.0",
+   "category": "bank",
+   "id": "w313041589.0/3/0",
+   "kind": "mapped",
+   "seed": 1565768294,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1369.15,
+    2667.3
+   ],
+   "b": [
+    -1362.36,
+    2664.59
+   ],
+   "building": "w313041589.0",
+   "category": "shop",
+   "id": "w313041589.0/3/1",
+   "kind": "mapped",
+   "seed": 3283924542,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1356.59,
+    2661.15
+   ],
+   "b": [
+    -1345.6,
+    2656.52
+   ],
+   "building": "w313041865.0",
+   "category": "electronics",
+   "id": "w313041865.0/7/0",
+   "kind": "mapped",
+   "seed": 1923973404,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1098.44,
+    2304.25
+   ],
+   "b": [
+    -1100.93,
+    2298.19
+   ],
+   "building": "w322817753.0",
+   "category": "bar",
+   "id": "w322817753.0/2/0",
+   "kind": "filler",
+   "seed": 3212957942,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1100.93,
+    2298.19
+   ],
+   "b": [
+    -1107.46,
+    2300.87
+   ],
+   "building": "w322817753.0",
+   "category": "restaurant",
+   "id": "w322817753.0/3/0",
+   "kind": "filler",
+   "seed": 3802228925,
+   "street": "Pamilla Street"
+  },
+  {
+   "a": [
+    -1107.46,
+    2300.87
+   ],
+   "b": [
+    -1114.0,
+    2303.54
+   ],
+   "building": "w322817753.0",
+   "category": "restaurant",
+   "id": "w322817753.0/3/1",
+   "kind": "mapped",
+   "seed": 2757558902,
+   "street": "Pamilla Street"
+  },
+  {
+   "a": [
+    756.47,
+    2262.41
+   ],
+   "b": [
+    749.23,
+    2266.39
+   ],
+   "building": "w358282098.0",
+   "category": "restaurant",
+   "chain": "Q62112489",
+   "id": "w358282098.0/1/0",
+   "kind": "mapped",
+   "seed": 3651274598,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    749.23,
+    2266.39
+   ],
+   "b": [
+    742.0,
+    2270.37
+   ],
+   "building": "w358282098.0",
+   "category": "hair_beauty",
+   "id": "w358282098.0/1/1",
+   "kind": "mapped",
+   "seed": 3913748703,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    742.0,
+    2270.37
+   ],
+   "b": [
+    734.76,
+    2274.36
+   ],
+   "building": "w358282098.0",
+   "category": "hair_beauty",
+   "id": "w358282098.0/1/2",
+   "kind": "mapped",
+   "seed": 4093549729,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    734.76,
+    2274.36
+   ],
+   "b": [
+    727.52,
+    2278.34
+   ],
+   "building": "w358282098.0",
+   "category": "hair_beauty",
+   "id": "w358282098.0/1/3",
+   "kind": "filler",
+   "seed": 3728339298,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    727.52,
+    2278.34
+   ],
+   "b": [
+    720.29,
+    2282.33
+   ],
+   "building": "w358282098.0",
+   "category": "grocery",
+   "id": "w358282098.0/1/4",
+   "kind": "filler",
+   "seed": 830461652,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    720.29,
+    2282.33
+   ],
+   "b": [
+    713.05,
+    2286.31
+   ],
+   "building": "w358282098.0",
+   "category": "grocery",
+   "chain": "Q1809448",
+   "id": "w358282098.0/1/5",
+   "kind": "mapped",
+   "seed": 3509948450,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    692.08,
+    2317.16
+   ],
+   "b": [
+    696.07,
+    2324.62
+   ],
+   "building": "w358282098.0",
+   "category": "liquor",
+   "chain": "Q845263",
+   "id": "w358282098.0/2/2",
+   "kind": "mapped",
+   "seed": 3617935637,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    711.39,
+    2335.58
+   ],
+   "b": [
+    718.74,
+    2331.61
+   ],
+   "building": "w358282098.0",
+   "category": "bank",
+   "chain": "Q1080670",
+   "id": "w358282098.0/3/1",
+   "kind": "mapped",
+   "seed": 3653775595,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    726.09,
+    2327.64
+   ],
+   "b": [
+    733.44,
+    2323.67
+   ],
+   "building": "w358282098.0",
+   "category": "bank",
+   "id": "w358282098.0/3/3",
+   "kind": "filler",
+   "seed": 3036722823,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    733.44,
+    2323.67
+   ],
+   "b": [
+    740.78,
+    2319.7
+   ],
+   "building": "w358282098.0",
+   "category": "bank",
+   "id": "w358282098.0/3/4",
+   "kind": "filler",
+   "seed": 3588545859,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    740.78,
+    2319.7
+   ],
+   "b": [
+    748.13,
+    2315.73
+   ],
+   "building": "w358282098.0",
+   "category": "fast_food",
+   "id": "w358282098.0/3/5",
+   "kind": "filler",
+   "seed": 2422668275,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    762.83,
+    2307.8
+   ],
+   "b": [
+    770.17,
+    2303.83
+   ],
+   "building": "w358282098.0",
+   "category": "fast_food",
+   "chain": "Q115803477",
+   "id": "w358282098.0/3/8",
+   "kind": "mapped",
+   "seed": 729183417,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    819.74,
+    2268.31
+   ],
+   "b": [
+    827.98,
+    2263.74
+   ],
+   "building": "w358282099.0",
+   "category": "restaurant",
+   "chain": "Q24191943",
+   "id": "w358282099.0/2/0",
+   "kind": "mapped",
+   "seed": 4282010803,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    851.63,
+    2241.2
+   ],
+   "b": [
+    848.04,
+    2234.87
+   ],
+   "building": "w358282099.0",
+   "category": "restaurant",
+   "id": "w358282099.0/7/0",
+   "kind": "filler",
+   "seed": 1826366950,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    848.04,
+    2234.87
+   ],
+   "b": [
+    844.45,
+    2228.54
+   ],
+   "building": "w358282099.0",
+   "category": "restaurant",
+   "id": "w358282099.0/7/1",
+   "kind": "mapped",
+   "seed": 3569661531,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    816.52,
+    2227.57
+   ],
+   "b": [
+    809.61,
+    2231.46
+   ],
+   "building": "w358282099.0",
+   "category": "restaurant",
+   "id": "w358282099.0/8/3",
+   "kind": "mapped",
+   "seed": 1296640338,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    809.61,
+    2231.46
+   ],
+   "b": [
+    802.69,
+    2235.36
+   ],
+   "building": "w358282099.0",
+   "category": "hair_beauty",
+   "id": "w358282099.0/8/4",
+   "kind": "mapped",
+   "seed": 2030287062,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    802.69,
+    2235.36
+   ],
+   "b": [
+    795.78,
+    2239.25
+   ],
+   "building": "w358282099.0",
+   "category": "hair_beauty",
+   "id": "w358282099.0/8/5",
+   "kind": "filler",
+   "seed": 1087440252,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    795.78,
+    2239.25
+   ],
+   "b": [
+    788.86,
+    2243.15
+   ],
+   "building": "w358282099.0",
+   "category": "fast_food",
+   "id": "w358282099.0/8/6",
+   "kind": "filler",
+   "seed": 712324901,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    788.86,
+    2243.15
+   ],
+   "b": [
+    781.95,
+    2247.05
+   ],
+   "building": "w358282099.0",
+   "category": "fast_food",
+   "id": "w358282099.0/8/7",
+   "kind": "mapped",
+   "seed": 4148610714,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    781.95,
+    2247.05
+   ],
+   "b": [
+    775.03,
+    2250.94
+   ],
+   "building": "w358282099.0",
+   "category": "fast_food",
+   "id": "w358282099.0/8/8",
+   "kind": "filler",
+   "seed": 3798627413,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    782.36,
+    2263.86
+   ],
+   "b": [
+    786.02,
+    2270.32
+   ],
+   "building": "w358282099.0",
+   "category": "health",
+   "id": "w358282099.0/9/2",
+   "kind": "mapped",
+   "seed": 1108604369
+  },
+  {
+   "a": [
+    687.85,
+    2277.18
+   ],
+   "b": [
+    694.61,
+    2273.37
+   ],
+   "building": "w358282100.0",
+   "category": "sports_bikes",
+   "chain": "Q7579583",
+   "id": "w358282100.0/15/2",
+   "kind": "mapped",
+   "seed": 925274235,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    831.88,
+    2194.5
+   ],
+   "b": [
+    839.47,
+    2190.24
+   ],
+   "building": "w358282103.0",
+   "category": "restaurant",
+   "id": "w358282103.0/0/0",
+   "kind": "filler",
+   "seed": 64361952,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    839.47,
+    2190.24
+   ],
+   "b": [
+    847.07,
+    2185.97
+   ],
+   "building": "w358282103.0",
+   "category": "restaurant",
+   "chain": "Q6851623",
+   "id": "w358282103.0/0/1",
+   "kind": "mapped",
+   "seed": 3268784258,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    847.07,
+    2185.97
+   ],
+   "b": [
+    854.66,
+    2181.71
+   ],
+   "building": "w358282103.0",
+   "category": "restaurant",
+   "id": "w358282103.0/0/2",
+   "kind": "filler",
+   "seed": 3936254782,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    854.66,
+    2181.71
+   ],
+   "b": [
+    862.26,
+    2177.45
+   ],
+   "building": "w358282103.0",
+   "category": "restaurant",
+   "id": "w358282103.0/0/3",
+   "kind": "mapped",
+   "seed": 1480947890,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    862.26,
+    2177.45
+   ],
+   "b": [
+    869.77,
+    2173.23
+   ],
+   "building": "w358282103.0",
+   "category": "entertainment",
+   "id": "w358282103.0/1/0",
+   "kind": "filler",
+   "seed": 1001567556,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    869.77,
+    2173.23
+   ],
+   "b": [
+    877.28,
+    2169.02
+   ],
+   "building": "w358282103.0",
+   "category": "entertainment",
+   "chain": "Q2972807",
+   "id": "w358282103.0/1/1",
+   "kind": "mapped",
+   "seed": 783008271,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    923.65,
+    2143.82
+   ],
+   "b": [
+    930.41,
+    2139.91
+   ],
+   "building": "w358283169.0",
+   "category": "restaurant",
+   "chain": "Q6111066",
+   "id": "w358283169.0/1/0",
+   "kind": "mapped",
+   "seed": 866737582,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    -1287.67,
+    2368.84
+   ],
+   "b": [
+    -1285.3,
+    2374.7
+   ],
+   "building": "w364833626.0",
+   "category": "convenience",
+   "id": "w364833626.0/3/0",
+   "kind": "mapped",
+   "seed": 3807048762,
+   "street": "Champagne Avenue South"
+  },
+  {
+   "a": [
+    999.43,
+    3143.68
+   ],
+   "b": [
+    1006.11,
+    3139.91
+   ],
+   "building": "w368192020.0",
+   "category": "bar",
+   "id": "w368192020.0/2/0",
+   "kind": "filler",
+   "seed": 326593252,
+   "street": "Ossington Avenue"
+  },
+  {
+   "a": [
+    1006.11,
+    3139.91
+   ],
+   "b": [
+    1012.79,
+    3136.14
+   ],
+   "building": "w368192020.0",
+   "category": "bar",
+   "id": "w368192020.0/2/1",
+   "kind": "filler",
+   "seed": 913431131,
+   "street": "Ossington Avenue"
+  },
+  {
+   "a": [
+    1012.79,
+    3136.14
+   ],
+   "b": [
+    1019.47,
+    3132.37
+   ],
+   "building": "w368192020.0",
+   "category": "bar",
+   "id": "w368192020.0/2/2",
+   "kind": "mapped",
+   "seed": 2685933677,
+   "street": "Ossington Avenue"
+  },
+  {
+   "a": [
+    1019.47,
+    3132.37
+   ],
+   "b": [
+    1016.41,
+    3127.0
+   ],
+   "building": "w368192020.0",
+   "category": "services",
+   "id": "w368192020.0/3/0",
+   "kind": "filler",
+   "seed": 3721553171,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1016.41,
+    3127.0
+   ],
+   "b": [
+    1013.36,
+    3121.63
+   ],
+   "building": "w368192020.0",
+   "category": "services",
+   "id": "w368192020.0/3/1",
+   "kind": "filler",
+   "seed": 2723535113,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    922.0,
+    2985.43
+   ],
+   "b": [
+    918.77,
+    2978.51
+   ],
+   "building": "w374152663.0",
+   "category": "clothes",
+   "id": "w374152663.0/5/0",
+   "kind": "mapped",
+   "seed": 2047804966,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    918.77,
+    2978.51
+   ],
+   "b": [
+    915.54,
+    2971.6
+   ],
+   "building": "w374152663.0",
+   "category": "grocery",
+   "id": "w374152663.0/5/1",
+   "kind": "mapped",
+   "seed": 913445759,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    929.01,
+    2999.04
+   ],
+   "b": [
+    925.5,
+    2992.24
+   ],
+   "building": "w374154322.0",
+   "category": "hair_beauty",
+   "id": "w374154322.0/3/0",
+   "kind": "mapped",
+   "seed": 541071006,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    925.5,
+    2992.24
+   ],
+   "b": [
+    922.0,
+    2985.43
+   ],
+   "building": "w374154322.0",
+   "category": "clothes",
+   "id": "w374154322.0/3/1",
+   "kind": "mapped",
+   "seed": 2733003549,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    899.85,
+    2886.98
+   ],
+   "b": [
+    904.34,
+    2897.8
+   ],
+   "building": "w374198693.0",
+   "category": "health",
+   "id": "w374198693.0/5/0",
+   "kind": "mapped",
+   "seed": 4226224960,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    904.34,
+    2897.8
+   ],
+   "b": [
+    906.77,
+    2903.89
+   ],
+   "building": "w374198694.0",
+   "category": "cafe",
+   "id": "w374198694.0/2/0",
+   "kind": "filler",
+   "seed": 1403509226,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    906.77,
+    2903.89
+   ],
+   "b": [
+    909.2,
+    2909.98
+   ],
+   "building": "w374198694.0",
+   "category": "cafe",
+   "id": "w374198694.0/2/1",
+   "kind": "mapped",
+   "seed": 2867575613,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    909.2,
+    2909.98
+   ],
+   "b": [
+    911.63,
+    2916.07
+   ],
+   "building": "w374198694.0",
+   "category": "hair_beauty",
+   "id": "w374198694.0/2/2",
+   "kind": "mapped",
+   "seed": 2500937042,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    911.63,
+    2916.07
+   ],
+   "b": [
+    913.54,
+    2920.85
+   ],
+   "building": "w374198695.0",
+   "category": "books_gifts",
+   "id": "w374198695.0/5/0",
+   "kind": "mapped",
+   "seed": 3897532100,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    913.54,
+    2920.85
+   ],
+   "b": [
+    915.44,
+    2925.63
+   ],
+   "building": "w374198695.0",
+   "category": "home",
+   "id": "w374198695.0/5/1",
+   "kind": "mapped",
+   "seed": 4195685391,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    915.44,
+    2925.63
+   ],
+   "b": [
+    917.35,
+    2930.4
+   ],
+   "building": "w374198695.0",
+   "category": "hair_beauty",
+   "chain": "Q120790290",
+   "id": "w374198695.0/5/2",
+   "kind": "mapped",
+   "seed": 2157709602,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    886.72,
+    2903.42
+   ],
+   "b": [
+    884.58,
+    2897.65
+   ],
+   "building": "w374199355.0",
+   "category": "restaurant",
+   "id": "w374199355.0/6/0",
+   "kind": "mapped",
+   "seed": 2208716973,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    884.58,
+    2897.65
+   ],
+   "b": [
+    882.45,
+    2891.87
+   ],
+   "building": "w374199355.0",
+   "category": "hair_beauty",
+   "id": "w374199355.0/6/1",
+   "kind": "mapped",
+   "seed": 4078039535,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    882.45,
+    2891.87
+   ],
+   "b": [
+    880.31,
+    2886.09
+   ],
+   "building": "w374199355.0",
+   "category": "hair_beauty",
+   "id": "w374199355.0/6/2",
+   "kind": "mapped",
+   "seed": 365885856,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    880.31,
+    2886.09
+   ],
+   "b": [
+    878.17,
+    2880.31
+   ],
+   "building": "w374199355.0",
+   "category": "shop",
+   "id": "w374199355.0/6/3",
+   "kind": "mapped",
+   "seed": 927684259,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    878.17,
+    2880.31
+   ],
+   "b": [
+    871.54,
+    2884.29
+   ],
+   "building": "w374199355.0",
+   "category": "restaurant",
+   "id": "w374199355.0/7/0",
+   "kind": "filler",
+   "seed": 30621543,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    871.54,
+    2884.29
+   ],
+   "b": [
+    864.91,
+    2888.28
+   ],
+   "building": "w374199355.0",
+   "category": "clothes",
+   "id": "w374199355.0/7/1",
+   "kind": "filler",
+   "seed": 4114367407,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    864.91,
+    2888.28
+   ],
+   "b": [
+    858.28,
+    2892.26
+   ],
+   "building": "w374199355.0",
+   "category": "cafe",
+   "id": "w374199355.0/7/2",
+   "kind": "filler",
+   "seed": 2868404112,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    507.48,
+    1867.1
+   ],
+   "b": [
+    511.2,
+    1874.51
+   ],
+   "building": "w376430577.0",
+   "category": "books_gifts",
+   "id": "w376430577.0/3/0",
+   "kind": "filler",
+   "seed": 749269844,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    511.2,
+    1874.51
+   ],
+   "b": [
+    518.44,
+    1870.38
+   ],
+   "building": "w376430577.0",
+   "category": "cafe",
+   "id": "w376430577.0/4/0",
+   "kind": "filler",
+   "seed": 1623344376,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    518.44,
+    1870.38
+   ],
+   "b": [
+    525.67,
+    1866.25
+   ],
+   "building": "w376430577.0",
+   "category": "cafe",
+   "chain": "Q37158",
+   "id": "w376430577.0/4/1",
+   "kind": "mapped",
+   "seed": 2492538863,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    525.67,
+    1866.25
+   ],
+   "b": [
+    532.91,
+    1862.12
+   ],
+   "building": "w376430577.0",
+   "category": "cafe",
+   "id": "w376430577.0/4/2",
+   "kind": "filler",
+   "seed": 966179314,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    501.31,
+    1808.97
+   ],
+   "b": [
+    492.94,
+    1813.32
+   ],
+   "building": "w393050408.0",
+   "category": "cafe",
+   "id": "w393050408.0/2/0",
+   "kind": "filler",
+   "seed": 2396999136,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    492.94,
+    1813.32
+   ],
+   "b": [
+    484.58,
+    1817.67
+   ],
+   "building": "w393050408.0",
+   "category": "cafe",
+   "chain": "Q17020087",
+   "id": "w393050408.0/2/1",
+   "kind": "mapped",
+   "seed": 3128072039,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    484.58,
+    1817.67
+   ],
+   "b": [
+    487.59,
+    1825.49
+   ],
+   "building": "w393050408.0",
+   "category": "restaurant",
+   "id": "w393050408.0/3/0",
+   "kind": "mapped",
+   "seed": 4049795388,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    487.59,
+    1825.49
+   ],
+   "b": [
+    490.59,
+    1833.3
+   ],
+   "building": "w393050408.0",
+   "category": "restaurant",
+   "id": "w393050408.0/3/1",
+   "kind": "mapped",
+   "seed": 3827758190,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    -1138.53,
+    2211.01
+   ],
+   "b": [
+    -1142.93,
+    2200.67
+   ],
+   "building": "w402363821.0",
+   "category": "restaurant",
+   "id": "w402363821.0/1/0",
+   "kind": "mapped",
+   "seed": 1436217629,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1186.79,
+    2130.55
+   ],
+   "b": [
+    -1188.78,
+    2125.38
+   ],
+   "building": "w460395084.0",
+   "category": "bar",
+   "id": "w460395084.0/1/0",
+   "kind": "mapped",
+   "seed": 1270501343,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1146.35,
+    2191.87
+   ],
+   "b": [
+    -1149.18,
+    2185.31
+   ],
+   "building": "w460449454.0",
+   "category": "books_gifts",
+   "id": "w460449454.0/2/0",
+   "kind": "mapped",
+   "seed": 197404639,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1141.54,
+    2199.25
+   ],
+   "b": [
+    -1144.09,
+    2193.18
+   ],
+   "building": "w460449455.0",
+   "category": "restaurant",
+   "id": "w460449455.0/1/0",
+   "kind": "mapped",
+   "seed": 1485440599,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1118.12,
+    2255.88
+   ],
+   "b": [
+    -1120.07,
+    2251.43
+   ],
+   "building": "w460449458.0",
+   "category": "hair_beauty",
+   "id": "w460449458.0/5/0",
+   "kind": "mapped",
+   "seed": 1202048781,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1116.7,
+    2265.21
+   ],
+   "b": [
+    -1120.36,
+    2256.83
+   ],
+   "building": "w460449459.0",
+   "category": "restaurant",
+   "id": "w460449459.0/1/0",
+   "kind": "mapped",
+   "seed": 2473928712,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1109.67,
+    2277.16
+   ],
+   "b": [
+    -1112.39,
+    2270.05
+   ],
+   "building": "w460449459.0",
+   "category": "restaurant",
+   "id": "w460449459.0/11/0",
+   "kind": "filler",
+   "seed": 3848342448,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1112.39,
+    2270.05
+   ],
+   "b": [
+    -1114.54,
+    2264.4
+   ],
+   "building": "w460449459.0",
+   "category": "restaurant",
+   "id": "w460449459.0/12/0",
+   "kind": "filler",
+   "seed": 2817086628,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1039.17,
+    2386.76
+   ],
+   "b": [
+    -1036.92,
+    2391.88
+   ],
+   "building": "w460449466.0",
+   "category": "services",
+   "id": "w460449466.0/2/0",
+   "kind": "mapped",
+   "seed": 2807992014,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1036.92,
+    2391.88
+   ],
+   "b": [
+    -1034.72,
+    2397.08
+   ],
+   "building": "w460449467.0",
+   "category": "hair_beauty",
+   "id": "w460449467.0/5/0",
+   "kind": "mapped",
+   "seed": 2175656211,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1022.43,
+    2405.24
+   ],
+   "b": [
+    -1020.49,
+    2409.68
+   ],
+   "building": "w460449469.0",
+   "category": "auto",
+   "id": "w460449469.0/0/0",
+   "kind": "mapped",
+   "seed": 1897463315,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1027.76,
+    2396.12
+   ],
+   "b": [
+    -1023.97,
+    2405.74
+   ],
+   "building": "w460449469.0",
+   "category": "auto",
+   "id": "w460449469.0/7/0",
+   "kind": "filler",
+   "seed": 3579732313,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1059.43,
+    2344.96
+   ],
+   "b": [
+    -1056.96,
+    2350.69
+   ],
+   "building": "w460452387.0",
+   "category": "restaurant",
+   "id": "w460452387.0/4/0",
+   "kind": "mapped",
+   "seed": 3155361888,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1061.02,
+    2340.16
+   ],
+   "b": [
+    -1059.04,
+    2344.78
+   ],
+   "building": "w460452388.0",
+   "category": "hair_beauty",
+   "id": "w460452388.0/3/0",
+   "kind": "mapped",
+   "seed": 3044378872,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -1060.76,
+    2337.91
+   ],
+   "b": [
+    -1053.82,
+    2334.74
+   ],
+   "building": "w460452390.0",
+   "category": "convenience",
+   "id": "w460452390.0/0/0",
+   "kind": "mapped",
+   "seed": 3684890273,
+   "street": "Adeline Street"
+  },
+  {
+   "a": [
+    -1056.12,
+    2329.74
+   ],
+   "b": [
+    -1063.06,
+    2332.91
+   ],
+   "building": "w460452390.0",
+   "category": "restaurant",
+   "id": "w460452390.0/2/0",
+   "kind": "filler",
+   "seed": 923539493,
+   "street": "Preston Street"
+  },
+  {
+   "a": [
+    -914.35,
+    2261.15
+   ],
+   "b": [
+    -916.72,
+    2255.84
+   ],
+   "building": "w460956122.0",
+   "category": "restaurant",
+   "id": "w460956122.0/1/0",
+   "kind": "mapped",
+   "seed": 3592906642,
+   "street": "Rochester Street"
+  },
+  {
+   "a": [
+    -917.65,
+    2254.2
+   ],
+   "b": [
+    -919.82,
+    2248.97
+   ],
+   "building": "w460956127.0",
+   "category": "cafe",
+   "id": "w460956127.0/2/0",
+   "kind": "mapped",
+   "seed": 163591296,
+   "street": "Rochester Street"
+  },
+  {
+   "a": [
+    -921.85,
+    2319.71
+   ],
+   "b": [
+    -924.53,
+    2313.31
+   ],
+   "building": "w461161249.0",
+   "category": "restaurant",
+   "id": "w461161249.0/2/0",
+   "kind": "mapped",
+   "seed": 2104688483,
+   "street": "Adeline Street"
+  },
+  {
+   "a": [
+    648.08,
+    2181.79
+   ],
+   "b": [
+    644.94,
+    2174.69
+   ],
+   "building": "w474458848.0",
+   "category": "clothes",
+   "id": "w474458848.0/0/0",
+   "kind": "filler",
+   "seed": 740445163,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    644.94,
+    2174.69
+   ],
+   "b": [
+    638.44,
+    2177.54
+   ],
+   "building": "w474458848.0",
+   "category": "fast_food",
+   "id": "w474458848.0/1/0",
+   "kind": "filler",
+   "seed": 1587513685,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    638.44,
+    2177.54
+   ],
+   "b": [
+    631.94,
+    2180.39
+   ],
+   "building": "w474458848.0",
+   "category": "shop",
+   "id": "w474458848.0/1/1",
+   "kind": "filler",
+   "seed": 1515916009,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    631.94,
+    2180.39
+   ],
+   "b": [
+    625.44,
+    2183.24
+   ],
+   "building": "w474458848.0",
+   "category": "hair_beauty",
+   "id": "w474458848.0/1/2",
+   "kind": "filler",
+   "seed": 2587947899,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    625.44,
+    2183.24
+   ],
+   "b": [
+    628.66,
+    2190.48
+   ],
+   "building": "w474458848.0",
+   "category": "sports_bikes",
+   "chain": "Q102351412",
+   "id": "w474458848.0/2/0",
+   "kind": "mapped",
+   "seed": 3754652600,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    653.69,
+    2212.45
+   ],
+   "b": [
+    647.14,
+    2215.61
+   ],
+   "building": "w474459170.0",
+   "category": "restaurant",
+   "id": "w474459170.0/3/0",
+   "kind": "filler",
+   "seed": 3551733249,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    647.14,
+    2215.61
+   ],
+   "b": [
+    640.59,
+    2218.77
+   ],
+   "building": "w474459170.0",
+   "category": "restaurant",
+   "id": "w474459170.0/3/1",
+   "kind": "filler",
+   "seed": 1324165597,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    640.59,
+    2218.77
+   ],
+   "b": [
+    643.23,
+    2225.39
+   ],
+   "building": "w474459170.0",
+   "category": "restaurant",
+   "id": "w474459170.0/4/0",
+   "kind": "mapped",
+   "seed": 345210708,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    658.6,
+    2217.2
+   ],
+   "b": [
+    666.18,
+    2213.16
+   ],
+   "building": "w474459170.0",
+   "category": "restaurant",
+   "id": "w474459170.0/6/0",
+   "kind": "filler",
+   "seed": 783063534,
+   "street": "Holmwood Avenue"
+  },
+  {
+   "a": [
+    351.85,
+    3163.66
+   ],
+   "b": [
+    348.8,
+    3158.3
+   ],
+   "building": "w478859075.0",
+   "category": "fast_food",
+   "id": "w478859075.0/3/0",
+   "kind": "mapped",
+   "seed": 1499375212,
+   "street": "Seneca Street"
+  },
+  {
+   "a": [
+    362.73,
+    3144.65
+   ],
+   "b": [
+    365.55,
+    3149.67
+   ],
+   "building": "w478859089.0",
+   "category": "hair_beauty",
+   "id": "w478859089.0/3/0",
+   "kind": "mapped",
+   "seed": 2112205909,
+   "street": "Seneca Street"
+  },
+  {
+   "a": [
+    365.55,
+    3149.67
+   ],
+   "b": [
+    368.36,
+    3154.69
+   ],
+   "building": "w478859089.0",
+   "category": "cafe",
+   "id": "w478859089.0/3/1",
+   "kind": "mapped",
+   "seed": 1657866406,
+   "street": "Seneca Street"
+  },
+  {
+   "a": [
+    373.91,
+    3151.57
+   ],
+   "b": [
+    379.45,
+    3148.46
+   ],
+   "building": "w478859089.0",
+   "category": "convenience",
+   "id": "w478859089.0/4/1",
+   "kind": "mapped",
+   "seed": 2887440884,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    365.67,
+    3185.78
+   ],
+   "b": [
+    362.12,
+    3179.53
+   ],
+   "building": "w478859097.0",
+   "category": "fast_food",
+   "id": "w478859097.0/1/0",
+   "kind": "filler",
+   "seed": 1965855654,
+   "street": "Seneca Street"
+  },
+  {
+   "a": [
+    362.12,
+    3179.53
+   ],
+   "b": [
+    351.82,
+    3185.33
+   ],
+   "building": "w478859097.0",
+   "category": "fast_food",
+   "chain": "Q133228353",
+   "id": "w478859097.0/2/0",
+   "kind": "mapped",
+   "seed": 2305820791,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    722.93,
+    2393.29
+   ],
+   "b": [
+    725.53,
+    2400.65
+   ],
+   "building": "w478859592.0",
+   "category": "bar",
+   "id": "w478859592.0/3/3",
+   "kind": "mapped",
+   "seed": 1282683589,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    725.53,
+    2400.65
+   ],
+   "b": [
+    728.13,
+    2408.0
+   ],
+   "building": "w478859592.0",
+   "category": "bar",
+   "id": "w478859592.0/3/4",
+   "kind": "filler",
+   "seed": 4179905622,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    728.13,
+    2408.0
+   ],
+   "b": [
+    730.73,
+    2415.35
+   ],
+   "building": "w478859592.0",
+   "category": "bar",
+   "id": "w478859592.0/3/5",
+   "kind": "filler",
+   "seed": 123123640,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    730.73,
+    2415.35
+   ],
+   "b": [
+    733.32,
+    2422.71
+   ],
+   "building": "w478859592.0",
+   "category": "health",
+   "id": "w478859592.0/3/6",
+   "kind": "filler",
+   "seed": 186256365,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    733.32,
+    2422.71
+   ],
+   "b": [
+    735.92,
+    2430.06
+   ],
+   "building": "w478859592.0",
+   "category": "health",
+   "id": "w478859592.0/3/7",
+   "kind": "mapped",
+   "seed": 1633686108,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    741.12,
+    2444.77
+   ],
+   "b": [
+    743.72,
+    2452.13
+   ],
+   "building": "w478859592.0",
+   "category": "health",
+   "id": "w478859592.0/3/10",
+   "kind": "filler",
+   "seed": 329014723,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    -1493.31,
+    2355.4
+   ],
+   "b": [
+    -1490.4,
+    2362.42
+   ],
+   "building": "w478960699.0",
+   "category": "auto",
+   "id": "w478960699.0/9/0",
+   "kind": "mapped",
+   "seed": 2574512780,
+   "street": "Breezehill Avenue South"
+  },
+  {
+   "a": [
+    -545.16,
+    1977.18
+   ],
+   "b": [
+    -540.48,
+    1975.53
+   ],
+   "building": "w479507035.0",
+   "category": "convenience",
+   "id": "w479507035.0/2/0",
+   "kind": "mapped",
+   "seed": 1117203528,
+   "street": "Powell Avenue"
+  },
+  {
+   "a": [
+    -667.43,
+    1979.15
+   ],
+   "b": [
+    -674.46,
+    1982.04
+   ],
+   "building": "w479507083.0",
+   "category": "convenience",
+   "id": "w479507083.0/5/0",
+   "kind": "mapped",
+   "seed": 2923411919,
+   "street": "Henry Street"
+  },
+  {
+   "a": [
+    -473.86,
+    1831.62
+   ],
+   "b": [
+    -480.86,
+    1835.67
+   ],
+   "building": "w479507262.0",
+   "category": "home",
+   "id": "w479507262.0/2/0",
+   "kind": "filler",
+   "seed": 3716387222,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -480.4,
+    1836.89
+   ],
+   "b": [
+    -476.8,
+    1845.93
+   ],
+   "building": "w479507262.0",
+   "category": "home",
+   "id": "w479507262.0/5/0",
+   "kind": "filler",
+   "seed": 1989502685,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -476.8,
+    1845.93
+   ],
+   "b": [
+    -468.98,
+    1841.49
+   ],
+   "building": "w479507262.0",
+   "category": "convenience",
+   "chain": "Q123410085",
+   "id": "w479507262.0/6/0",
+   "kind": "mapped",
+   "seed": 2927519223,
+   "street": "Renfrew Avenue"
+  },
+  {
+   "a": [
+    -468.98,
+    1841.49
+   ],
+   "b": [
+    -461.15,
+    1837.06
+   ],
+   "building": "w479507262.0",
+   "category": "cafe",
+   "chain": "Q175106",
+   "id": "w479507262.0/6/1",
+   "kind": "mapped",
+   "seed": 273240332,
+   "street": "Renfrew Avenue"
+  },
+  {
+   "a": [
+    -462.97,
+    1839.49
+   ],
+   "b": [
+    -469.93,
+    1843.43
+   ],
+   "building": "w479507265.0",
+   "category": "home",
+   "id": "w479507265.0/0/0",
+   "kind": "filler",
+   "seed": 3246144951,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -469.93,
+    1843.43
+   ],
+   "b": [
+    -476.9,
+    1847.37
+   ],
+   "building": "w479507265.0",
+   "category": "home",
+   "id": "w479507265.0/0/1",
+   "kind": "filler",
+   "seed": 46997443,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -476.9,
+    1847.37
+   ],
+   "b": [
+    -474.4,
+    1853.29
+   ],
+   "building": "w479507265.0",
+   "category": "home",
+   "id": "w479507265.0/1/0",
+   "kind": "filler",
+   "seed": 1859801521,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -469.28,
+    1925.54
+   ],
+   "b": [
+    -473.11,
+    1916.29
+   ],
+   "building": "w479507269.0",
+   "category": "fast_food",
+   "id": "w479507269.0/9/0",
+   "kind": "filler",
+   "seed": 969786578,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -473.11,
+    1916.29
+   ],
+   "b": [
+    -480.42,
+    1919.22
+   ],
+   "building": "w479507269.0",
+   "category": "fast_food",
+   "chain": "Q2759586",
+   "id": "w479507269.0/10/0",
+   "kind": "mapped",
+   "seed": 1318054973,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -427.45,
+    1970.26
+   ],
+   "b": [
+    -423.85,
+    1979.62
+   ],
+   "building": "w479507271.0",
+   "category": "hair_beauty",
+   "id": "w479507271.0/5/0",
+   "kind": "mapped",
+   "seed": 1644805837,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -417.85,
+    2050.87
+   ],
+   "b": [
+    -420.22,
+    2045.37
+   ],
+   "building": "w479507281.0",
+   "category": "electronics",
+   "id": "w479507281.0/5/0",
+   "kind": "mapped",
+   "seed": 1477551133,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -475.91,
+    1950.26
+   ],
+   "b": [
+    -464.92,
+    1945.91
+   ],
+   "building": "w479507325.0",
+   "category": "shop",
+   "id": "w479507325.0/3/0",
+   "kind": "mapped",
+   "seed": 483933712,
+   "street": "Powell Avenue"
+  },
+  {
+   "a": [
+    867.55,
+    2760.76
+   ],
+   "b": [
+    870.04,
+    2767.34
+   ],
+   "building": "w479742996.0",
+   "category": "auto",
+   "chain": "Q24190642",
+   "id": "w479742996.0/1/0",
+   "kind": "mapped",
+   "seed": 3172007306,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    870.04,
+    2767.34
+   ],
+   "b": [
+    872.52,
+    2773.91
+   ],
+   "building": "w479742996.0",
+   "category": "auto",
+   "id": "w479742996.0/1/1",
+   "kind": "filler",
+   "seed": 1547075958,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    862.68,
+    2752.61
+   ],
+   "b": [
+    866.05,
+    2761.41
+   ],
+   "building": "w479742996.0",
+   "category": "auto",
+   "id": "w479742996.0/7/0",
+   "kind": "filler",
+   "seed": 1283746415,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    963.37,
+    3000.74
+   ],
+   "b": [
+    970.67,
+    2996.57
+   ],
+   "building": "w479743025.0",
+   "category": "restaurant",
+   "id": "w479743025.0/2/0",
+   "kind": "mapped",
+   "seed": 1124894258,
+   "street": "Belmont Avenue"
+  },
+  {
+   "a": [
+    972.32,
+    2999.44
+   ],
+   "b": [
+    979.28,
+    2995.46
+   ],
+   "building": "w479743025.0",
+   "category": "restaurant",
+   "id": "w479743025.0/4/0",
+   "kind": "filler",
+   "seed": 3646657464,
+   "street": "Belmont Avenue"
+  },
+  {
+   "a": [
+    1110.51,
+    3234.56
+   ],
+   "b": [
+    1102.6,
+    3225.72
+   ],
+   "building": "w479743056.0",
+   "category": "books_gifts",
+   "id": "w479743056.0/14/0",
+   "kind": "mapped",
+   "seed": 672862958,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    -1131.17,
+    2376.71
+   ],
+   "b": [
+    -1126.85,
+    2375.08
+   ],
+   "building": "w481042890.0",
+   "category": "hair_beauty",
+   "id": "w481042890.0/4/0",
+   "kind": "mapped",
+   "seed": 4220907582,
+   "street": "Adeline Street"
+  },
+  {
+   "a": [
+    -1289.43,
+    2100.61
+   ],
+   "b": [
+    -1280.71,
+    2096.97
+   ],
+   "building": "w481042906.0",
+   "category": "auto",
+   "id": "w481042906.0/0/1",
+   "kind": "mapped",
+   "seed": 3968437885,
+   "street": "Aberdeen Street"
+  },
+  {
+   "a": [
+    1182.98,
+    3340.14
+   ],
+   "b": [
+    1188.87,
+    3335.04
+   ],
+   "building": "w483056480.0",
+   "category": "restaurant",
+   "id": "w483056480.0/0/0",
+   "kind": "mapped",
+   "seed": 3609693012,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    850.79,
+    2283.63
+   ],
+   "b": [
+    844.27,
+    2287.4
+   ],
+   "building": "w501791025.0",
+   "category": "shop",
+   "id": "w501791025.0/1/0",
+   "kind": "filler",
+   "seed": 483017686,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    844.27,
+    2287.4
+   ],
+   "b": [
+    837.75,
+    2291.16
+   ],
+   "building": "w501791025.0",
+   "category": "shop",
+   "id": "w501791025.0/1/1",
+   "kind": "mapped",
+   "seed": 1933196567,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    835.07,
+    2292.71
+   ],
+   "b": [
+    828.41,
+    2296.56
+   ],
+   "building": "w501791025.0",
+   "category": "fast_food",
+   "id": "w501791025.0/5/0",
+   "kind": "mapped",
+   "seed": 1297540048,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    828.41,
+    2296.56
+   ],
+   "b": [
+    821.74,
+    2300.4
+   ],
+   "building": "w501791025.0",
+   "category": "sports_bikes",
+   "id": "w501791025.0/5/1",
+   "kind": "mapped",
+   "seed": 1076850002,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    818.97,
+    2301.99
+   ],
+   "b": [
+    812.42,
+    2305.78
+   ],
+   "building": "w501791025.0",
+   "category": "convenience",
+   "id": "w501791025.0/9/0",
+   "kind": "mapped",
+   "seed": 2300272282,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    812.42,
+    2305.78
+   ],
+   "b": [
+    805.86,
+    2309.57
+   ],
+   "building": "w501791025.0",
+   "category": "cafe",
+   "id": "w501791025.0/9/1",
+   "kind": "mapped",
+   "seed": 3071191015,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    802.73,
+    2311.38
+   ],
+   "b": [
+    796.34,
+    2315.06
+   ],
+   "building": "w501791025.0",
+   "category": "fast_food",
+   "id": "w501791025.0/13/0",
+   "kind": "mapped",
+   "seed": 3529159708,
+   "street": "Exhibition Way"
+  },
+  {
+   "a": [
+    -1039.97,
+    2107.97
+   ],
+   "b": [
+    -1047.04,
+    2110.85
+   ],
+   "building": "w549260037.0",
+   "category": "bakery",
+   "id": "w549260037.0/0/0",
+   "kind": "filler",
+   "seed": 1523072353,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1047.04,
+    2110.85
+   ],
+   "b": [
+    -1054.11,
+    2113.74
+   ],
+   "building": "w549260037.0",
+   "category": "bakery",
+   "id": "w549260037.0/0/1",
+   "kind": "mapped",
+   "seed": 2154877826,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1054.11,
+    2113.74
+   ],
+   "b": [
+    -1061.17,
+    2116.62
+   ],
+   "building": "w549260037.0",
+   "category": "bakery",
+   "id": "w549260037.0/0/2",
+   "kind": "filler",
+   "seed": 4140314141,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -1061.17,
+    2116.62
+   ],
+   "b": [
+    -1068.24,
+    2119.5
+   ],
+   "building": "w549260037.0",
+   "category": "bakery",
+   "id": "w549260037.0/0/3",
+   "kind": "filler",
+   "seed": 4095713621,
+   "street": "Beech Street"
+  },
+  {
+   "a": [
+    -464.62,
+    1938.47
+   ],
+   "b": [
+    -466.76,
+    1933.23
+   ],
+   "building": "w549603591.0",
+   "category": "fast_food",
+   "id": "w549603591.0/0/0",
+   "kind": "mapped",
+   "seed": 3998287746,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -571.17,
+    1912.38
+   ],
+   "b": [
+    -567.17,
+    1922.55
+   ],
+   "building": "w549603594.0",
+   "category": "hair_beauty",
+   "id": "w549603594.0/0/0",
+   "kind": "mapped",
+   "seed": 724420929,
+   "street": "Cambridge Street South"
+  },
+  {
+   "a": [
+    871.75,
+    2813.13
+   ],
+   "b": [
+    874.5,
+    2820.25
+   ],
+   "building": "w584306422.0",
+   "category": "cafe",
+   "id": "w584306422.0/1/0",
+   "kind": "mapped",
+   "seed": 3922035460,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    648.85,
+    2236.83
+   ],
+   "b": [
+    656.67,
+    2232.45
+   ],
+   "building": "w584306444.0",
+   "category": "convenience",
+   "id": "w584306444.0/1/0",
+   "kind": "filler",
+   "seed": 1122424048,
+   "street": "Holmwood Avenue"
+  },
+  {
+   "a": [
+    656.67,
+    2232.45
+   ],
+   "b": [
+    664.5,
+    2228.07
+   ],
+   "building": "w584306444.0",
+   "category": "fast_food",
+   "id": "w584306444.0/1/1",
+   "kind": "filler",
+   "seed": 1245490759,
+   "street": "Holmwood Avenue"
+  },
+  {
+   "a": [
+    664.5,
+    2228.07
+   ],
+   "b": [
+    661.55,
+    2222.63
+   ],
+   "building": "w584306444.0",
+   "category": "restaurant",
+   "id": "w584306444.0/2/0",
+   "kind": "filler",
+   "seed": 3500704887,
+   "street": "Holmwood Avenue"
+  },
+  {
+   "a": [
+    661.55,
+    2222.63
+   ],
+   "b": [
+    658.6,
+    2217.2
+   ],
+   "building": "w584306444.0",
+   "category": "shop",
+   "id": "w584306444.0/2/1",
+   "kind": "filler",
+   "seed": 2599910501,
+   "street": "Holmwood Avenue"
+  },
+  {
+   "a": [
+    643.23,
+    2225.39
+   ],
+   "b": [
+    645.34,
+    2230.82
+   ],
+   "building": "w584306444.0",
+   "category": "fast_food",
+   "id": "w584306444.0/4/0",
+   "kind": "mapped",
+   "seed": 1880820920,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    645.34,
+    2230.82
+   ],
+   "b": [
+    647.44,
+    2236.26
+   ],
+   "building": "w584306444.0",
+   "category": "fast_food",
+   "chain": "Q1194143",
+   "id": "w584306444.0/4/1",
+   "kind": "mapped",
+   "seed": 848741372,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    628.66,
+    2190.48
+   ],
+   "b": [
+    632.2,
+    2197.99
+   ],
+   "building": "w584306445.0",
+   "category": "clothes",
+   "id": "w584306445.0/3/0",
+   "kind": "filler",
+   "seed": 3010658414,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    648.49,
+    2190.29
+   ],
+   "b": [
+    643.9,
+    2192.51
+   ],
+   "building": "w584306446.0",
+   "category": "fast_food",
+   "id": "w584306446.0/2/0",
+   "kind": "filler",
+   "seed": 1298629474,
+   "street": "Clarey Avenue"
+  },
+  {
+   "a": [
+    632.2,
+    2197.99
+   ],
+   "b": [
+    635.24,
+    2205.1
+   ],
+   "building": "w584306446.0",
+   "category": "clothes",
+   "id": "w584306446.0/4/0",
+   "kind": "mapped",
+   "seed": 1307873943,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    635.24,
+    2205.1
+   ],
+   "b": [
+    638.27,
+    2212.21
+   ],
+   "building": "w584306446.0",
+   "category": "restaurant",
+   "id": "w584306446.0/4/1",
+   "kind": "mapped",
+   "seed": 3613566805,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    768.16,
+    2232.03
+   ],
+   "b": [
+    775.15,
+    2228.03
+   ],
+   "building": "w584306511.0",
+   "category": "cafe",
+   "chain": "Q301301",
+   "id": "w584306511.0/18/3",
+   "kind": "mapped",
+   "seed": 1527388541,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    775.15,
+    2228.03
+   ],
+   "b": [
+    782.14,
+    2224.02
+   ],
+   "building": "w584306511.0",
+   "category": "shop",
+   "chain": "Q845257",
+   "id": "w584306511.0/18/4",
+   "kind": "mapped",
+   "seed": 148248932,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    782.14,
+    2224.02
+   ],
+   "b": [
+    789.13,
+    2220.02
+   ],
+   "building": "w584306511.0",
+   "category": "shop",
+   "id": "w584306511.0/18/5",
+   "kind": "filler",
+   "seed": 2173517240,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    789.13,
+    2220.02
+   ],
+   "b": [
+    796.12,
+    2216.01
+   ],
+   "building": "w584306511.0",
+   "category": "auto",
+   "id": "w584306511.0/18/6",
+   "kind": "filler",
+   "seed": 3681992809,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    796.12,
+    2216.01
+   ],
+   "b": [
+    803.11,
+    2212.01
+   ],
+   "building": "w584306511.0",
+   "category": "auto",
+   "chain": "Q23317",
+   "id": "w584306511.0/18/7",
+   "kind": "mapped",
+   "seed": 2834856340,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    803.11,
+    2212.01
+   ],
+   "b": [
+    810.11,
+    2208.01
+   ],
+   "building": "w584306511.0",
+   "category": "cafe",
+   "id": "w584306511.0/18/8",
+   "kind": "filler",
+   "seed": 1084290227,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    810.11,
+    2208.01
+   ],
+   "b": [
+    817.1,
+    2204.0
+   ],
+   "building": "w584306511.0",
+   "category": "cafe",
+   "id": "w584306511.0/18/9",
+   "kind": "mapped",
+   "seed": 4185569781,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    817.1,
+    2204.0
+   ],
+   "b": [
+    824.09,
+    2200.0
+   ],
+   "building": "w584306511.0",
+   "category": "cafe",
+   "id": "w584306511.0/18/10",
+   "kind": "filler",
+   "seed": 2378941657,
+   "street": "Marché Way"
+  },
+  {
+   "a": [
+    501.77,
+    1862.65
+   ],
+   "b": [
+    504.31,
+    1868.65
+   ],
+   "building": "w584484122.0",
+   "category": "books_gifts",
+   "id": "w584484122.0/3/0",
+   "kind": "filler",
+   "seed": 240229929,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    496.04,
+    1847.61
+   ],
+   "b": [
+    498.42,
+    1853.87
+   ],
+   "building": "w584484123.0",
+   "category": "home",
+   "id": "w584484123.0/0/0",
+   "kind": "mapped",
+   "seed": 2651498068,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    490.59,
+    1833.3
+   ],
+   "b": [
+    491.96,
+    1836.88
+   ],
+   "building": "w584484124.0",
+   "category": "health",
+   "id": "w584484124.0/1/0",
+   "kind": "mapped",
+   "seed": 2427261169,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    491.96,
+    1836.88
+   ],
+   "b": [
+    493.32,
+    1840.46
+   ],
+   "building": "w584484124.0",
+   "category": "electronics",
+   "id": "w584484124.0/1/1",
+   "kind": "mapped",
+   "seed": 692535834,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    493.32,
+    1840.46
+   ],
+   "b": [
+    494.68,
+    1844.04
+   ],
+   "building": "w584484124.0",
+   "category": "services",
+   "id": "w584484124.0/1/2",
+   "kind": "mapped",
+   "seed": 4016425673,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    494.68,
+    1844.04
+   ],
+   "b": [
+    496.04,
+    1847.61
+   ],
+   "building": "w584484124.0",
+   "category": "bar",
+   "id": "w584484124.0/1/3",
+   "kind": "mapped",
+   "seed": 2174753653,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    498.42,
+    1853.87
+   ],
+   "b": [
+    500.1,
+    1858.26
+   ],
+   "building": "w584484125.0",
+   "category": "hair_beauty",
+   "id": "w584484125.0/3/0",
+   "kind": "mapped",
+   "seed": 2138984448,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    500.1,
+    1858.26
+   ],
+   "b": [
+    501.77,
+    1862.65
+   ],
+   "building": "w584484125.0",
+   "category": "books_gifts",
+   "id": "w584484125.0/3/1",
+   "kind": "mapped",
+   "seed": 3224754723,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    479.12,
+    1856.26
+   ],
+   "b": [
+    476.26,
+    1848.47
+   ],
+   "building": "w584484126.0",
+   "category": "grocery",
+   "id": "w584484126.0/3/0",
+   "kind": "filler",
+   "seed": 2052772983,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    476.26,
+    1848.47
+   ],
+   "b": [
+    473.39,
+    1840.68
+   ],
+   "building": "w584484126.0",
+   "category": "grocery",
+   "chain": "Q1145669",
+   "id": "w584484126.0/3/1",
+   "kind": "mapped",
+   "seed": 3598664922,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    473.39,
+    1840.68
+   ],
+   "b": [
+    470.53,
+    1832.9
+   ],
+   "building": "w584484126.0",
+   "category": "cafe",
+   "id": "w584484126.0/3/2",
+   "kind": "filler",
+   "seed": 1286945526,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    468.14,
+    1827.07
+   ],
+   "b": [
+    460.49,
+    1831.39
+   ],
+   "building": "w584484127.0",
+   "category": "cafe",
+   "id": "w584484127.0/0/0",
+   "kind": "filler",
+   "seed": 1491730685,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    460.49,
+    1831.39
+   ],
+   "b": [
+    452.85,
+    1835.72
+   ],
+   "building": "w584484127.0",
+   "category": "cafe",
+   "id": "w584484127.0/0/1",
+   "kind": "filler",
+   "seed": 2750774259,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    452.85,
+    1835.72
+   ],
+   "b": [
+    445.2,
+    1840.05
+   ],
+   "building": "w584484127.0",
+   "category": "cafe",
+   "id": "w584484127.0/0/2",
+   "kind": "filler",
+   "seed": 3611475866,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    445.2,
+    1840.05
+   ],
+   "b": [
+    437.55,
+    1844.38
+   ],
+   "building": "w584484127.0",
+   "category": "cafe",
+   "id": "w584484127.0/0/3",
+   "kind": "filler",
+   "seed": 857140748,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    437.55,
+    1844.38
+   ],
+   "b": [
+    440.93,
+    1850.65
+   ],
+   "building": "w584484127.0",
+   "category": "cafe",
+   "id": "w584484127.0/1/0",
+   "kind": "filler",
+   "seed": 904052050,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    470.53,
+    1832.9
+   ],
+   "b": [
+    468.14,
+    1827.07
+   ],
+   "building": "w584484127.0",
+   "category": "cafe",
+   "chain": "Q4966509",
+   "id": "w584484127.0/3/0",
+   "kind": "mapped",
+   "seed": 1692599548,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    484.49,
+    1870.51
+   ],
+   "b": [
+    481.81,
+    1863.39
+   ],
+   "building": "w584484128.0",
+   "category": "pharmacy",
+   "chain": "Q1820137",
+   "id": "w584484128.0/2/0",
+   "kind": "mapped",
+   "seed": 3842569628,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    481.81,
+    1863.39
+   ],
+   "b": [
+    479.12,
+    1856.26
+   ],
+   "building": "w584484128.0",
+   "category": "pharmacy",
+   "id": "w584484128.0/2/1",
+   "kind": "filler",
+   "seed": 638083123,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    543.79,
+    2023.58
+   ],
+   "b": [
+    542.04,
+    2019.11
+   ],
+   "building": "w584484211.0",
+   "category": "convenience",
+   "id": "w584484211.0/1/0",
+   "kind": "mapped",
+   "seed": 1676415801,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    542.04,
+    2019.11
+   ],
+   "b": [
+    540.29,
+    2014.65
+   ],
+   "building": "w584484211.0",
+   "category": "restaurant",
+   "id": "w584484211.0/1/1",
+   "kind": "mapped",
+   "seed": 4245766684,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    540.29,
+    2014.65
+   ],
+   "b": [
+    538.38,
+    2009.35
+   ],
+   "building": "w584484215.0",
+   "category": "books_gifts",
+   "id": "w584484215.0/4/0",
+   "kind": "mapped",
+   "seed": 958382030,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    538.38,
+    2009.35
+   ],
+   "b": [
+    536.48,
+    2004.06
+   ],
+   "building": "w584484215.0",
+   "category": "hair_beauty",
+   "id": "w584484215.0/4/1",
+   "kind": "mapped",
+   "seed": 614661825,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    470.88,
+    1786.89
+   ],
+   "b": [
+    471.27,
+    1786.67
+   ],
+   "building": "w584484676.0",
+   "category": "shop",
+   "chain": "Q133255758",
+   "id": "w584484676.0/0/0",
+   "kind": "mapped",
+   "seed": 188450812,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    471.27,
+    1786.67
+   ],
+   "b": [
+    473.03,
+    1791.13
+   ],
+   "building": "w584484677.0",
+   "category": "hair_beauty",
+   "id": "w584484677.0/4/0",
+   "kind": "mapped",
+   "seed": 2666838722,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    473.03,
+    1791.13
+   ],
+   "b": [
+    474.79,
+    1795.59
+   ],
+   "building": "w584484677.0",
+   "category": "sports_bikes",
+   "id": "w584484677.0/4/1",
+   "kind": "mapped",
+   "seed": 1518810397,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    477.25,
+    1801.5
+   ],
+   "b": [
+    483.87,
+    1797.72
+   ],
+   "building": "w584484678.0",
+   "category": "hair_beauty",
+   "id": "w584484678.0/0/0",
+   "kind": "filler",
+   "seed": 951178137,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    483.87,
+    1797.72
+   ],
+   "b": [
+    490.5,
+    1793.95
+   ],
+   "building": "w584484678.0",
+   "category": "hair_beauty",
+   "id": "w584484678.0/0/1",
+   "kind": "filler",
+   "seed": 3342484625,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    490.5,
+    1793.95
+   ],
+   "b": [
+    497.13,
+    1790.17
+   ],
+   "building": "w584484678.0",
+   "category": "hair_beauty",
+   "id": "w584484678.0/0/2",
+   "kind": "mapped",
+   "seed": 610140729,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    497.13,
+    1790.17
+   ],
+   "b": [
+    503.75,
+    1786.4
+   ],
+   "building": "w584484678.0",
+   "category": "hair_beauty",
+   "id": "w584484678.0/0/3",
+   "kind": "mapped",
+   "seed": 3943412531,
+   "street": "Second Avenue"
+  },
+  {
+   "a": [
+    474.79,
+    1795.59
+   ],
+   "b": [
+    477.25,
+    1801.5
+   ],
+   "building": "w584484678.0",
+   "category": "clothes",
+   "id": "w584484678.0/4/0",
+   "kind": "mapped",
+   "seed": 1525950405,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    512.49,
+    1894.5
+   ],
+   "b": [
+    514.64,
+    1899.7
+   ],
+   "building": "w584484707.0",
+   "category": "home",
+   "id": "w584484707.0/0/0",
+   "kind": "mapped",
+   "seed": 3683925285,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    514.64,
+    1899.7
+   ],
+   "b": [
+    516.8,
+    1904.9
+   ],
+   "building": "w584484707.0",
+   "category": "grocery",
+   "id": "w584484707.0/0/1",
+   "kind": "mapped",
+   "seed": 2620552223,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    527.11,
+    1886.35
+   ],
+   "b": [
+    519.8,
+    1890.43
+   ],
+   "building": "w584484707.0",
+   "category": "restaurant",
+   "id": "w584484707.0/3/0",
+   "kind": "filler",
+   "seed": 1049964165,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    519.8,
+    1890.43
+   ],
+   "b": [
+    512.49,
+    1894.5
+   ],
+   "building": "w584484707.0",
+   "category": "restaurant",
+   "id": "w584484707.0/3/1",
+   "kind": "filler",
+   "seed": 1109391129,
+   "street": "Third Avenue"
+  },
+  {
+   "a": [
+    516.8,
+    1904.9
+   ],
+   "b": [
+    519.37,
+    1911.14
+   ],
+   "building": "w584484708.0",
+   "category": "shop",
+   "id": "w584484708.0/2/0",
+   "kind": "mapped",
+   "seed": 2028961405,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    561.01,
+    1939.29
+   ],
+   "b": [
+    564.22,
+    1937.44
+   ],
+   "building": "w584484709.0",
+   "category": "bar",
+   "id": "w584484709.0/0/0",
+   "kind": "mapped",
+   "seed": 2071351444,
+   "street": "Fourth Avenue"
+  },
+  {
+   "a": [
+    -890.92,
+    2310.76
+   ],
+   "b": [
+    -901.13,
+    2315.12
+   ],
+   "building": "w589252114.0",
+   "category": "hair_beauty",
+   "id": "w589252114.0/1/0",
+   "kind": "mapped",
+   "seed": 538189689,
+   "street": "Adeline Street"
+  },
+  {
+   "a": [
+    -471.91,
+    1859.52
+   ],
+   "b": [
+    -464.8,
+    1855.47
+   ],
+   "building": "w589533363.0",
+   "category": "restaurant",
+   "id": "w589533363.0/0/0",
+   "kind": "filler",
+   "seed": 831055800,
+   "street": "Renfrew Avenue"
+  },
+  {
+   "a": [
+    -464.8,
+    1855.47
+   ],
+   "b": [
+    -457.68,
+    1851.43
+   ],
+   "building": "w589533363.0",
+   "category": "restaurant",
+   "id": "w589533363.0/0/1",
+   "kind": "mapped",
+   "seed": 2368793655,
+   "street": "Renfrew Avenue"
+  },
+  {
+   "a": [
+    -474.4,
+    1853.29
+   ],
+   "b": [
+    -471.91,
+    1859.52
+   ],
+   "building": "w589533363.0",
+   "category": "home",
+   "id": "w589533363.0/3/0",
+   "kind": "filler",
+   "seed": 1929377083,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -420.22,
+    2045.37
+   ],
+   "b": [
+    -422.61,
+    2040.16
+   ],
+   "building": "w589533368.0",
+   "category": "services",
+   "id": "w589533368.0/5/0",
+   "kind": "mapped",
+   "seed": 1302541114,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    584.45,
+    2076.06
+   ],
+   "b": [
+    587.72,
+    2084.66
+   ],
+   "building": "w595281049.0",
+   "category": "restaurant",
+   "id": "w595281049.0/3/0",
+   "kind": "mapped",
+   "seed": 2002162882,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1077.97,
+    3168.46
+   ],
+   "b": [
+    1083.78,
+    3175.43
+   ],
+   "building": "w595694510.0",
+   "category": "home",
+   "id": "w595694510.0/4/0",
+   "kind": "mapped",
+   "seed": 1330513510,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    389.88,
+    3162.7
+   ],
+   "b": [
+    383.65,
+    3166.23
+   ],
+   "building": "w615419392.0",
+   "category": "books_gifts",
+   "id": "w615419392.0/1/0",
+   "kind": "filler",
+   "seed": 205156071,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    383.65,
+    3166.23
+   ],
+   "b": [
+    377.43,
+    3169.76
+   ],
+   "building": "w615419392.0",
+   "category": "books_gifts",
+   "id": "w615419392.0/1/1",
+   "kind": "mapped",
+   "seed": 3084995431,
+   "street": "Sunnyside Avenue"
+  },
+  {
+   "a": [
+    377.43,
+    3169.76
+   ],
+   "b": [
+    380.58,
+    3175.27
+   ],
+   "building": "w615419392.0",
+   "category": "cafe",
+   "id": "w615419392.0/2/0",
+   "kind": "filler",
+   "seed": 232690759,
+   "street": "Seneca Street"
+  },
+  {
+   "a": [
+    380.58,
+    3175.27
+   ],
+   "b": [
+    383.73,
+    3180.79
+   ],
+   "building": "w615419392.0",
+   "category": "cafe",
+   "id": "w615419392.0/2/1",
+   "kind": "filler",
+   "seed": 275623638,
+   "street": "Seneca Street"
+  },
+  {
+   "a": [
+    -1029.47,
+    2196.17
+   ],
+   "b": [
+    -1035.14,
+    2198.57
+   ],
+   "building": "w630680142.0",
+   "category": "home",
+   "id": "w630680142.0/4/0",
+   "kind": "mapped",
+   "seed": 4045908552,
+   "street": "Norman Street"
+  },
+  {
+   "a": [
+    -1289.74,
+    2300.35
+   ],
+   "b": [
+    -1286.86,
+    2307.27
+   ],
+   "building": "w632754024.0",
+   "category": "cafe",
+   "id": "w632754024.0/0/0",
+   "kind": "mapped",
+   "seed": 252656702,
+   "street": "Champagne Avenue South"
+  },
+  {
+   "a": [
+    1568.92,
+    3478.4
+   ],
+   "b": [
+    1563.19,
+    3470.88
+   ],
+   "building": "w68586165.0",
+   "category": "electronics",
+   "id": "w68586165.0/23/0",
+   "kind": "mapped",
+   "seed": 2827892809,
+   "street": "Chalmers Road"
+  },
+  {
+   "a": [
+    1501.67,
+    3553.39
+   ],
+   "b": [
+    1496.78,
+    3557.68
+   ],
+   "building": "w68586531.0",
+   "category": "health",
+   "id": "w68586531.0/4/0",
+   "kind": "mapped",
+   "seed": 3764855887
+  },
+  {
+   "a": [
+    1496.78,
+    3557.68
+   ],
+   "b": [
+    1491.89,
+    3561.97
+   ],
+   "building": "w68586531.0",
+   "category": "cafe",
+   "id": "w68586531.0/4/1",
+   "kind": "mapped",
+   "seed": 83239365
+  },
+  {
+   "a": [
+    957.46,
+    2156.06
+   ],
+   "b": [
+    964.59,
+    2152.13
+   ],
+   "building": "w68587078.0",
+   "category": "cafe",
+   "id": "w68587078.0/6/0",
+   "kind": "mapped",
+   "seed": 226747609,
+   "street": "Princess Patricia Way"
+  },
+  {
+   "a": [
+    -857.37,
+    2599.44
+   ],
+   "b": [
+    -860.89,
+    2604.81
+   ],
+   "building": "w68660933.0",
+   "category": "restaurant",
+   "id": "w68660933.0/28/0",
+   "kind": "mapped",
+   "seed": 833570192,
+   "street": "Queen Elizabeth Driveway"
+  },
+  {
+   "a": [
+    -864.4,
+    2610.19
+   ],
+   "b": [
+    -867.92,
+    2615.57
+   ],
+   "building": "w68660933.0",
+   "category": "restaurant",
+   "id": "w68660933.0/28/2",
+   "kind": "mapped",
+   "seed": 2082878021,
+   "street": "Queen Elizabeth Driveway"
+  },
+  {
+   "a": [
+    -1114.35,
+    2519.29
+   ],
+   "b": [
+    -1107.93,
+    2516.65
+   ],
+   "building": "w68661106.0",
+   "category": "auto",
+   "id": "w68661106.0/6/0",
+   "kind": "filler",
+   "seed": 2506019652,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1107.93,
+    2516.65
+   ],
+   "b": [
+    -1101.51,
+    2514.0
+   ],
+   "building": "w68661106.0",
+   "category": "auto",
+   "chain": "Q4047174",
+   "id": "w68661106.0/6/1",
+   "kind": "mapped",
+   "seed": 3046312885,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1101.51,
+    2514.0
+   ],
+   "b": [
+    -1095.1,
+    2511.35
+   ],
+   "building": "w68661106.0",
+   "category": "auto",
+   "id": "w68661106.0/6/2",
+   "kind": "filler",
+   "seed": 129817675,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1097.4,
+    2505.78
+   ],
+   "b": [
+    -1087.89,
+    2501.75
+   ],
+   "building": "w68661106.0",
+   "category": "auto",
+   "chain": "Q478214",
+   "id": "w68661106.0/8/0",
+   "kind": "mapped",
+   "seed": 621334537,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1082.32,
+    2499.69
+   ],
+   "b": [
+    -1075.48,
+    2496.86
+   ],
+   "building": "w68661106.0",
+   "category": "auto",
+   "id": "w68661106.0/17/0",
+   "kind": "filler",
+   "seed": 1288931016,
+   "street": "Carling Avenue"
+  },
+  {
+   "a": [
+    -1085.22,
+    2474.11
+   ],
+   "b": [
+    -1092.48,
+    2477.12
+   ],
+   "building": "w68661106.0",
+   "category": "cafe",
+   "id": "w68661106.0/21/0",
+   "kind": "filler",
+   "seed": 3288303970,
+   "street": "Sidney Street"
+  },
+  {
+   "a": [
+    -1092.48,
+    2477.12
+   ],
+   "b": [
+    -1099.73,
+    2480.13
+   ],
+   "building": "w68661106.0",
+   "category": "clothes",
+   "id": "w68661106.0/21/1",
+   "kind": "filler",
+   "seed": 566398878,
+   "street": "Sidney Street"
+  },
+  {
+   "a": [
+    -1099.73,
+    2480.13
+   ],
+   "b": [
+    -1106.98,
+    2483.14
+   ],
+   "building": "w68661106.0",
+   "category": "restaurant",
+   "id": "w68661106.0/21/2",
+   "kind": "filler",
+   "seed": 2416436457,
+   "street": "Sidney Street"
+  },
+  {
+   "a": [
+    -1112.73,
+    2469.31
+   ],
+   "b": [
+    -1121.29,
+    2472.85
+   ],
+   "building": "w68661106.0",
+   "category": "restaurant",
+   "id": "w68661106.0/23/0",
+   "kind": "filler",
+   "seed": 1320444707,
+   "street": "Sidney Street"
+  },
+  {
+   "a": [
+    -1121.29,
+    2472.85
+   ],
+   "b": [
+    -1129.86,
+    2476.38
+   ],
+   "building": "w68661106.0",
+   "category": "convenience",
+   "id": "w68661106.0/23/1",
+   "kind": "filler",
+   "seed": 1583442039,
+   "street": "Sidney Street"
+  },
+  {
+   "a": [
+    -1640.84,
+    1790.38
+   ],
+   "b": [
+    -1637.81,
+    1797.56
+   ],
+   "building": "w68661129.0",
+   "category": "clothes",
+   "id": "w68661129.0/6/4",
+   "kind": "mapped",
+   "seed": 2303698707,
+   "street": "Loretta Avenue North"
+  },
+  {
+   "a": [
+    -1637.81,
+    1797.56
+   ],
+   "b": [
+    -1634.78,
+    1804.73
+   ],
+   "building": "w68661129.0",
+   "category": "books_gifts",
+   "id": "w68661129.0/6/5",
+   "kind": "mapped",
+   "seed": 2645246507,
+   "street": "Loretta Avenue North"
+  },
+  {
+   "a": [
+    -1571.46,
+    1791.55
+   ],
+   "b": [
+    -1565.68,
+    1789.22
+   ],
+   "building": "w696925338.0",
+   "category": "books_gifts",
+   "id": "w696925338.0/3/0",
+   "kind": "mapped",
+   "seed": 3974111814,
+   "street": "Gladstone Avenue"
+  },
+  {
+   "a": [
+    -1565.68,
+    1789.22
+   ],
+   "b": [
+    -1559.91,
+    1786.88
+   ],
+   "building": "w696925338.0",
+   "category": "books_gifts",
+   "id": "w696925338.0/3/1",
+   "kind": "mapped",
+   "seed": 3791125448,
+   "street": "Gladstone Avenue"
+  },
+  {
+   "a": [
+    950.5,
+    2998.17
+   ],
+   "b": [
+    953.95,
+    3004.16
+   ],
+   "building": "w697342802.0",
+   "category": "services",
+   "id": "w697342802.0/0/0",
+   "kind": "mapped",
+   "seed": 1194482251,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    953.95,
+    3004.16
+   ],
+   "b": [
+    959.95,
+    3000.74
+   ],
+   "building": "w697342802.0",
+   "category": "restaurant",
+   "id": "w697342802.0/1/0",
+   "kind": "filler",
+   "seed": 3485675554,
+   "street": "Belmont Avenue"
+  },
+  {
+   "a": [
+    1072.89,
+    3161.94
+   ],
+   "b": [
+    1077.97,
+    3168.46
+   ],
+   "building": "w697342805.0",
+   "category": "hair_beauty",
+   "id": "w697342805.0/1/0",
+   "kind": "mapped",
+   "seed": 1337280110,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    1061.03,
+    3121.33
+   ],
+   "b": [
+    1068.5,
+    3130.58
+   ],
+   "building": "w701222258.0",
+   "category": "auto",
+   "id": "w701222258.0/3/0",
+   "kind": "mapped",
+   "seed": 2944111097,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    563.93,
+    2077.39
+   ],
+   "b": [
+    560.86,
+    2068.32
+   ],
+   "building": "w738334005.0",
+   "category": "restaurant",
+   "id": "w738334005.0/1/0",
+   "kind": "filler",
+   "seed": 641067645,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    560.86,
+    2068.32
+   ],
+   "b": [
+    557.79,
+    2059.25
+   ],
+   "building": "w738334005.0",
+   "category": "restaurant",
+   "id": "w738334005.0/1/1",
+   "kind": "mapped",
+   "seed": 2896570750,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    557.79,
+    2059.25
+   ],
+   "b": [
+    551.2,
+    2062.85
+   ],
+   "building": "w738334005.0",
+   "category": "liquor",
+   "id": "w738334005.0/2/0",
+   "kind": "filler",
+   "seed": 2839907116,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    551.2,
+    2062.85
+   ],
+   "b": [
+    544.61,
+    2066.45
+   ],
+   "building": "w738334005.0",
+   "category": "liquor",
+   "id": "w738334005.0/2/1",
+   "kind": "filler",
+   "seed": 4155097540,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    544.61,
+    2066.45
+   ],
+   "b": [
+    538.01,
+    2070.05
+   ],
+   "building": "w738334005.0",
+   "category": "liquor",
+   "id": "w738334005.0/2/2",
+   "kind": "filler",
+   "seed": 2692149890,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    538.01,
+    2070.05
+   ],
+   "b": [
+    531.42,
+    2073.65
+   ],
+   "building": "w738334005.0",
+   "category": "liquor",
+   "id": "w738334005.0/2/3",
+   "kind": "mapped",
+   "seed": 879295315,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    531.42,
+    2073.65
+   ],
+   "b": [
+    524.83,
+    2077.24
+   ],
+   "building": "w738334005.0",
+   "category": "liquor",
+   "id": "w738334005.0/2/4",
+   "kind": "filler",
+   "seed": 3864126291,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    524.83,
+    2077.24
+   ],
+   "b": [
+    518.24,
+    2080.84
+   ],
+   "building": "w738334005.0",
+   "category": "liquor",
+   "id": "w738334005.0/2/5",
+   "kind": "filler",
+   "seed": 2626900876,
+   "street": "Fifth Avenue"
+  },
+  {
+   "a": [
+    518.24,
+    2080.84
+   ],
+   "b": [
+    520.34,
+    2086.74
+   ],
+   "building": "w738334005.0",
+   "category": "convenience",
+   "id": "w738334005.0/3/0",
+   "kind": "filler",
+   "seed": 2241911123,
+   "street": "Monk Street"
+  },
+  {
+   "a": [
+    520.34,
+    2086.74
+   ],
+   "b": [
+    522.44,
+    2092.63
+   ],
+   "building": "w738334005.0",
+   "category": "shop",
+   "id": "w738334005.0/3/1",
+   "kind": "filler",
+   "seed": 181732004,
+   "street": "Monk Street"
+  },
+  {
+   "a": [
+    -434.31,
+    2030.51
+   ],
+   "b": [
+    -427.26,
+    2026.46
+   ],
+   "building": "w830098195.0",
+   "category": "services",
+   "id": "w830098195.0/0/2",
+   "kind": "mapped",
+   "seed": 3788932142,
+   "street": "Clemow Avenue"
+  },
+  {
+   "a": [
+    -427.26,
+    2026.46
+   ],
+   "b": [
+    -429.92,
+    2019.94
+   ],
+   "building": "w830098195.0",
+   "category": "restaurant",
+   "id": "w830098195.0/1/0",
+   "kind": "filler",
+   "seed": 2476969127,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    -429.92,
+    2019.94
+   ],
+   "b": [
+    -432.57,
+    2013.43
+   ],
+   "building": "w830098195.0",
+   "category": "restaurant",
+   "id": "w830098195.0/1/1",
+   "kind": "mapped",
+   "seed": 949415508,
+   "street": "Bronson Avenue"
+  },
+  {
+   "a": [
+    843.23,
+    2798.61
+   ],
+   "b": [
+    840.0,
+    2791.25
+   ],
+   "building": "w977669372.0",
+   "category": "fast_food",
+   "id": "w977669372.0/1/0",
+   "kind": "mapped",
+   "seed": 1222591438,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    836.77,
+    2783.89
+   ],
+   "b": [
+    833.39,
+    2776.19
+   ],
+   "building": "w977669372.0",
+   "category": "fast_food",
+   "id": "w977669372.0/2/0",
+   "kind": "mapped",
+   "seed": 1907291772,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    823.25,
+    2753.11
+   ],
+   "b": [
+    819.87,
+    2745.42
+   ],
+   "building": "w977669372.0",
+   "category": "liquor",
+   "id": "w977669372.0/2/4",
+   "kind": "mapped",
+   "seed": 1372631592,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    604.3,
+    2187.25
+   ],
+   "b": [
+    601.35,
+    2179.77
+   ],
+   "building": "w977670569.0",
+   "category": "liquor",
+   "id": "w977670569.0/11/1",
+   "kind": "mapped",
+   "seed": 3733636212,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    601.35,
+    2179.77
+   ],
+   "b": [
+    598.39,
+    2172.3
+   ],
+   "building": "w977670569.0",
+   "category": "hair_beauty",
+   "chain": "Q119982405",
+   "id": "w977670569.0/11/2",
+   "kind": "mapped",
+   "seed": 3562036026,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    598.39,
+    2172.3
+   ],
+   "b": [
+    595.44,
+    2164.83
+   ],
+   "building": "w977670569.0",
+   "category": "fast_food",
+   "id": "w977670569.0/11/3",
+   "kind": "mapped",
+   "seed": 4152808970,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    592.48,
+    2157.36
+   ],
+   "b": [
+    589.53,
+    2149.88
+   ],
+   "building": "w977670569.0",
+   "category": "health",
+   "id": "w977670569.0/11/5",
+   "kind": "mapped",
+   "seed": 1206557619,
+   "street": "Bank Street"
+  },
+  {
+   "a": [
+    589.53,
+    2149.88
+   ],
+   "b": [
+    586.58,
+    2142.41
+   ],
+   "building": "w977670569.0",
+   "category": "cafe",
+   "chain": "Q175106",
+   "id": "w977670569.0/11/6",
+   "kind": "mapped",
+   "seed": 3270896582,
+   "street": "Bank Street"
+  }
+ ],
+ "schema_version": 0,
+ "units": "metres, x east, z south; a to b runs along the face with the street on the right"
+}

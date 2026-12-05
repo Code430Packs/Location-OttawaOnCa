@@ -5352,6 +5352,40 @@
    "hospital": 1,
    "police": 1
   },
+  "storefront_categories": {
+   "auto": 25,
+   "bakery": 10,
+   "bank": 15,
+   "bar": 15,
+   "books_gifts": 15,
+   "cafe": 23,
+   "clothes": 28,
+   "convenience": 33,
+   "electronics": 4,
+   "fast_food": 32,
+   "grocery": 12,
+   "hair_beauty": 42,
+   "health": 26,
+   "home": 9,
+   "liquor": 4,
+   "pharmacy": 9,
+   "restaurant": 53,
+   "services": 13,
+   "shop": 21,
+   "sports_bikes": 6
+  },
+  "storefront_narrow_faces": [
+   "w236799449.0/7"
+  ],
+  "storefronts": {
+   "fallback_faces": 24,
+   "filler": 173,
+   "inside": 14,
+   "mapped": 216,
+   "narrow_faces": 1,
+   "unplaced": 0,
+   "vacant": 6
+  },
   "terrain": {
    "cells_carved": 3247,
    "cells_cut_under_paths": 28,
