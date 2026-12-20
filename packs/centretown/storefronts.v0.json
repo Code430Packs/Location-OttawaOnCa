@@ -18,6 +18,22 @@
   },
   {
    "a": [
+    471.38,
+    -695.05
+   ],
+   "b": [
+    465.45,
+    -691.08
+   ],
+   "building": "r14526702.0",
+   "category": "cafe",
+   "id": "r14526702.0/27/2",
+   "kind": "mapped",
+   "seed": 629793391,
+   "street": "Besserer Street"
+  },
+  {
+   "a": [
     624.43,
     -920.94
    ],
@@ -819,7 +835,7 @@
    "building": "w116045990.0",
    "category": "bar",
    "id": "w116045990.0/3/0",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 4294690959,
    "street": "Rue Élisabeth-Bruyère"
   },
@@ -835,7 +851,7 @@
    "building": "w116045990.0",
    "category": "bar",
    "id": "w116045990.0/3/1",
-   "kind": "mapped",
+   "kind": "filler",
    "seed": 2090852625,
    "street": "Rue Élisabeth-Bruyère"
   },
@@ -7714,7 +7730,7 @@
     -918.81
    ],
    "building": "w167816800.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w167816800.0/33/2",
    "kind": "mapped",
    "seed": 2984775801,
@@ -8612,7 +8628,7 @@
     -741.87
    ],
    "building": "w197724614.0",
-   "category": "clothes",
+   "category": "convenience",
    "id": "w197724614.0/0/0",
    "kind": "mapped",
    "seed": 2219199707,
@@ -8628,7 +8644,7 @@
     -737.97
    ],
    "building": "w197724614.0",
-   "category": "restaurant",
+   "category": "clothes",
    "id": "w197724614.0/0/1",
    "kind": "mapped",
    "seed": 3687554165,
@@ -8644,7 +8660,7 @@
     -734.06
    ],
    "building": "w197724614.0",
-   "category": "convenience",
+   "category": "restaurant",
    "id": "w197724614.0/0/2",
    "kind": "mapped",
    "seed": 773544039,
@@ -9459,6 +9475,22 @@
   },
   {
    "a": [
+    140.47,
+    -1293.18
+   ],
+   "b": [
+    150.08,
+    -1298.77
+   ],
+   "building": "w231159194.0",
+   "category": "convenience",
+   "id": "w231159194.0/3/0",
+   "kind": "mapped",
+   "seed": 557752291,
+   "street": "Guigues Avenue"
+  },
+  {
+   "a": [
     115.69,
     -1349.56
    ],
@@ -9621,20 +9653,19 @@
   },
   {
    "a": [
+    139.53,
+    -1259.5
+   ],
+   "b": [
     133.87,
     -1268.9
    ],
-   "b": [
-    126.2,
-    -1264.3
-   ],
    "building": "w231218283.0",
-   "category": "cafe",
-   "chain": "Q4966509",
-   "id": "w231218283.0/4/0",
+   "category": "hair_beauty",
+   "id": "w231218283.0/3/0",
    "kind": "mapped",
-   "seed": 1916658708,
-   "street": "Guigues Avenue"
+   "seed": 59404904,
+   "street": "Dalhousie Street"
   },
   {
    "a": [
@@ -9706,8 +9737,8 @@
     -1308.84
    ],
    "b": [
-    105.11,
-    -1315.54
+    105.93,
+    -1314.2
    ],
    "building": "w231218290.0",
    "category": "fast_food",
@@ -9718,15 +9749,15 @@
   },
   {
    "a": [
-    105.11,
-    -1315.54
+    105.93,
+    -1314.2
    ],
    "b": [
-    101.04,
-    -1322.24
+    102.67,
+    -1319.56
    ],
    "building": "w231218290.0",
-   "category": "fast_food",
+   "category": "electronics",
    "id": "w231218290.0/9/1",
    "kind": "mapped",
    "seed": 4002614023,
@@ -9734,18 +9765,50 @@
   },
   {
    "a": [
-    101.04,
-    -1322.24
+    102.67,
+    -1319.56
    ],
    "b": [
-    96.97,
-    -1328.94
+    99.41,
+    -1324.92
    ],
    "building": "w231218290.0",
-   "category": "cafe",
+   "category": "fast_food",
    "id": "w231218290.0/9/2",
    "kind": "mapped",
    "seed": 1783618858,
+   "street": "Dalhousie Street"
+  },
+  {
+   "a": [
+    99.41,
+    -1324.92
+   ],
+   "b": [
+    96.15,
+    -1330.28
+   ],
+   "building": "w231218290.0",
+   "category": "cafe",
+   "id": "w231218290.0/9/3",
+   "kind": "mapped",
+   "seed": 1292729542,
+   "street": "Dalhousie Street"
+  },
+  {
+   "a": [
+    96.15,
+    -1330.28
+   ],
+   "b": [
+    92.89,
+    -1335.65
+   ],
+   "building": "w231218290.0",
+   "category": "fast_food",
+   "id": "w231218290.0/9/4",
+   "kind": "mapped",
+   "seed": 3973219538,
    "street": "Dalhousie Street"
   },
   {
@@ -9873,7 +9936,7 @@
     -831.54
    ],
    "building": "w231227838.0",
-   "category": "fast_food",
+   "category": "bakery",
    "id": "w231227838.0/6/3",
    "kind": "filler",
    "seed": 3462216561,
@@ -9889,7 +9952,7 @@
     -824.84
    ],
    "building": "w231227838.0",
-   "category": "fast_food",
+   "category": "bakery",
    "id": "w231227838.0/6/4",
    "kind": "filler",
    "seed": 1688518411,
@@ -9905,7 +9968,7 @@
     -818.13
    ],
    "building": "w231227838.0",
-   "category": "fast_food",
+   "category": "bakery",
    "id": "w231227838.0/6/5",
    "kind": "mapped",
    "seed": 949259541,
@@ -9923,7 +9986,7 @@
    "building": "w231227838.0",
    "category": "fast_food",
    "id": "w231227838.0/6/6",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 1888228150,
    "street": "Dalhousie Street"
   },
@@ -10020,7 +10083,7 @@
    "building": "w231230263.0",
    "category": "restaurant",
    "id": "w231230263.0/3/1",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 2750103474,
    "street": "Dalhousie Street"
   },
@@ -10036,7 +10099,7 @@
    "building": "w231230263.0",
    "category": "restaurant",
    "id": "w231230263.0/3/2",
-   "kind": "mapped",
+   "kind": "filler",
    "seed": 2992404150,
    "street": "Dalhousie Street"
   },
@@ -11608,7 +11671,7 @@
     1727.76
    ],
    "building": "w238120478.0",
-   "category": "hair_beauty",
+   "category": "clothes",
    "id": "w238120478.0/21/0",
    "kind": "filler",
    "seed": 2548556223,
@@ -11624,7 +11687,7 @@
     1721.72
    ],
    "building": "w238120478.0",
-   "category": "hair_beauty",
+   "category": "clothes",
    "id": "w238120478.0/24/0",
    "kind": "filler",
    "seed": 1989580090,
@@ -11640,7 +11703,7 @@
     1723.48
    ],
    "building": "w238120478.0",
-   "category": "hair_beauty",
+   "category": "clothes",
    "id": "w238120478.0/25/0",
    "kind": "mapped",
    "seed": 3756643263,
@@ -11656,7 +11719,7 @@
     1725.23
    ],
    "building": "w238120478.0",
-   "category": "clothes",
+   "category": "hair_beauty",
    "id": "w238120478.0/25/1",
    "kind": "mapped",
    "seed": 108928353,
@@ -13208,11 +13271,11 @@
     -1209.1
    ],
    "b": [
-    398.57,
-    -1214.7
+    399.39,
+    -1213.3
    ],
    "building": "w252992171.0",
-   "category": "clothes",
+   "category": "hair_beauty",
    "id": "w252992171.0/0/0",
    "kind": "mapped",
    "seed": 2736612645,
@@ -13220,8 +13283,40 @@
   },
   {
    "a": [
-    395.3,
-    -1220.31
+    399.39,
+    -1213.3
+   ],
+   "b": [
+    396.93,
+    -1217.5
+   ],
+   "building": "w252992171.0",
+   "category": "clothes",
+   "id": "w252992171.0/0/1",
+   "kind": "mapped",
+   "seed": 121669135,
+   "street": "Cumberland Street"
+  },
+  {
+   "a": [
+    396.93,
+    -1217.5
+   ],
+   "b": [
+    394.48,
+    -1221.71
+   ],
+   "building": "w252992171.0",
+   "category": "convenience",
+   "id": "w252992171.0/0/2",
+   "kind": "mapped",
+   "seed": 140114831,
+   "street": "Cumberland Street"
+  },
+  {
+   "a": [
+    394.48,
+    -1221.71
    ],
    "b": [
     392.02,
@@ -13229,9 +13324,9 @@
    ],
    "building": "w252992171.0",
    "category": "hair_beauty",
-   "id": "w252992171.0/0/2",
+   "id": "w252992171.0/0/3",
    "kind": "mapped",
-   "seed": 140114831,
+   "seed": 531711433,
    "street": "Cumberland Street"
   },
   {
@@ -14246,7 +14341,7 @@
     292.68
    ],
    "building": "w257616151.0",
-   "category": "fast_food",
+   "category": "cafe",
    "id": "w257616151.0/23/0",
    "kind": "mapped",
    "seed": 2671891419,
@@ -14262,7 +14357,7 @@
     295.56
    ],
    "building": "w257616151.0",
-   "category": "cafe",
+   "category": "fast_food",
    "id": "w257616151.0/23/1",
    "kind": "mapped",
    "seed": 4151492450,
@@ -15926,24 +16021,8 @@
    "building": "w262864417.0",
    "category": "auto",
    "id": "w262864417.0/3/0",
-   "kind": "filler",
-   "seed": 3312950938,
-   "street": "Preston Street"
-  },
-  {
-   "a": [
-    -1340.23,
-    1635.56
-   ],
-   "b": [
-    -1337.98,
-    1641.43
-   ],
-   "building": "w262864417.0",
-   "category": "auto",
-   "id": "w262864417.0/3/1",
    "kind": "mapped",
-   "seed": 1417937358,
+   "seed": 3312950938,
    "street": "Preston Street"
   },
   {
@@ -15956,9 +16035,9 @@
     -962.53
    ],
    "building": "w262901796.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w262901796.0/2/0",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 2164127232,
    "street": "William Street"
   },
@@ -15972,7 +16051,7 @@
     -955.76
    ],
    "building": "w262901796.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w262901796.0/2/1",
    "kind": "mapped",
    "seed": 120899196,
@@ -15988,7 +16067,7 @@
     -948.98
    ],
    "building": "w262901796.0",
-   "category": "bar",
+   "category": "restaurant",
    "id": "w262901796.0/2/2",
    "kind": "mapped",
    "seed": 1062934077,
@@ -19026,7 +19105,7 @@
     225.5
    ],
    "building": "w264401051.0",
-   "category": "services",
+   "category": "health",
    "id": "w264401051.0/7/4",
    "kind": "filler",
    "seed": 633287788,
@@ -21952,7 +22031,7 @@
     584.57
    ],
    "building": "w293485751.0",
-   "category": "restaurant",
+   "category": "hair_beauty",
    "id": "w293485751.0/11/1",
    "kind": "mapped",
    "seed": 1032075401,
@@ -21968,7 +22047,7 @@
     581.97
    ],
    "building": "w293485751.0",
-   "category": "hair_beauty",
+   "category": "restaurant",
    "id": "w293485751.0/11/2",
    "kind": "mapped",
    "seed": 4070163523,
@@ -22037,6 +22116,22 @@
    "kind": "mapped",
    "seed": 443522242,
    "street": "Dalhousie Street"
+  },
+  {
+   "a": [
+    192.74,
+    -1223.83
+   ],
+   "b": [
+    199.91,
+    -1228.05
+   ],
+   "building": "w294778074.0",
+   "category": "fast_food",
+   "id": "w294778074.0/0/1",
+   "kind": "mapped",
+   "seed": 3141000264,
+   "street": "St. Patrick Street"
   },
   {
    "a": [
@@ -22269,8 +22364,8 @@
     -1167.44
    ],
    "b": [
-    188.31,
-    -1173.41
+    189.02,
+    -1172.22
    ],
    "building": "w295422518.0",
    "category": "hair_beauty",
@@ -22281,12 +22376,12 @@
   },
   {
    "a": [
-    188.31,
-    -1173.41
+    189.02,
+    -1172.22
    ],
    "b": [
-    184.72,
-    -1179.39
+    186.16,
+    -1177.0
    ],
    "building": "w295422518.0",
    "category": "clothes",
@@ -22297,15 +22392,15 @@
   },
   {
    "a": [
-    184.72,
-    -1179.39
+    186.16,
+    -1177.0
    ],
    "b": [
-    181.14,
-    -1185.36
+    183.29,
+    -1181.78
    ],
    "building": "w295422518.0",
-   "category": "home",
+   "category": "convenience",
    "id": "w295422518.0/5/2",
    "kind": "mapped",
    "seed": 2809632823,
@@ -22313,8 +22408,24 @@
   },
   {
    "a": [
-    181.14,
-    -1185.36
+    183.29,
+    -1181.78
+   ],
+   "b": [
+    180.43,
+    -1186.56
+   ],
+   "building": "w295422518.0",
+   "category": "home",
+   "id": "w295422518.0/5/3",
+   "kind": "mapped",
+   "seed": 1568820634,
+   "street": "Dalhousie Street"
+  },
+  {
+   "a": [
+    180.43,
+    -1186.56
    ],
    "b": [
     177.56,
@@ -22322,9 +22433,9 @@
    ],
    "building": "w295422518.0",
    "category": "clothes",
-   "id": "w295422518.0/5/3",
+   "id": "w295422518.0/5/4",
    "kind": "mapped",
-   "seed": 1568820634,
+   "seed": 1924621846,
    "street": "Dalhousie Street"
   },
   {
@@ -22385,7 +22496,7 @@
     -1155.75
    ],
    "building": "w295422519.0",
-   "category": "fast_food",
+   "category": "clothes",
    "id": "w295422519.0/3/0",
    "kind": "filler",
    "seed": 773795743,
@@ -22401,7 +22512,7 @@
     -1149.12
    ],
    "building": "w295422519.0",
-   "category": "fast_food",
+   "category": "clothes",
    "id": "w295422519.0/3/1",
    "kind": "filler",
    "seed": 1410751785,
@@ -22413,8 +22524,8 @@
     -1175.94
    ],
    "b": [
-    212.2,
-    -1171.04
+    211.2,
+    -1172.67
    ],
    "building": "w295422520.0",
    "category": "cafe",
@@ -22425,18 +22536,34 @@
   },
   {
    "a": [
-    212.2,
-    -1171.04
+    211.2,
+    -1172.67
    ],
    "b": [
-    215.23,
-    -1166.14
+    213.21,
+    -1169.4
    ],
    "building": "w295422520.0",
    "category": "fast_food",
    "id": "w295422520.0/4/1",
    "kind": "mapped",
    "seed": 3853915355,
+   "street": "Dalhousie Street"
+  },
+  {
+   "a": [
+    213.21,
+    -1169.4
+   ],
+   "b": [
+    215.23,
+    -1166.14
+   ],
+   "building": "w295422520.0",
+   "category": "clothes",
+   "id": "w295422520.0/4/2",
+   "kind": "mapped",
+   "seed": 2546361346,
    "street": "Dalhousie Street"
   },
   {
@@ -24461,7 +24588,7 @@
     -769.42
    ],
    "building": "w314068668.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w314068668.0/2/0",
    "kind": "filler",
    "seed": 713867779,
@@ -24477,7 +24604,7 @@
     -772.01
    ],
    "building": "w314068668.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w314068668.0/4/0",
    "kind": "mapped",
    "seed": 1691785244,
@@ -24493,7 +24620,7 @@
     -774.57
    ],
    "building": "w314068668.0",
-   "category": "bar",
+   "category": "restaurant",
    "id": "w314068668.0/4/1",
    "kind": "mapped",
    "seed": 2412558174,
@@ -24509,7 +24636,7 @@
     -764.02
    ],
    "building": "w314068669.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w314068669.0/4/0",
    "kind": "filler",
    "seed": 1742717418,
@@ -24525,7 +24652,7 @@
     -745.67
    ],
    "building": "w314068670.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w314068670.0/5/0",
    "kind": "filler",
    "seed": 3429019977,
@@ -24541,7 +24668,7 @@
     -745.99
    ],
    "building": "w314068670.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w314068670.0/5/1",
    "kind": "filler",
    "seed": 2972795777,
@@ -24557,7 +24684,7 @@
     -754.02
    ],
    "building": "w314068670.0",
-   "category": "restaurant",
+   "category": "bar",
    "id": "w314068670.0/6/0",
    "kind": "filler",
    "seed": 79505387,
@@ -25929,6 +26056,22 @@
   },
   {
    "a": [
+    204.02,
+    -1230.91
+   ],
+   "b": [
+    211.45,
+    -1235.23
+   ],
+   "building": "w333371448.0",
+   "category": "services",
+   "id": "w333371448.0/5/0",
+   "kind": "filler",
+   "seed": 442609081,
+   "street": "St. Patrick Street"
+  },
+  {
+   "a": [
     211.45,
     -1235.23
    ],
@@ -27139,51 +27282,19 @@
   },
   {
    "a": [
+    456.86,
+    -1096.43
+   ],
+   "b": [
     463.23,
     -1099.92
    ],
-   "b": [
-    460.1,
-    -1105.6
-   ],
    "building": "w379128616.0",
    "category": "fast_food",
-   "id": "w379128616.0/3/0",
+   "id": "w379128616.0/2/0",
    "kind": "mapped",
-   "seed": 1465814314,
-   "street": "Cumberland Street"
-  },
-  {
-   "a": [
-    460.1,
-    -1105.6
-   ],
-   "b": [
-    456.96,
-    -1111.28
-   ],
-   "building": "w379128616.0",
-   "category": "fast_food",
-   "id": "w379128616.0/3/1",
-   "kind": "mapped",
-   "seed": 3597073620,
-   "street": "Cumberland Street"
-  },
-  {
-   "a": [
-    456.96,
-    -1111.28
-   ],
-   "b": [
-    452.5,
-    -1108.83
-   ],
-   "building": "w379128616.0",
-   "category": "fast_food",
-   "id": "w379128616.0/4/0",
-   "kind": "filler",
-   "seed": 1886764728,
-   "street": "Cumberland Street"
+   "seed": 1254260106,
+   "street": "York Street"
   },
   {
    "a": [
@@ -27212,7 +27323,6 @@
    ],
    "building": "w379230665.0",
    "category": "fast_food",
-   "chain": "Q133228353",
    "id": "w379230665.0/2/0",
    "kind": "mapped",
    "seed": 645257636,
@@ -28341,9 +28451,9 @@
     -1232.48
    ],
    "building": "w449412401.0",
-   "category": "clothes",
+   "category": "books_gifts",
    "id": "w449412401.0/0/0",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 1725044682,
    "street": "Dalhousie Street"
   },
@@ -28357,7 +28467,7 @@
     -1238.58
    ],
    "building": "w449412402.0",
-   "category": "health",
+   "category": "books_gifts",
    "id": "w449412402.0/1/0",
    "kind": "filler",
    "seed": 1590161248,
@@ -28369,11 +28479,11 @@
     -1127.82
    ],
    "b": [
-    444.29,
-    -1133.28
+    445.28,
+    -1131.46
    ],
    "building": "w449417828.0",
-   "category": "clothes",
+   "category": "hair_beauty",
    "id": "w449417828.0/1/0",
    "kind": "mapped",
    "seed": 3574606921,
@@ -28381,8 +28491,24 @@
   },
   {
    "a": [
-    444.29,
-    -1133.28
+    445.28,
+    -1131.46
+   ],
+   "b": [
+    443.29,
+    -1135.09
+   ],
+   "building": "w449417828.0",
+   "category": "clothes",
+   "id": "w449417828.0/1/1",
+   "kind": "mapped",
+   "seed": 737400886,
+   "street": "Cumberland Street"
+  },
+  {
+   "a": [
+    443.29,
+    -1135.09
    ],
    "b": [
     441.29,
@@ -28390,9 +28516,9 @@
    ],
    "building": "w449417828.0",
    "category": "convenience",
-   "id": "w449417828.0/1/1",
+   "id": "w449417828.0/1/2",
    "kind": "mapped",
-   "seed": 737400886,
+   "seed": 526561170,
    "street": "Cumberland Street"
   },
   {
@@ -28487,9 +28613,9 @@
     -1130.68
    ],
    "building": "w452475025.0",
-   "category": "fast_food",
+   "category": "hair_beauty",
    "id": "w452475025.0/2/1",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 2088209530,
    "street": "Cumberland Street"
   },
@@ -33663,18 +33789,18 @@
   },
   {
    "a": [
+    -1330.56,
+    1282.24
+   ],
+   "b": [
     -1333.16,
     1275.89
    ],
-   "b": [
-    -1335.76,
-    1269.53
-   ],
    "building": "w481260194.0",
    "category": "auto",
-   "id": "w481260194.0/1/1",
+   "id": "w481260194.0/1/0",
    "kind": "mapped",
-   "seed": 1714669932,
+   "seed": 4226428670,
    "street": "Rochester Street"
   },
   {
@@ -36330,7 +36456,7 @@
     -40.87
    ],
    "building": "w485107386.0",
-   "category": "restaurant",
+   "category": "cafe",
    "id": "w485107386.0/4/2",
    "kind": "mapped",
    "seed": 256859262,
@@ -36346,7 +36472,7 @@
     -39.97
    ],
    "building": "w485107386.0",
-   "category": "cafe",
+   "category": "restaurant",
    "id": "w485107386.0/4/3",
    "kind": "mapped",
    "seed": 2854599352,
@@ -36860,7 +36986,7 @@
     77.23
    ],
    "building": "w55411140.0",
-   "category": "restaurant",
+   "category": "bank",
    "id": "w55411140.0/2/1",
    "kind": "filler",
    "seed": 2366192461,
@@ -36940,7 +37066,7 @@
     -26.02
    ],
    "building": "w55411726.0",
-   "category": "restaurant",
+   "category": "health",
    "id": "w55411726.0/3/1",
    "kind": "filler",
    "seed": 3163504210,
@@ -37117,7 +37243,7 @@
     -70.22
    ],
    "building": "w55411730.0",
-   "category": "hair_beauty",
+   "category": "cafe",
    "id": "w55411730.0/4/2",
    "kind": "filler",
    "seed": 3237575058,
@@ -39224,7 +39350,7 @@
     -87.53
    ],
    "building": "w59377354.0",
-   "category": "cafe",
+   "category": "fast_food",
    "id": "w59377354.0/2/2",
    "kind": "filler",
    "seed": 3856318079,
@@ -39306,7 +39432,7 @@
     12.56
    ],
    "building": "w59377356.0",
-   "category": "hair_beauty",
+   "category": "cafe",
    "id": "w59377356.0/2/1",
    "kind": "filler",
    "seed": 3335473218,
@@ -39578,7 +39704,7 @@
     -745.77
    ],
    "building": "w594360740.0",
-   "category": "clothes",
+   "category": "convenience",
    "id": "w594360740.0/3/0",
    "kind": "filler",
    "seed": 3072584470,
@@ -39884,8 +40010,8 @@
     233.54
    ],
    "building": "w594401585.0",
-   "category": "services",
-   "chain": "Q1032001",
+   "category": "fast_food",
+   "chain": "Q4943796",
    "id": "w594401585.0/94/1",
    "kind": "mapped",
    "seed": 891054017,
@@ -39901,8 +40027,8 @@
     234.4
    ],
    "building": "w594401585.0",
-   "category": "fast_food",
-   "chain": "Q4943796",
+   "category": "services",
+   "chain": "Q1032001",
    "id": "w594401585.0/94/2",
    "kind": "mapped",
    "seed": 1399424488,
@@ -39918,7 +40044,7 @@
     235.37
    ],
    "building": "w594401585.0",
-   "category": "fast_food",
+   "category": "services",
    "id": "w594401585.0/96/0",
    "kind": "filler",
    "seed": 1461383491,
@@ -41223,6 +41349,22 @@
    "kind": "mapped",
    "seed": 3307405101,
    "street": "Cumberland Street"
+  },
+  {
+   "a": [
+    393.16,
+    -1062.2
+   ],
+   "b": [
+    400.53,
+    -1066.58
+   ],
+   "building": "w640560917.0",
+   "category": "hair_beauty",
+   "id": "w640560917.0/1/1",
+   "kind": "mapped",
+   "seed": 3498736330,
+   "street": "York Street"
   },
   {
    "a": [
@@ -42834,7 +42976,7 @@
     -565.57
    ],
    "building": "w68588424.0",
-   "category": "hair_beauty",
+   "category": "clothes",
    "id": "w68588424.0/9/0",
    "kind": "filler",
    "seed": 3405664257,
@@ -42850,8 +42992,8 @@
     -562.25
    ],
    "building": "w68588424.0",
-   "category": "hair_beauty",
-   "chain": "Q810773",
+   "category": "clothes",
+   "chain": "Q842174",
    "id": "w68588424.0/10/0",
    "kind": "mapped",
    "seed": 2001049067,
@@ -42867,8 +43009,8 @@
     -558.93
    ],
    "building": "w68588424.0",
-   "category": "clothes",
-   "chain": "Q842174",
+   "category": "hair_beauty",
+   "chain": "Q810773",
    "id": "w68588424.0/10/1",
    "kind": "mapped",
    "seed": 2249373305,
@@ -43115,7 +43257,7 @@
     -690.58
    ],
    "building": "w68588424.0",
-   "category": "books_gifts",
+   "category": "clothes",
    "id": "w68588424.0/36/1",
    "kind": "mapped",
    "seed": 3675992395,
@@ -43634,8 +43776,8 @@
     -452.15
    ],
    "building": "w68588424.0",
-   "category": "fast_food",
-   "chain": "Q524757",
+   "category": "convenience",
+   "chain": "Q5527265",
    "id": "w68588424.0/84/0",
    "kind": "mapped",
    "seed": 4176449821,
@@ -43651,8 +43793,8 @@
     -450.75
    ],
    "building": "w68588424.0",
-   "category": "convenience",
-   "chain": "Q5527265",
+   "category": "fast_food",
+   "chain": "Q524757",
    "id": "w68588424.0/84/1",
    "kind": "mapped",
    "seed": 2037917144,
@@ -43668,7 +43810,7 @@
     -454.33
    ],
    "building": "w68588424.0",
-   "category": "convenience",
+   "category": "fast_food",
    "id": "w68588424.0/85/0",
    "kind": "filler",
    "seed": 1972722093,
@@ -43684,7 +43826,7 @@
     -457.9
    ],
    "building": "w68588424.0",
-   "category": "convenience",
+   "category": "fast_food",
    "id": "w68588424.0/85/1",
    "kind": "filler",
    "seed": 4014313456,

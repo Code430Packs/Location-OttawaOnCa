@@ -8249,6 +8249,30 @@
    "walkways_on_decks": 17
   },
   "buildings": {
+   "entrance_sources": {
+    "house_hint": 5508,
+    "osm": 42,
+    "override": 0,
+    "storefront": 181,
+    "street": 674
+   },
+   "facade_sources": {
+    "default": 27,
+    "override": 0,
+    "place": 52,
+    "tag": 20,
+    "use": 6359
+   },
+   "facade_styles": {
+    "apartment_block": 167,
+    "brick_row": 46,
+    "house": 5777,
+    "industrial": 193,
+    "institutional": 41,
+    "office_glass": 6,
+    "office_precast": 220,
+    "stone_heritage": 8
+   },
    "footprints": 6458,
    "height_sources": {
     "default": 5943,
@@ -8262,7 +8286,15 @@
     "semi": 1051,
     "terrace": 1093
    },
-   "skipped": []
+   "reserved_conflicts": 186,
+   "reserved_spans": {
+    "entrance": 6405,
+    "garage_portal": 1,
+    "storefront": 745
+   },
+   "skipped": [],
+   "with_entrance": 6405,
+   "without_entrance": 53
   },
   "classes": {
    "living_street": 13,
@@ -8332,10 +8364,10 @@
    "fire_station": 1
   },
   "storefront_categories": {
-   "auto": 24,
+   "auto": 25,
    "bakery": 12,
    "bank": 15,
-   "bar": 22,
+   "bar": 21,
    "books_gifts": 26,
    "cafe": 61,
    "clothes": 27,
@@ -8344,11 +8376,11 @@
    "entertainment": 6,
    "fast_food": 49,
    "grocery": 14,
-   "hair_beauty": 58,
-   "health": 20,
+   "hair_beauty": 59,
+   "health": 19,
    "home": 20,
    "liquor": 14,
-   "pharmacy": 11,
+   "pharmacy": 12,
    "restaurant": 91,
    "services": 15,
    "shop": 36,
@@ -8375,9 +8407,9 @@
   ],
   "storefronts": {
    "fallback_faces": 18,
-   "filler": 225,
+   "filler": 224,
    "inside": 5,
-   "mapped": 331,
+   "mapped": 333,
    "narrow_faces": 17,
    "unplaced": 2,
    "vacant": 4
