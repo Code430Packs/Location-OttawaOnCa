@@ -35,6 +35,22 @@
   },
   {
    "a": [
+    -490.51,
+    2084.25
+   ],
+   "b": [
+    -494.61,
+    2085.72
+   ],
+   "building": "w1335967351.0",
+   "category": "cafe",
+   "id": "w1335967351.0/30/0",
+   "kind": "mapped",
+   "seed": 3239022192,
+   "street": "Clemow Avenue"
+  },
+  {
+   "a": [
     -1439.2,
     2697.97
    ],
@@ -268,7 +284,7 @@
     2045.05
    ],
    "building": "w160492386.0",
-   "category": "bar",
+   "category": "hair_beauty",
    "id": "w160492386.0/23/5",
    "kind": "filler",
    "seed": 1334672030,
@@ -4365,7 +4381,7 @@
     3119.89
    ],
    "building": "w307235129.0",
-   "category": "health",
+   "category": "pharmacy",
    "id": "w307235129.0/3/3",
    "kind": "filler",
    "seed": 376456244,
@@ -7095,7 +7111,7 @@
    "building": "w549260037.0",
    "category": "bakery",
    "id": "w549260037.0/0/0",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 1523072353,
    "street": "Beech Street"
   },
@@ -7449,7 +7465,7 @@
     2208.01
    ],
    "building": "w584306511.0",
-   "category": "cafe",
+   "category": "auto",
    "id": "w584306511.0/18/8",
    "kind": "filler",
    "seed": 1084290227,

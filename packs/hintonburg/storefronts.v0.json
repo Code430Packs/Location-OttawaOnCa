@@ -1924,7 +1924,7 @@
     -672.8
    ],
    "building": "w264392480.0",
-   "category": "health",
+   "category": "convenience",
    "id": "w264392480.0/5/1",
    "kind": "filler",
    "seed": 3897415436,
@@ -2158,18 +2158,18 @@
   },
   {
    "a": [
+    -2593.18,
+    -999.73
+   ],
+   "b": [
     -2589.58,
     -993.03
    ],
-   "b": [
-    -2585.98,
-    -986.32
-   ],
    "building": "w302181481.0",
    "category": "books_gifts",
-   "id": "w302181481.0/2/2",
+   "id": "w302181481.0/2/1",
    "kind": "mapped",
-   "seed": 2024083520,
+   "seed": 2074700424,
    "street": "Rue Hanson"
   },
   {
@@ -2524,6 +2524,22 @@
    "kind": "vacant",
    "seed": 1754034689,
    "street": "Ladouceur Street"
+  },
+  {
+   "a": [
+    -2267.68,
+    1521.87
+   ],
+   "b": [
+    -2271.57,
+    1519.28
+   ],
+   "building": "w384129133.0",
+   "category": "restaurant",
+   "id": "w384129133.0/1/0",
+   "kind": "mapped",
+   "seed": 834645952,
+   "street": "Garland Street"
   },
   {
    "a": [
@@ -5595,9 +5611,9 @@
     1644.57
    ],
    "building": "w465221463.0",
-   "category": "fast_food",
+   "category": "restaurant",
    "id": "w465221463.0/0/0",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 3923531771,
    "street": "Wellington Street West"
   },

@@ -265346,12 +265346,28 @@
      45.4362689,
      -75.6719063
     ],
-    "fetched_at": "2026-12-05T14:29:29+00:00",
+    "fetched_at": "2026-12-11T13:19:47+00:00",
     "kind": "overpass",
     "layer": "storefronts",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-05T14:27:36Z",
-    "query": "[out:json][timeout:180];(nwr[\"shop\"](45.403732,-75.718108,45.4362689,-75.6719063);nwr[\"disused:shop\"](45.403732,-75.718108,45.4362689,-75.6719063);nwr[\"amenity\"~\"^(cafe|restaurant|fast_food|bar|pub|ice_cream|nightclub|pharmacy|bank|bureau_de_change|cinema|dentist|doctors|veterinary|post_office|car_rental)$\"](45.403732,-75.718108,45.4362689,-75.6719063););out tags center;(way[\"landuse\"=\"retail\"](45.403732,-75.718108,45.4362689,-75.6719063);relation[\"landuse\"=\"retail\"](45.403732,-75.718108,45.4362689,-75.6719063););out geom;",
+    "osm_base_timestamp": "2026-12-11T13:17:58Z",
+    "query": "[out:json][timeout:180];(nwr[\"shop\"](45.403732,-75.718108,45.4362689,-75.6719063);nwr[\"disused:shop\"](45.403732,-75.718108,45.4362689,-75.6719063);nwr[\"office\"](45.403732,-75.718108,45.4362689,-75.6719063);nwr[\"amenity\"~\"^(bank|bar|bureau_de_change|cafe|car_rental|cathedral|chapel|church|cinema|civic|clinic|college|community_centre|courthouse|dentist|doctors|fast_food|fire_station|government|hospital|ice_cream|kindergarten|library|mosque|nightclub|pharmacy|place_of_worship|police|post_office|pub|public|restaurant|school|social_facility|synagogue|temple|townhall|university|veterinary)$\"](45.403732,-75.718108,45.4362689,-75.6719063););out tags center;(way[\"landuse\"=\"retail\"](45.403732,-75.718108,45.4362689,-75.6719063);relation[\"landuse\"=\"retail\"](45.403732,-75.718108,45.4362689,-75.6719063););out geom;",
+    "url": "https://overpass-api.de/api/interpreter"
+   },
+   {
+    "attribution": "© OpenStreetMap contributors",
+    "bbox": [
+     45.403732,
+     -75.718108,
+     45.4362689,
+     -75.6719063
+    ],
+    "fetched_at": "2026-12-19T16:39:19+00:00",
+    "kind": "overpass",
+    "layer": "entrances",
+    "license": "ODbL-1.0",
+    "osm_base_timestamp": "2026-12-19T16:38:05Z",
+    "query": "[out:json][timeout:180];node[\"entrance\"](45.403732,-75.718108,45.4362689,-75.6719063);out body;",
     "url": "https://overpass-api.de/api/interpreter"
    }
   ],
