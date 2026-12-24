@@ -385,8 +385,8 @@
    "class": "service",
    "edge": "w1557864781.0",
    "heading": [
-    0.5301,
-    0.8479
+    0.5304,
+    0.8478
    ],
    "lanes_in": 1,
    "lanes_out": 1,
@@ -395,8 +395,8 @@
    "osm_way_id": 1557864781,
    "position": [
     1792.0,
-    64.019,
-    202.343
+    63.927,
+    202.339
    ],
    "side": "east",
    "tunnel": false,
@@ -977,13 +977,13 @@
   {
    "bridge": false,
    "class": "residential",
-   "edge": "w942674670.3",
+   "edge": "w942674670.0",
    "heading": [
     0.2074,
     -0.9783
    ],
-   "lanes_in": 1,
-   "lanes_out": 1,
+   "lanes_in": 2,
+   "lanes_out": 0,
    "layer": 0,
    "node": "b171",
    "osm_way_id": 942674670,
@@ -1583,7 +1583,7 @@
    "osm_way_id": 76443587,
    "position": [
     1310.29,
-    60.365,
+    60.372,
     -1792.0
    ],
    "side": "north",
@@ -3133,10 +3133,10 @@
   {
    "bridge": false,
    "class": "residential",
-   "edge": "w39452955.1",
+   "edge": "w39452955.0",
    "heading": [
     -0.9992,
-    0.04
+    0.0396
    ],
    "lanes_in": 1,
    "lanes_out": 1,
@@ -3145,8 +3145,8 @@
    "osm_way_id": 39452955,
    "position": [
     -1792.0,
-    62.918,
-    -865.133
+    62.921,
+    -865.131
    ],
    "side": "west",
    "tunnel": false,
@@ -3158,7 +3158,7 @@
    "edge": "w993686598.0",
    "heading": [
     -0.9985,
-    0.0543
+    0.0544
    ],
    "lanes_in": 1,
    "lanes_out": 1,
@@ -3167,7 +3167,7 @@
    "osm_way_id": 993686598,
    "position": [
     -1792.0,
-    66.41,
+    66.386,
     -795.251
    ],
    "side": "west",

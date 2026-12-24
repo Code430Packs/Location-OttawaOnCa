@@ -492,7 +492,7 @@
     1909.58
    ],
    "building": "w197584251.0",
-   "category": "shop",
+   "category": "clothes",
    "id": "w197584251.0/18/3",
    "kind": "mapped",
    "seed": 376051130,
@@ -3933,9 +3933,9 @@
    ],
    "building": "w305186012.0",
    "category": "bar",
-   "id": "w305186012.0/0/0",
+   "id": "w305186012.0/1/0",
    "kind": "mapped",
-   "seed": 2011087962,
+   "seed": 3287823779,
    "street": "Sunnyside Avenue"
   },
   {
@@ -3949,9 +3949,9 @@
    ],
    "building": "w305186012.0",
    "category": "bar",
-   "id": "w305186012.0/0/1",
+   "id": "w305186012.0/1/1",
    "kind": "filler",
-   "seed": 778857784,
+   "seed": 857962117,
    "street": "Sunnyside Avenue"
   },
   {
@@ -3965,9 +3965,9 @@
    ],
    "building": "w305186012.0",
    "category": "sports_bikes",
-   "id": "w305186012.0/0/2",
+   "id": "w305186012.0/1/2",
    "kind": "mapped",
-   "seed": 2371322913,
+   "seed": 3007174593,
    "street": "Sunnyside Avenue"
   },
   {
@@ -3981,9 +3981,9 @@
    ],
    "building": "w305186012.0",
    "category": "sports_bikes",
-   "id": "w305186012.0/0/3",
+   "id": "w305186012.0/1/3",
    "kind": "filler",
-   "seed": 3086420075,
+   "seed": 4022390274,
    "street": "Sunnyside Avenue"
   },
   {
@@ -3992,20 +3992,20 @@
     2827.38
    ],
    "b": [
-    879.46,
-    2833.13
+    879.51,
+    2833.27
    ],
    "building": "w305186012.0",
    "category": "shop",
-   "id": "w305186012.0/4/0",
+   "id": "w305186012.0/5/0",
    "kind": "mapped",
-   "seed": 1817066293,
+   "seed": 1832756401,
    "street": "Bank Street"
   },
   {
    "a": [
-    879.46,
-    2833.13
+    879.51,
+    2833.27
    ],
    "b": [
     881.68,
@@ -4013,9 +4013,9 @@
    ],
    "building": "w305186012.0",
    "category": "shop",
-   "id": "w305186012.0/4/1",
+   "id": "w305186012.0/6/0",
    "kind": "filler",
-   "seed": 2894098746,
+   "seed": 133123414,
    "street": "Bank Street"
   },
   {
@@ -7641,7 +7641,7 @@
     1848.47
    ],
    "building": "w584484126.0",
-   "category": "grocery",
+   "category": "pharmacy",
    "id": "w584484126.0/3/0",
    "kind": "filler",
    "seed": 2052772983,
@@ -7787,8 +7787,7 @@
     1863.39
    ],
    "building": "w584484128.0",
-   "category": "pharmacy",
-   "chain": "Q1820137",
+   "category": "clothes",
    "id": "w584484128.0/2/0",
    "kind": "mapped",
    "seed": 3842569628,
@@ -7805,8 +7804,9 @@
    ],
    "building": "w584484128.0",
    "category": "pharmacy",
+   "chain": "Q1820137",
    "id": "w584484128.0/2/1",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 638083123,
    "street": "Bank Street"
   },

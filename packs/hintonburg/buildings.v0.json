@@ -1222,6 +1222,172 @@
   {
    "colour": "",
    "entrance": {
+    "edge": 10,
+    "outward": [
+     0.859618,
+     -0.510938
+    ],
+    "point": [
+     -3144.706563,
+     1747.504229
+    ],
+    "source": "osm"
+   },
+   "facade": {
+    "colour": null,
+    "source": "use",
+    "style": "brick_row",
+    "variant": 2452782122
+   },
+   "ground_y": 61.02,
+   "height_m": 6.4,
+   "id": "r21864577.0",
+   "kind": "train_station",
+   "levels": 0.0,
+   "material": "",
+   "name": null,
+   "osm_id": 21864577,
+   "reserved": [
+    [
+     0,
+     7.026358,
+     14.052715,
+     "storefront"
+    ],
+    [
+     10,
+     1.696636,
+     2.896635,
+     "entrance"
+    ]
+   ],
+   "rings": [
+    [
+     [
+      -3127.13,
+      1777.54
+     ],
+     [
+      -3139.21,
+      1784.72
+     ],
+     [
+      -3176.6,
+      1806.93
+     ],
+     [
+      -3178.32,
+      1804.06
+     ],
+     [
+      -3184.74,
+      1793.31
+     ],
+     [
+      -3178.19,
+      1789.43
+     ],
+     [
+      -3180.91,
+      1784.9
+     ],
+     [
+      -3186.56,
+      1788.25
+     ],
+     [
+      -3194.75,
+      1774.54
+     ],
+     [
+      -3170.32,
+      1760.03
+     ],
+     [
+      -3145.88,
+      1745.53
+     ],
+     [
+      -3144.4,
+      1748.02
+     ],
+     [
+      -3137.13,
+      1760.18
+     ],
+     [
+      -3143.04,
+      1763.69
+     ],
+     [
+      -3140.71,
+      1767.6
+     ],
+     [
+      -3135.07,
+      1764.26
+     ],
+     [
+      -3129.8,
+      1773.06
+     ]
+    ]
+   ],
+   "roof_levels": 0.0,
+   "roof_shape": "",
+   "roof_triangles": [
+    15,
+    16,
+    0,
+    15,
+    0,
+    1,
+    15,
+    1,
+    2,
+    15,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    6,
+    8,
+    9,
+    6,
+    9,
+    10,
+    6,
+    10,
+    11,
+    6,
+    11,
+    12,
+    6,
+    12,
+    13,
+    6,
+    13,
+    14,
+    14,
+    15,
+    3,
+    14,
+    3,
+    5,
+    14,
+    5,
+    6
+   ],
+   "roof_vertices": [],
+   "shopfront": false
+  },
+  {
+   "colour": "",
+   "entrance": {
     "edge": 3,
     "outward": [
      -0.99994,
@@ -2293,6 +2459,18 @@
      4.535711,
      7.871422,
      "storefront"
+    ],
+    [
+     3,
+     26.902313,
+     30.203014,
+     "garage_portal"
+    ],
+    [
+     4,
+     0.0,
+     3.30068,
+     "garage_portal"
     ]
    ],
    "rings": [
@@ -2828,7 +3006,7 @@
    "kind": "service",
    "levels": 0.0,
    "material": "",
-   "name": "Bell Quebec Hull HULLPQ20",
+   "name": "Bell Quebec Hull",
    "osm_id": 104448608,
    "reserved": [
     [
@@ -3977,7 +4155,7 @@
    "kind": "apartments",
    "levels": 0.0,
    "material": "",
-   "name": "Le Chateau De L'Ile",
+   "name": "Le Château De L'Île",
    "osm_id": 104448624,
    "reserved": [
     [
@@ -5473,6 +5651,24 @@
    "name": "Loft du Ruisseau",
    "osm_id": 104504751,
    "reserved": [
+    [
+     2,
+     28.46283,
+     36.45198,
+     "garage_portal"
+    ],
+    [
+     3,
+     0.0,
+     2.316246,
+     "garage_portal"
+    ],
+    [
+     4,
+     0.0,
+     3.300044,
+     "garage_portal"
+    ],
     [
      5,
      0.0,
@@ -8590,103 +8786,6 @@
   {
    "colour": "",
    "entrance": {
-    "edge": 1,
-    "outward": [
-     0.064709,
-     0.997904
-    ],
-    "point": [
-     -2223.75,
-     -689.905
-    ],
-    "source": "street"
-   },
-   "facade": {
-    "colour": null,
-    "source": "place",
-    "style": "apartment_block",
-    "variant": 2288012585
-   },
-   "ground_y": 55.18,
-   "height_m": 6.4,
-   "id": "w116412815.0",
-   "kind": "yes",
-   "levels": 0.0,
-   "material": "",
-   "name": null,
-   "osm_id": 116412815,
-   "reserved": [
-    [
-     1,
-     8.749595,
-     9.949595,
-     "entrance"
-    ]
-   ],
-   "rings": [
-    [
-     [
-      -2219.47,
-      -701.83
-     ],
-     [
-      -2214.42,
-      -690.51
-     ],
-     [
-      -2233.08,
-      -689.3
-     ],
-     [
-      -2235.11,
-      -689.89
-     ],
-     [
-      -2242.56,
-      -707.61
-     ],
-     [
-      -2241.41,
-      -708.15
-     ],
-     [
-      -2219.99,
-      -717.14
-     ],
-     [
-      -2214.65,
-      -703.86
-     ]
-    ]
-   ],
-   "roof_levels": 0.0,
-   "roof_shape": "",
-   "roof_triangles": [
-    6,
-    7,
-    0,
-    0,
-    1,
-    2,
-    0,
-    2,
-    3,
-    0,
-    3,
-    4,
-    0,
-    4,
-    5,
-    0,
-    5,
-    6
-   ],
-   "roof_vertices": [],
-   "shopfront": false
-  },
-  {
-   "colour": "",
-   "entrance": {
     "edge": 2,
     "outward": [
      -0.082609,
@@ -11528,14 +11627,14 @@
   {
    "colour": "",
    "entrance": {
-    "edge": 17,
+    "edge": 12,
     "outward": [
-     0.010825,
-     0.999941
+     0.999943,
+     -0.010719
     ],
     "point": [
-     -2443.46,
-     -1472.515
+     -2417.345,
+     -1502.615
     ],
     "source": "street"
    },
@@ -11555,9 +11654,9 @@
    "osm_id": 116643585,
    "reserved": [
     [
-     17,
-     11.870731,
-     13.070731,
+     12,
+     2.665188,
+     3.865188,
      "entrance"
     ]
    ],
@@ -14971,7 +15070,7 @@
    "kind": "industrial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "Tunney's Pasture Energy Centre",
    "osm_id": 1298616591,
    "reserved": [
     [
@@ -15822,10 +15921,10 @@
     "variant": 505153000
    },
    "ground_y": 59.94,
-   "height_m": 19.2,
+   "height_m": 92.8,
    "id": "w1318134560.0",
    "kind": "apartments",
-   "levels": 0.0,
+   "levels": 29.0,
    "material": "",
    "name": "Le W/E 3",
    "osm_id": 1318134560,
@@ -18229,6 +18328,75 @@
   {
    "colour": "",
    "entrance": {
+    "edge": 1,
+    "outward": [
+     0.527539,
+     -0.849531
+    ],
+    "point": [
+     -2282.325,
+     1496.27
+    ],
+    "source": "street"
+   },
+   "facade": {
+    "colour": null,
+    "source": "use",
+    "style": "apartment_block",
+    "variant": 3951566255
+   },
+   "ground_y": 63.14,
+   "height_m": 12.8,
+   "id": "w1504087596.0",
+   "kind": "apartments",
+   "levels": 4.0,
+   "material": "",
+   "name": null,
+   "osm_id": 1504087596,
+   "reserved": [
+    [
+     1,
+     5.067832,
+     6.267832,
+     "entrance"
+    ]
+   ],
+   "rings": [
+    [
+     [
+      -2298.37,
+      1511.27
+     ],
+     [
+      -2287.14,
+      1493.28
+     ],
+     [
+      -2277.51,
+      1499.26
+     ],
+     [
+      -2288.73,
+      1517.25
+     ]
+    ]
+   ],
+   "roof_levels": 0.0,
+   "roof_shape": "",
+   "roof_triangles": [
+    2,
+    3,
+    0,
+    2,
+    0,
+    1
+   ],
+   "roof_vertices": [],
+   "shopfront": false
+  },
+  {
+   "colour": "",
+   "entrance": {
     "edge": 2,
     "outward": [
      -0.851658,
@@ -18826,6 +18994,407 @@
     35,
     25,
     28
+   ],
+   "roof_vertices": [],
+   "shopfront": false
+  },
+  {
+   "colour": "",
+   "entrance": {
+    "edge": 1,
+    "outward": [
+     -0.137793,
+     -0.990461
+    ],
+    "point": [
+     -2944.76,
+     -393.8
+    ],
+    "source": "street"
+   },
+   "facade": {
+    "colour": null,
+    "source": "use",
+    "style": "apartment_block",
+    "variant": 3227107016
+   },
+   "ground_y": 60.77,
+   "height_m": 6.4,
+   "id": "w1581345349.0",
+   "kind": "dormitory",
+   "levels": 0.0,
+   "material": "",
+   "name": null,
+   "osm_id": 1581345349,
+   "reserved": [
+    [
+     1,
+     43.016053,
+     44.216053,
+     "entrance"
+    ]
+   ],
+   "rings": [
+    [
+     [
+      -2983.89,
+      -358.76
+     ],
+     [
+      -2987.96,
+      -387.79
+     ],
+     [
+      -2901.56,
+      -399.81
+     ],
+     [
+      -2897.49,
+      -370.78
+     ]
+    ]
+   ],
+   "roof_levels": 0.0,
+   "roof_shape": "",
+   "roof_triangles": [
+    2,
+    3,
+    0,
+    2,
+    0,
+    1
+   ],
+   "roof_vertices": [],
+   "shopfront": false
+  },
+  {
+   "colour": "",
+   "entrance": {
+    "edge": 2,
+    "outward": [
+     0.929038,
+     -0.369985
+    ],
+    "point": [
+     -1991.485,
+     1584.175
+    ],
+    "source": "street"
+   },
+   "facade": {
+    "colour": null,
+    "source": "use",
+    "style": "apartment_block",
+    "variant": 777635875
+   },
+   "ground_y": 63.55,
+   "height_m": 19.2,
+   "id": "w1583709640.0",
+   "kind": "apartments",
+   "levels": 6.0,
+   "material": "",
+   "name": null,
+   "osm_id": 1583709640,
+   "reserved": [
+    [
+     2,
+     12.278915,
+     13.478915,
+     "entrance"
+    ]
+   ],
+   "rings": [
+    [
+     [
+      -2008.2,
+      1604.64
+     ],
+     [
+      -2017.73,
+      1580.71
+     ],
+     [
+      -1996.25,
+      1572.21
+     ],
+     [
+      -1986.72,
+      1596.14
+     ]
+    ]
+   ],
+   "roof_levels": 0.0,
+   "roof_shape": "",
+   "roof_triangles": [
+    2,
+    3,
+    0,
+    2,
+    0,
+    1
+   ],
+   "roof_vertices": [],
+   "shopfront": false
+  },
+  {
+   "colour": "",
+   "entrance": {
+    "edge": 0,
+    "outward": [
+     -0.997354,
+     0.072702
+    ],
+    "point": [
+     -1915.28,
+     -470.86
+    ],
+    "source": "street"
+   },
+   "facade": {
+    "colour": null,
+    "source": "place",
+    "style": "office_glass",
+    "variant": 1379722711
+   },
+   "ground_y": 52.31,
+   "height_m": 73.6,
+   "id": "w1594180060.0",
+   "kind": "construction",
+   "levels": 23.0,
+   "material": "",
+   "name": null,
+   "osm_id": 1594180060,
+   "reserved": [
+    [
+     0,
+     13.567491,
+     14.767491,
+     "entrance"
+    ]
+   ],
+   "rings": [
+    [
+     [
+      -1914.25,
+      -456.73
+     ],
+     [
+      -1916.31,
+      -484.99
+     ],
+     [
+      -1824.96,
+      -492.02
+     ],
+     [
+      -1823.22,
+      -451.63
+     ]
+    ]
+   ],
+   "roof_levels": 0.0,
+   "roof_shape": "",
+   "roof_triangles": [
+    2,
+    3,
+    0,
+    2,
+    0,
+    1
+   ],
+   "roof_vertices": [],
+   "shopfront": false
+  },
+  {
+   "colour": "",
+   "entrance": {
+    "edge": 4,
+    "outward": [
+     -0.862837,
+     -0.505483
+    ],
+    "point": [
+     -1916.74,
+     32.38
+    ],
+    "source": "street"
+   },
+   "facade": {
+    "colour": null,
+    "source": "place",
+    "style": "office_glass",
+    "variant": 1000935833
+   },
+   "ground_y": 54.0,
+   "height_m": 73.6,
+   "id": "w1594180411.0",
+   "kind": "construction",
+   "levels": 23.0,
+   "material": "",
+   "name": null,
+   "osm_id": 1594180411,
+   "reserved": [
+    [
+     4,
+     28.698712,
+     29.898712,
+     "entrance"
+    ]
+   ],
+   "rings": [
+    [
+     [
+      -1901.93,
+      7.1
+     ],
+     [
+      -1881.7,
+      -2.13
+     ],
+     [
+      -1859.7,
+      49.31
+     ],
+     [
+      -1920.43,
+      80.97
+     ],
+     [
+      -1931.55,
+      57.66
+     ]
+    ]
+   ],
+   "roof_levels": 0.0,
+   "roof_shape": "",
+   "roof_triangles": [
+    3,
+    4,
+    0,
+    3,
+    0,
+    1,
+    3,
+    1,
+    2
+   ],
+   "roof_vertices": [],
+   "shopfront": false
+  },
+  {
+   "colour": "",
+   "entrance": {
+    "edge": 5,
+    "outward": [
+     0.88311,
+     -0.469166
+    ],
+    "point": [
+     -2187.555,
+     -796.315
+    ],
+    "source": "street"
+   },
+   "facade": {
+    "colour": null,
+    "source": "use",
+    "style": "apartment_block",
+    "variant": 1082713538
+   },
+   "ground_y": 57.14,
+   "height_m": 19.2,
+   "id": "w1596229861.0",
+   "kind": "apartments",
+   "levels": 6.0,
+   "material": "",
+   "name": null,
+   "osm_id": 1596229861,
+   "reserved": [
+    [
+     5,
+     10.899133,
+     12.099133,
+     "entrance"
+    ]
+   ],
+   "rings": [
+    [
+     [
+      -2196.23,
+      -786.42
+     ],
+     [
+      -2212.58,
+      -780.43
+     ],
+     [
+      -2219.55,
+      -796.61
+     ],
+     [
+      -2208.35,
+      -801.19
+     ],
+     [
+      -2207.91,
+      -800.12
+     ],
+     [
+      -2192.95,
+      -806.47
+     ],
+     [
+      -2182.16,
+      -786.16
+     ],
+     [
+      -2186.33,
+      -785.85
+     ],
+     [
+      -2190.16,
+      -784.14
+     ],
+     [
+      -2192.66,
+      -789.15
+     ],
+     [
+      -2196.67,
+      -787.48
+     ]
+    ]
+   ],
+   "roof_levels": 0.0,
+   "roof_shape": "",
+   "roof_triangles": [
+    10,
+    0,
+    1,
+    10,
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6,
+    4,
+    6,
+    7,
+    7,
+    8,
+    9,
+    9,
+    10,
+    2,
+    9,
+    2,
+    4,
+    9,
+    4,
+    7
    ],
    "roof_vertices": [],
    "shopfront": false
@@ -26500,6 +27069,30 @@
      0.906959,
      2.106959,
      "entrance"
+    ],
+    [
+     51,
+     1.664026,
+     4.967584,
+     "garage_portal"
+    ],
+    [
+     52,
+     0.0,
+     1.975854,
+     "garage_portal"
+    ],
+    [
+     53,
+     0.0,
+     0.711196,
+     "garage_portal"
+    ],
+    [
+     54,
+     0.0,
+     1.375311,
+     "garage_portal"
     ]
    ],
    "rings": [
@@ -29141,6 +29734,42 @@
      94.95379,
      102.866605,
      "storefront"
+    ],
+    [
+     4,
+     4.058288,
+     7.358328,
+     "garage_portal"
+    ],
+    [
+     5,
+     0.0,
+     3.300007,
+     "garage_portal"
+    ],
+    [
+     5,
+     3.300007,
+     4.756059,
+     "garage_portal"
+    ],
+    [
+     6,
+     0.0,
+     1.841738,
+     "garage_portal"
+    ],
+    [
+     7,
+     0.0,
+     5.226901,
+     "garage_portal"
+    ],
+    [
+     8,
+     0.0,
+     2.727676,
+     "garage_portal"
     ]
    ],
    "rings": [
@@ -45767,7 +46396,7 @@
     ],
     "setback_m": 8.8,
     "storeys": 2.0,
-    "street": "w12380422.0",
+    "street": "w12380422.1",
     "type": "semi"
    },
    "id": "w353278637.0",
@@ -45874,9 +46503,9 @@
     ],
     "front_edge": 4,
     "party_walls": [],
-    "setback_m": 8.76,
+    "setback_m": 8.75,
     "storeys": 1.5,
-    "street": "w12380422.0",
+    "street": "w12380422.1",
     "type": "cottage"
    },
    "id": "w353278638.0",
@@ -45966,7 +46595,7 @@
     ],
     "setback_m": 12.13,
     "storeys": 2.0,
-    "street": "w12380422.0",
+    "street": "w12380422.1",
     "type": "semi"
    },
    "id": "w353278639.0",
@@ -46136,7 +46765,7 @@
     ],
     "front_edge": 1,
     "party_walls": [],
-    "setback_m": 12.09,
+    "setback_m": 12.1,
     "storeys": 2.0,
     "street": "w12380916.0",
     "type": "detached"
@@ -46808,7 +47437,7 @@
     "party_walls": [],
     "setback_m": 30.52,
     "storeys": 2.0,
-    "street": "w12380422.0",
+    "street": "w12380422.1",
     "type": "detached"
    },
    "id": "w353278650.0",
@@ -47110,7 +47739,7 @@
     "party_walls": [],
     "setback_m": 7.32,
     "storeys": 2.0,
-    "street": "w12380422.0",
+    "street": "w12380422.1",
     "type": "detached"
    },
    "id": "w353278654.0",
@@ -47302,7 +47931,7 @@
     "party_walls": [],
     "setback_m": 9.75,
     "storeys": 1.0,
-    "street": "w12380422.0",
+    "street": "w12380422.1",
     "type": "bungalow"
    },
    "id": "w353278656.0",
@@ -83793,7 +84422,7 @@
     ],
     "front_edge": 2,
     "party_walls": [],
-    "setback_m": 3.98,
+    "setback_m": 3.97,
     "storeys": 1.5,
     "street": "w76417606.2",
     "type": "cottage"
@@ -94495,7 +95124,7 @@
     "party_walls": [
      9
     ],
-    "setback_m": 13.69,
+    "setback_m": 13.41,
     "storeys": 2.0,
     "street": "w407674287.2",
     "type": "terrace"
@@ -94973,7 +95602,7 @@
     ],
     "front_edge": 0,
     "party_walls": [],
-    "setback_m": 11.44,
+    "setback_m": 11.28,
     "storeys": 2.0,
     "street": "w407674287.2",
     "type": "detached"
@@ -97153,7 +97782,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": "Holly's Hot Chicken (closed)",
+   "name": "Nunna's Hot Chicken",
    "osm_id": 384129133,
    "reserved": [
     [
@@ -130917,7 +131546,7 @@
    "kind": "apartments",
    "levels": 0.0,
    "material": "",
-   "name": "Chateau Brillant",
+   "name": "Château Brillant",
    "osm_id": 385288100,
    "reserved": [
     [
@@ -135246,8 +135875,8 @@
    },
    "facade": {
     "colour": null,
-    "source": "use",
-    "style": "institutional",
+    "source": "place",
+    "style": "industrial",
     "variant": 3586256615
    },
    "ground_y": 60.14,
@@ -159597,210 +160226,6 @@
    "entrance": {
     "edge": 5,
     "outward": [
-     -0.052236,
-     0.998635
-    ],
-    "point": [
-     -3321.09,
-     -1039.38
-    ],
-    "source": "house_hint"
-   },
-   "facade": {
-    "colour": null,
-    "source": "use",
-    "style": "house",
-    "variant": 1863301893
-   },
-   "ground_y": 64.28,
-   "height_m": 5.8,
-   "house": {
-    "door": [
-     -3321.09,
-     -1039.38
-    ],
-    "front_edge": 5,
-    "party_walls": [],
-    "setback_m": 8.91,
-    "storeys": 2.0,
-    "street": "w12378683.2",
-    "type": "detached"
-   },
-   "id": "w427843777.0",
-   "kind": "house",
-   "levels": 0.0,
-   "material": "",
-   "name": null,
-   "osm_id": 427843777,
-   "reserved": [
-    [
-     5,
-     4.286397,
-     5.486397,
-     "entrance"
-    ]
-   ],
-   "rings": [
-    [
-     [
-      -3325.96,
-      -1039.64
-     ],
-     [
-      -3324.82,
-      -1050.39
-     ],
-     [
-      -3320.62,
-      -1050.26
-     ],
-     [
-      -3320.07,
-      -1052.97
-     ],
-     [
-      -3315.03,
-      -1052.93
-     ],
-     [
-      -3316.21,
-      -1039.13
-     ]
-    ]
-   ],
-   "roof_levels": 0.0,
-   "roof_shape": "",
-   "roof_triangles": [
-    4,
-    5,
-    0,
-    0,
-    1,
-    2,
-    2,
-    3,
-    4,
-    2,
-    4,
-    0
-   ],
-   "roof_vertices": [],
-   "shopfront": false
-  },
-  {
-   "colour": "",
-   "entrance": {
-    "edge": 5,
-    "outward": [
-     -0.020901,
-     0.999782
-    ],
-    "point": [
-     -3307.61,
-     -1038.48
-    ],
-    "source": "house_hint"
-   },
-   "facade": {
-    "colour": null,
-    "source": "use",
-    "style": "house",
-    "variant": 1683225656
-   },
-   "ground_y": 64.23,
-   "height_m": 5.8,
-   "house": {
-    "door": [
-     -3307.61,
-     -1038.48
-    ],
-    "front_edge": 5,
-    "party_walls": [],
-    "setback_m": 8.85,
-    "storeys": 2.0,
-    "street": "w12378683.3",
-    "type": "detached"
-   },
-   "id": "w427843778.0",
-   "kind": "house",
-   "levels": 0.0,
-   "material": "",
-   "name": null,
-   "osm_id": 427843778,
-   "reserved": [
-    [
-     5,
-     3.700942,
-     4.900942,
-     "entrance"
-    ]
-   ],
-   "rings": [
-    [
-     [
-      -3312.9,
-      -1045.37
-     ],
-     [
-      -3312.84,
-      -1051.75
-     ],
-     [
-      -3304.76,
-      -1051.79
-     ],
-     [
-      -3304.89,
-      -1049.69
-     ],
-     [
-      -3303.21,
-      -1049.67
-     ],
-     [
-      -3303.31,
-      -1038.39
-     ],
-     [
-      -3311.92,
-      -1038.57
-     ],
-     [
-      -3311.64,
-      -1045.46
-     ]
-    ]
-   ],
-   "roof_levels": 0.0,
-   "roof_shape": "",
-   "roof_triangles": [
-    7,
-    0,
-    1,
-    7,
-    1,
-    2,
-    7,
-    2,
-    3,
-    7,
-    3,
-    4,
-    7,
-    4,
-    5,
-    7,
-    5,
-    6
-   ],
-   "roof_vertices": [],
-   "shopfront": false
-  },
-  {
-   "colour": "",
-   "entrance": {
-    "edge": 5,
-    "outward": [
      -0.082144,
      0.99662
     ],
@@ -163076,7 +163501,7 @@
     "variant": 1545597355
    },
    "ground_y": 63.51,
-   "height_m": 5.8,
+   "height_m": 6.4,
    "house": {
     "door": [
      -3187.79,
@@ -163091,7 +163516,7 @@
    },
    "id": "w427844158.0",
    "kind": "house",
-   "levels": 0.0,
+   "levels": 2.0,
    "material": "",
    "name": null,
    "osm_id": 427844158,
@@ -178872,7 +179297,7 @@
     "party_walls": [],
     "setback_m": 6.69,
     "storeys": 2.0,
-    "street": "w12378683.11",
+    "street": "w1584034387.0",
     "type": "detached"
    },
    "id": "w428089809.0",
@@ -181623,7 +182048,7 @@
     "party_walls": [],
     "setback_m": 10.4,
     "storeys": 2.0,
-    "street": "w1486313869.3",
+    "street": "w1486313869.4",
     "type": "detached"
    },
    "id": "w428092080.0",
@@ -181801,7 +182226,7 @@
     "party_walls": [],
     "setback_m": 9.21,
     "storeys": 2.0,
-    "street": "w1486313869.5",
+    "street": "w1486313869.6",
     "type": "detached"
    },
    "id": "w428092082.0",
@@ -181882,7 +182307,7 @@
     "party_walls": [],
     "setback_m": 9.45,
     "storeys": 1.5,
-    "street": "w1486313869.5",
+    "street": "w1486313869.6",
     "type": "cottage"
    },
    "id": "w428092083.0",
@@ -227681,75 +228106,6 @@
   {
    "colour": "",
    "entrance": {
-    "edge": 0,
-    "outward": [
-     -0.915962,
-     0.401265
-    ],
-    "point": [
-     -2018.205,
-     1609.45
-    ],
-    "source": "street"
-   },
-   "facade": {
-    "colour": null,
-    "source": "use",
-    "style": "industrial",
-    "variant": 2235980955
-   },
-   "ground_y": 63.96,
-   "height_m": 3.2,
-   "id": "w441981554.0",
-   "kind": "garage",
-   "levels": 0.0,
-   "material": "",
-   "name": null,
-   "osm_id": 441981554,
-   "reserved": [
-    [
-     0,
-     2.926347,
-     4.126347,
-     "entrance"
-    ]
-   ],
-   "rings": [
-    [
-     [
-      -2016.79,
-      1612.68
-     ],
-     [
-      -2019.62,
-      1606.22
-     ],
-     [
-      -2014.08,
-      1603.82
-     ],
-     [
-      -2011.26,
-      1610.27
-     ]
-    ]
-   ],
-   "roof_levels": 0.0,
-   "roof_shape": "",
-   "roof_triangles": [
-    2,
-    3,
-    0,
-    2,
-    0,
-    1
-   ],
-   "roof_vertices": [],
-   "shopfront": false
-  },
-  {
-   "colour": "",
-   "entrance": {
     "edge": 1,
     "outward": [
      -0.924616,
@@ -228104,75 +228460,6 @@
      [
       -2012.46,
       1694.29
-     ]
-    ]
-   ],
-   "roof_levels": 0.0,
-   "roof_shape": "",
-   "roof_triangles": [
-    2,
-    3,
-    0,
-    2,
-    0,
-    1
-   ],
-   "roof_vertices": [],
-   "shopfront": false
-  },
-  {
-   "colour": "",
-   "entrance": {
-    "edge": 0,
-    "outward": [
-     -0.915964,
-     0.40126
-    ],
-    "point": [
-     -2027.235,
-     1586.88
-    ],
-    "source": "street"
-   },
-   "facade": {
-    "colour": null,
-    "source": "use",
-    "style": "industrial",
-    "variant": 2436379038
-   },
-   "ground_y": 63.66,
-   "height_m": 3.2,
-   "id": "w441981561.0",
-   "kind": "garage",
-   "levels": 0.0,
-   "material": "",
-   "name": null,
-   "osm_id": 441981561,
-   "reserved": [
-    [
-     0,
-     1.780005,
-     2.980005,
-     "entrance"
-    ]
-   ],
-   "rings": [
-    [
-     [
-      -2026.28,
-      1589.06
-     ],
-     [
-      -2028.19,
-      1584.7
-     ],
-     [
-      -2021.03,
-      1581.58
-     ],
-     [
-      -2019.11,
-      1585.94
      ]
     ]
    ],
@@ -235469,7 +235756,7 @@
     "party_walls": [],
     "setback_m": 20.81,
     "storeys": 2.0,
-    "street": "w39452955.3",
+    "street": "w39452955.2",
     "type": "detached"
    },
    "id": "w459082557.0",
@@ -331007,12 +331294,12 @@
    "entrance": {
     "edge": 5,
     "outward": [
-     0.804243,
-     -0.5943
+     0.801976,
+     -0.597356
     ],
     "point": [
-     -2080.21658,
-     1136.067454
+     -2080.248414,
+     1136.008815
     ],
     "source": "osm"
    },
@@ -331022,7 +331309,7 @@
     "style": "apartment_block",
     "variant": 2494701019
    },
-   "ground_y": 64.39,
+   "ground_y": 64.4,
    "height_m": 6.4,
    "id": "w668491621.0",
    "kind": "train_station",
@@ -331033,8 +331320,8 @@
    "reserved": [
     [
      5,
-     1.896078,
-     3.096078,
+     1.830017,
+     3.030016,
      "entrance"
     ]
    ],
@@ -331065,29 +331352,29 @@
       1134.06
      ],
      [
-      -2079.86,
-      1136.55
+      -2079.89,
+      1136.49
      ]
     ]
    ],
    "roof_levels": 0.0,
    "roof_shape": "",
    "roof_triangles": [
+    5,
     6,
     0,
+    5,
+    0,
     1,
-    6,
+    5,
     1,
     2,
-    6,
+    5,
     2,
     3,
-    6,
+    5,
     3,
-    4,
-    6,
-    4,
-    5
+    4
    ],
    "roof_vertices": [],
    "shopfront": false
@@ -331112,7 +331399,7 @@
     "style": "industrial",
     "variant": 2536950197
    },
-   "ground_y": 58.35,
+   "ground_y": 58.25,
    "height_m": 6.4,
    "id": "w668491623.0",
    "kind": "train_station",
@@ -331177,49 +331464,42 @@
      [
       -2181.49,
       1183.34
-     ],
-     [
-      -2172.84,
-      1175.83
      ]
     ]
    ],
    "roof_levels": 0.0,
    "roof_shape": "",
    "roof_triangles": [
+    10,
     11,
-    12,
     0,
+    10,
     0,
     1,
-    2,
-    0,
+    1,
     2,
     3,
-    0,
     3,
     4,
-    0,
-    4,
     5,
-    0,
+    3,
     5,
     6,
-    0,
+    3,
     6,
     7,
-    0,
+    3,
     7,
     8,
-    0,
+    9,
+    10,
+    1,
+    1,
+    3,
     8,
-    9,
-    0,
-    9,
-    10,
-    0,
-    10,
-    11
+    1,
+    8,
+    9
    ],
    "roof_vertices": [],
    "shopfront": false
@@ -340691,6 +340971,24 @@
    "osm_id": 688066050,
    "reserved": [
     [
+     0,
+     0.0,
+     3.307152,
+     "garage_portal"
+    ],
+    [
+     3,
+     2.17584,
+     5.475883,
+     "garage_portal"
+    ],
+    [
+     4,
+     0.0,
+     3.300076,
+     "garage_portal"
+    ],
+    [
      7,
      13.641178,
      16.941221,
@@ -340731,6 +341029,12 @@
      4.930566,
      8.661132,
      "storefront"
+    ],
+    [
+     12,
+     24.614988,
+     27.922315,
+     "garage_portal"
     ]
    ],
    "rings": [
@@ -348424,7 +348728,7 @@
     ],
     "front_edge": 1,
     "party_walls": [],
-    "setback_m": 12.38,
+    "setback_m": 12.39,
     "storeys": 2.0,
     "street": "w76417954.3",
     "type": "detached"
@@ -348513,10 +348817,28 @@
    "osm_id": 694003097,
    "reserved": [
     [
+     0,
+     0.0,
+     3.178332,
+     "garage_portal"
+    ],
+    [
+     1,
+     0.0,
+     9.233617,
+     "garage_portal"
+    ],
+    [
      6,
      0.0,
      1.2,
      "entrance"
+    ],
+    [
+     6,
+     22.133114,
+     25.436245,
+     "garage_portal"
     ]
    ],
    "rings": [
@@ -348890,172 +349212,6 @@
    ],
    "roof_vertices": [],
    "shopfront": true
-  },
-  {
-   "colour": "",
-   "entrance": {
-    "edge": 6,
-    "outward": [
-     0.859618,
-     -0.510938
-    ],
-    "point": [
-     -3144.706563,
-     1747.504229
-    ],
-    "source": "osm"
-   },
-   "facade": {
-    "colour": null,
-    "source": "use",
-    "style": "brick_row",
-    "variant": 1468975301
-   },
-   "ground_y": 61.02,
-   "height_m": 6.4,
-   "id": "w724761916.0",
-   "kind": "train_station",
-   "levels": 0.0,
-   "material": "",
-   "name": null,
-   "osm_id": 724761916,
-   "reserved": [
-    [
-     6,
-     1.696636,
-     2.896635,
-     "entrance"
-    ],
-    [
-     13,
-     7.026358,
-     14.052715,
-     "storefront"
-    ]
-   ],
-   "rings": [
-    [
-     [
-      -3184.74,
-      1793.31
-     ],
-     [
-      -3178.19,
-      1789.43
-     ],
-     [
-      -3180.91,
-      1784.9
-     ],
-     [
-      -3186.56,
-      1788.25
-     ],
-     [
-      -3194.75,
-      1774.54
-     ],
-     [
-      -3170.28,
-      1760.01
-     ],
-     [
-      -3145.88,
-      1745.53
-     ],
-     [
-      -3144.4,
-      1748.02
-     ],
-     [
-      -3137.13,
-      1760.18
-     ],
-     [
-      -3143.04,
-      1763.69
-     ],
-     [
-      -3140.71,
-      1767.6
-     ],
-     [
-      -3135.07,
-      1764.26
-     ],
-     [
-      -3129.8,
-      1773.06
-     ],
-     [
-      -3127.13,
-      1777.54
-     ],
-     [
-      -3139.21,
-      1784.72
-     ],
-     [
-      -3176.6,
-      1806.93
-     ],
-     [
-      -3178.32,
-      1804.06
-     ]
-    ]
-   ],
-   "roof_levels": 0.0,
-   "roof_shape": "",
-   "roof_triangles": [
-    15,
-    16,
-    0,
-    15,
-    0,
-    1,
-    2,
-    3,
-    4,
-    2,
-    4,
-    5,
-    2,
-    5,
-    6,
-    2,
-    6,
-    7,
-    2,
-    7,
-    8,
-    2,
-    8,
-    9,
-    2,
-    9,
-    10,
-    10,
-    11,
-    12,
-    10,
-    12,
-    13,
-    10,
-    13,
-    14,
-    10,
-    14,
-    15,
-    10,
-    15,
-    1,
-    10,
-    1,
-    2
-   ],
-   "roof_vertices": [],
-   "shopfront": false
   },
   {
    "colour": "",

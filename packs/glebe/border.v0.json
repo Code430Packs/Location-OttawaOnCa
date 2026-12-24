@@ -127,7 +127,7 @@
    "lanes_in": 2,
    "lanes_out": 0,
    "layer": 0,
-   "node": "b111",
+   "node": "b110",
    "osm_way_id": 76729080,
    "position": [
     1792.0,
@@ -171,7 +171,7 @@
    "lanes_in": 2,
    "lanes_out": 0,
    "layer": 0,
-   "node": "b17",
+   "node": "b18",
    "osm_way_id": 315254791,
    "position": [
     1792.0,
@@ -655,7 +655,7 @@
    "lanes_in": 2,
    "lanes_out": 0,
    "layer": 0,
-   "node": "b11",
+   "node": "b12",
    "osm_way_id": 158611951,
    "position": [
     -1068.251,
@@ -765,7 +765,7 @@
    "lanes_in": 2,
    "lanes_out": 0,
    "layer": 0,
-   "node": "b13",
+   "node": "b14",
    "osm_way_id": 278141962,
    "position": [
     -736.073,
@@ -853,7 +853,7 @@
    "lanes_in": 2,
    "lanes_out": 0,
    "layer": 0,
-   "node": "b14",
+   "node": "b15",
    "osm_way_id": 278142126,
    "position": [
     -535.481,
@@ -1601,7 +1601,7 @@
    "lanes_in": 1,
    "lanes_out": 1,
    "layer": 0,
-   "node": "b19",
+   "node": "b20",
    "osm_way_id": 315255260,
    "position": [
     -1335.757,
@@ -1689,7 +1689,7 @@
    "lanes_in": 1,
    "lanes_out": 1,
    "layer": 0,
-   "node": "b12",
+   "node": "b13",
    "osm_way_id": 228160485,
    "position": [
     -1183.049,
@@ -2099,13 +2099,13 @@
   {
    "bridge": false,
    "class": "primary",
-   "edge": "w1532782597.0",
+   "edge": "w1532782597.1",
    "heading": [
     -0.6993,
     0.7148
    ],
-   "lanes_in": 1,
-   "lanes_out": 1,
+   "lanes_in": 0,
+   "lanes_out": 2,
    "layer": 0,
    "node": "b9",
    "osm_way_id": 1532782597,
@@ -2120,42 +2120,42 @@
   },
   {
    "bridge": false,
-   "class": "primary_link",
-   "edge": "w76728662.0",
+   "class": "service",
+   "edge": "w76729123.0",
    "heading": [
-    0.1211,
-    0.9926
+    0.4685,
+    0.8835
    ],
    "lanes_in": 0,
-   "lanes_out": 2,
+   "lanes_out": 1,
    "layer": 0,
-   "node": "b110",
-   "osm_way_id": 76728662,
+   "node": "b111",
+   "osm_way_id": 76729123,
    "position": [
-    1271.976,
-    59.056,
+    1265.348,
+    59.245,
     3584.0
    ],
    "side": "south",
    "tunnel": false,
-   "width_m": 7.0
+   "width_m": 3.5
   },
   {
    "bridge": false,
    "class": "service",
-   "edge": "w336365759.0",
+   "edge": "w1578228463.0",
    "heading": [
-    -0.7051,
-    0.7091
+    0.6309,
+    0.7759
    ],
    "lanes_in": 1,
    "lanes_out": 1,
    "layer": 0,
-   "node": "b20",
-   "osm_way_id": 336365759,
+   "node": "b11",
+   "osm_way_id": 1578228463,
    "position": [
-    1335.878,
-    58.42,
+    1382.049,
+    59.058,
     3584.0
    ],
    "side": "south",
@@ -2498,7 +2498,7 @@
    "edge": "w76422307.0",
    "heading": [
     -0.9207,
-    0.3903
+    0.3902
    ],
    "lanes_in": 1,
    "lanes_out": 1,
@@ -2679,7 +2679,7 @@
    "lanes_in": 3,
    "lanes_out": 0,
    "layer": 0,
-   "node": "b15",
+   "node": "b16",
    "osm_way_id": 305075354,
    "position": [
     -1792.0,
@@ -2701,7 +2701,7 @@
    "lanes_in": 1,
    "lanes_out": 1,
    "layer": 0,
-   "node": "b16",
+   "node": "b17",
    "osm_way_id": 305075571,
    "position": [
     -1792.0,
@@ -2723,7 +2723,7 @@
    "lanes_in": 1,
    "lanes_out": 1,
    "layer": 0,
-   "node": "b18",
+   "node": "b19",
    "osm_way_id": 315254944,
    "position": [
     -1792.0,

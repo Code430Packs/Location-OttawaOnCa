@@ -7,17 +7,17 @@
   "Code 430 contributors"
  ],
  "build": {
-  "importer": "6532c8465718",
+  "importer": "5363a03594ce",
   "inputs": {
-   "bridges": "2026-10-22T23:47:01Z",
-   "buildings": "2026-10-22T23:47:01Z",
-   "entrances": "2026-12-20T01:28:20Z",
-   "parking": "2026-10-22T23:47:56Z",
-   "roads": "2026-10-22T23:45:53Z",
-   "services": "2026-10-22T23:49:01Z",
-   "storefronts": "2026-12-20T01:27:20Z",
-   "vegetation": "2026-10-22T23:47:56Z",
-   "water": "2026-10-22T23:45:53Z"
+   "bridges": "2026-12-24T17:36:56Z",
+   "buildings": "2026-12-24T17:36:56Z",
+   "entrances": "2026-12-24T17:38:54Z",
+   "parking": "2026-12-24T17:36:56Z",
+   "roads": "2026-12-24T17:35:55Z",
+   "services": "2026-12-24T17:37:53Z",
+   "storefronts": "2026-12-18T07:46:20Z",
+   "vegetation": "2026-12-24T17:36:56Z",
+   "water": "2026-12-24T17:36:56Z"
   }
  },
  "dependencies": [],
@@ -51,5 +51,5 @@
  "name": "Ottawa Hintonburg",
  "schema_version": 0,
  "type": "map",
- "version": "0.7.0"
+ "version": "0.8.0"
 }

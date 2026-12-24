@@ -5,20 +5,20 @@
     "living_street": 13,
     "motorway": 25,
     "motorway_link": 5,
-    "parking": 780,
-    "primary": 205,
-    "primary_link": 18,
+    "parking": 785,
+    "primary": 207,
+    "primary_link": 17,
     "residential": 748,
     "secondary": 90,
     "secondary_link": 2,
-    "service": 222,
+    "service": 228,
     "tertiary": 138,
     "tertiary_link": 1,
     "unclassified": 34
    },
-   "edges": 2281,
+   "edges": 2293,
    "likely_cause": "main network",
-   "nodes": 1868,
+   "nodes": 1875,
    "sample_names": [
     "Aberdeen Street",
     "Adelaide Street",
@@ -154,6 +154,19 @@
   },
   {
    "classes": {
+    "service": 1
+   },
+   "edges": 1,
+   "likely_cause": "cut by bbox edge",
+   "nodes": 2,
+   "sample_names": [],
+   "sample_way_ids": [
+    1578228463
+   ],
+   "touches_bbox_edge": true
+  },
+  {
+   "classes": {
     "residential": 1
    },
    "edges": 1,
@@ -177,19 +190,6 @@
    "sample_names": [],
    "sample_way_ids": [
     315255260
-   ],
-   "touches_bbox_edge": true
-  },
-  {
-   "classes": {
-    "service": 1
-   },
-   "edges": 1,
-   "likely_cause": "cut by bbox edge",
-   "nodes": 2,
-   "sample_names": [],
-   "sample_way_ids": [
-    336365759
    ],
    "touches_bbox_edge": true
   },
@@ -431,30 +431,30 @@
    },
    {
     "category": "bbox_edge",
-    "edge_id": "w158611951.0",
-    "name": "Raymond Street",
+    "edge_id": "w1578228463.0",
+    "name": null,
     "node_id": "b11",
     "osm_node_id": 0,
-    "osm_way_id": 158611951,
-    "road_class": "tertiary"
-   },
-   {
-    "category": "bbox_edge",
-    "edge_id": "w76728662.0",
-    "name": null,
-    "node_id": "b110",
-    "osm_node_id": 0,
-    "osm_way_id": 76728662,
-    "road_class": "primary_link"
+    "osm_way_id": 1578228463,
+    "road_class": "service"
    },
    {
     "category": "bbox_edge",
     "edge_id": "w76729080.0",
     "name": "Smyth Road",
-    "node_id": "b111",
+    "node_id": "b110",
     "osm_node_id": 0,
     "osm_way_id": 76729080,
     "road_class": "secondary"
+   },
+   {
+    "category": "bbox_edge",
+    "edge_id": "w76729123.0",
+    "name": null,
+    "node_id": "b111",
+    "osm_node_id": 0,
+    "osm_way_id": 76729123,
+    "road_class": "service"
    },
    {
     "category": "bbox_edge",
@@ -530,6 +530,15 @@
    },
    {
     "category": "bbox_edge",
+    "edge_id": "w158611951.0",
+    "name": "Raymond Street",
+    "node_id": "b12",
+    "osm_node_id": 0,
+    "osm_way_id": 158611951,
+    "road_class": "tertiary"
+   },
+   {
+    "category": "bbox_edge",
     "edge_id": "w76730596.0",
     "name": "Rideau Garden Drive",
     "node_id": "b120",
@@ -577,7 +586,7 @@
     "category": "bbox_edge",
     "edge_id": "w278141962.0",
     "name": "Bell Street South",
-    "node_id": "b13",
+    "node_id": "b14",
     "osm_node_id": 0,
     "osm_way_id": 278141962,
     "road_class": "residential"
@@ -586,7 +595,7 @@
     "category": "bbox_edge",
     "edge_id": "w278142126.0",
     "name": "Plymouth Street",
-    "node_id": "b14",
+    "node_id": "b15",
     "osm_node_id": 0,
     "osm_way_id": 278142126,
     "road_class": "residential"
@@ -595,7 +604,7 @@
     "category": "bbox_edge",
     "edge_id": "w305075354.0",
     "name": "Carling Avenue",
-    "node_id": "b15",
+    "node_id": "b16",
     "osm_node_id": 0,
     "osm_way_id": 305075354,
     "road_class": "primary"
@@ -604,7 +613,7 @@
     "category": "bbox_edge",
     "edge_id": "w305075571.0",
     "name": null,
-    "node_id": "b16",
+    "node_id": "b17",
     "osm_node_id": 0,
     "osm_way_id": 305075571,
     "road_class": "service"
@@ -613,7 +622,7 @@
     "category": "bbox_edge",
     "edge_id": "w315254791.0",
     "name": "Riverside Drive",
-    "node_id": "b17",
+    "node_id": "b18",
     "osm_node_id": 0,
     "osm_way_id": 315254791,
     "road_class": "primary"
@@ -626,15 +635,6 @@
     "osm_node_id": 0,
     "osm_way_id": 1283505594,
     "road_class": "primary"
-   },
-   {
-    "category": "bbox_edge",
-    "edge_id": "w336365759.0",
-    "name": null,
-    "node_id": "b20",
-    "osm_node_id": 0,
-    "osm_way_id": 336365759,
-    "road_class": "service"
    },
    {
     "category": "bbox_edge",
@@ -1070,7 +1070,7 @@
    },
    {
     "category": "bbox_edge",
-    "edge_id": "w1532782597.0",
+    "edge_id": "w1532782597.1",
     "name": "Riverside Drive",
     "node_id": "b9",
     "osm_node_id": 0,
@@ -1160,20 +1160,20 @@
    },
    {
     "category": "bbox_edge",
+    "edge_id": "w1578228463.0",
+    "name": null,
+    "node_id": "n14370257514",
+    "osm_node_id": 14370257514,
+    "osm_way_id": 1578228463,
+    "road_class": "service"
+   },
+   {
+    "category": "bbox_edge",
     "edge_id": "w206754015.0",
     "name": null,
     "node_id": "n2167940866",
     "osm_node_id": 2167940866,
     "osm_way_id": 206754015,
-    "road_class": "service"
-   },
-   {
-    "category": "bbox_edge",
-    "edge_id": "w336365759.0",
-    "name": null,
-    "node_id": "n3434095199",
-    "osm_node_id": 3434095199,
-    "osm_way_id": 336365759,
     "road_class": "service"
    },
    {
@@ -1344,15 +1344,6 @@
    },
    {
     "category": "likely_real",
-    "edge_id": "w1389893606.0",
-    "name": null,
-    "node_id": "n11810044877",
-    "osm_node_id": 11810044877,
-    "osm_way_id": 1389893606,
-    "road_class": "service"
-   },
-   {
-    "category": "likely_real",
     "edge_id": "w542187065.0",
     "name": null,
     "node_id": "n12880174994",
@@ -1394,6 +1385,15 @@
     "node_id": "n13992844022",
     "osm_node_id": 13992844022,
     "osm_way_id": 1535894764,
+    "road_class": "service"
+   },
+   {
+    "category": "likely_real",
+    "edge_id": "w1594255955.0",
+    "name": null,
+    "node_id": "n14489119490",
+    "osm_node_id": 14489119490,
+    "osm_way_id": 1594255955,
     "road_class": "service"
    },
    {
@@ -1641,15 +1641,6 @@
    },
    {
     "category": "likely_real",
-    "edge_id": "w76421965.0",
-    "name": null,
-    "node_id": "n903975973",
-    "osm_node_id": 903975973,
-    "osm_way_id": 76421965,
-    "road_class": "service"
-   },
-   {
-    "category": "likely_real",
     "edge_id": "w76722707.0",
     "name": null,
     "node_id": "n903976003",
@@ -1715,15 +1706,6 @@
    },
    {
     "category": "parking",
-    "edge_id": "w228160485.0",
-    "name": null,
-    "node_id": "b12",
-    "osm_node_id": 0,
-    "osm_way_id": 228160485,
-    "road_class": "parking"
-   },
-   {
-    "category": "parking",
     "edge_id": "w804759057.0",
     "name": null,
     "node_id": "b124",
@@ -1751,9 +1733,18 @@
    },
    {
     "category": "parking",
+    "edge_id": "w228160485.0",
+    "name": null,
+    "node_id": "b13",
+    "osm_node_id": 0,
+    "osm_way_id": 228160485,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
     "edge_id": "w315254944.1",
     "name": null,
-    "node_id": "b18",
+    "node_id": "b19",
     "osm_node_id": 0,
     "osm_way_id": 315254944,
     "road_class": "parking"
@@ -1762,7 +1753,7 @@
     "category": "parking",
     "edge_id": "w315255260.0",
     "name": null,
-    "node_id": "b19",
+    "node_id": "b20",
     "osm_node_id": 0,
     "osm_way_id": 315255260,
     "road_class": "parking"
@@ -2192,11 +2183,20 @@
    },
    {
     "category": "parking",
-    "edge_id": "w584934574.0",
+    "edge_id": "w1581854732.0",
     "name": null,
     "node_id": "n1435817825",
     "osm_node_id": 1435817825,
-    "osm_way_id": 584934574,
+    "osm_way_id": 1581854732,
+    "road_class": "parking"
+   },
+   {
+    "category": "parking",
+    "edge_id": "w674571686.1",
+    "name": null,
+    "node_id": "n14427555202",
+    "osm_node_id": 14427555202,
+    "osm_way_id": 674571686,
     "road_class": "parking"
    },
    {
@@ -2449,33 +2449,6 @@
     "node_id": "n5587082265",
     "osm_node_id": 5587082265,
     "osm_way_id": 584484234,
-    "road_class": "parking"
-   },
-   {
-    "category": "parking",
-    "edge_id": "w130332629.0",
-    "name": null,
-    "node_id": "n5590646582",
-    "osm_node_id": 5590646582,
-    "osm_way_id": 130332629,
-    "road_class": "parking"
-   },
-   {
-    "category": "parking",
-    "edge_id": "w584934569.0",
-    "name": null,
-    "node_id": "n5590646583",
-    "osm_node_id": 5590646583,
-    "osm_way_id": 584934569,
-    "road_class": "parking"
-   },
-   {
-    "category": "parking",
-    "edge_id": "w584934571.0",
-    "name": null,
-    "node_id": "n5590646587",
-    "osm_node_id": 5590646587,
-    "osm_way_id": 584934571,
     "road_class": "parking"
    },
    {
@@ -6640,7 +6613,7 @@
    "w76422894.0"
   ],
   "fixed_vertices": 57,
-  "free_vertices": 6610,
+  "free_vertices": 6642,
   "inferred_bridges": [],
   "max_residual_grade": 0.2154,
   "max_shared_step": 0.69,
@@ -6882,7 +6855,7 @@
    ]
   },
   {
-   "max_arm_offset_m": 8.633,
+   "max_arm_offset_m": 8.634,
    "node_id": "c31386437",
    "osm_node_ids": [
     31386437,
@@ -7264,6 +7237,14 @@
    "osm_node_ids": [
     901058247,
     10183119635
+   ]
+  },
+  {
+   "max_arm_offset_m": 5.487,
+   "node_id": "c14370257513",
+   "osm_node_ids": [
+    903990372,
+    14370257513
    ]
   },
   {
@@ -7903,14 +7884,6 @@
    ]
   },
   {
-   "max_arm_offset_m": 1.804,
-   "node_id": "c901066096",
-   "osm_node_ids": [
-    901066096,
-    901067342
-   ]
-  },
-  {
    "max_arm_offset_m": 1.776,
    "node_id": "c6937387223",
    "osm_node_ids": [
@@ -8063,15 +8036,15 @@
    ]
   },
   {
-   "max_arm_offset_m": 1.058,
-   "node_id": "c2714945930",
+   "max_arm_offset_m": 1.126,
+   "node_id": "c901070559",
    "osm_node_ids": [
-    903992291,
-    2714945930
+    901070559,
+    901070693
    ]
   },
   {
-   "max_arm_offset_m": 1.052,
+   "max_arm_offset_m": 1.059,
    "node_id": "c1276227734",
    "osm_node_ids": [
     901066747,
@@ -8079,11 +8052,11 @@
    ]
   },
   {
-   "max_arm_offset_m": 1.02,
-   "node_id": "c901070559",
+   "max_arm_offset_m": 1.058,
+   "node_id": "c2714945930",
    "osm_node_ids": [
-    901070559,
-    901070693
+    903992291,
+    2714945930
    ]
   },
   {
@@ -8103,7 +8076,7 @@
    ]
   },
   {
-   "max_arm_offset_m": 0.722,
+   "max_arm_offset_m": 0.667,
    "node_id": "c1276227753",
    "osm_node_ids": [
     901068252,
@@ -8221,13 +8194,21 @@
     7027802393,
     7027802423
    ]
+  },
+  {
+   "max_arm_offset_m": 0.0,
+   "node_id": "c901066096",
+   "osm_node_ids": [
+    901066096,
+    901067342
+   ]
   }
  ],
  "one_way_traps": [],
  "ramps": [],
  "summary": {
   "barriers": {
-   "curb": 1792,
+   "curb": 1796,
    "guardrail": 10,
    "median": 8,
    "parapet": 31,
@@ -8245,52 +8226,52 @@
    },
    "piers": 17,
    "piers_skipped": 1,
-   "walkways_lifted": 2,
-   "walkways_on_decks": 17
+   "walkways_lifted": 1,
+   "walkways_on_decks": 16
   },
   "buildings": {
    "entrance_sources": {
-    "house_hint": 5508,
+    "house_hint": 5506,
     "osm": 42,
     "override": 0,
-    "storefront": 181,
+    "storefront": 183,
     "street": 674
    },
    "facade_sources": {
-    "default": 27,
+    "default": 29,
     "override": 0,
-    "place": 52,
+    "place": 50,
     "tag": 20,
     "use": 6359
    },
    "facade_styles": {
-    "apartment_block": 167,
-    "brick_row": 46,
-    "house": 5777,
-    "industrial": 193,
-    "institutional": 41,
+    "apartment_block": 169,
+    "brick_row": 48,
+    "house": 5776,
+    "industrial": 192,
+    "institutional": 44,
     "office_glass": 6,
-    "office_precast": 220,
+    "office_precast": 215,
     "stone_heritage": 8
    },
    "footprints": 6458,
    "height_sources": {
-    "default": 5943,
-    "levels": 512,
+    "default": 5942,
+    "levels": 513,
     "tag": 1
    },
    "house_types": {
     "bungalow": 584,
     "cottage": 622,
     "detached": 2384,
-    "semi": 1051,
-    "terrace": 1093
+    "semi": 1057,
+    "terrace": 1085
    },
-   "reserved_conflicts": 186,
+   "reserved_conflicts": 188,
    "reserved_spans": {
     "entrance": 6405,
-    "garage_portal": 1,
-    "storefront": 745
+    "garage_portal": 3,
+    "storefront": 747
    },
    "skipped": [],
    "with_entrance": 6405,
@@ -8300,13 +8281,13 @@
    "living_street": 13,
    "motorway": 25,
    "motorway_link": 5,
-   "parking": 821,
-   "primary": 205,
-   "primary_link": 18,
+   "parking": 826,
+   "primary": 207,
+   "primary_link": 17,
    "residential": 758,
    "secondary": 90,
    "secondary_link": 2,
-   "service": 228,
+   "service": 234,
    "tertiary": 145,
    "tertiary_link": 1,
    "unclassified": 38
@@ -8315,26 +8296,26 @@
   "dead_ends": {
    "bbox_edge": 97,
    "declared_noexit": 13,
-   "likely_real": 42,
-   "parking": 546,
+   "likely_real": 41,
+   "parking": 544,
    "suspicious": 0
   },
   "defaulted_fields": {
-   "lanes": 902,
-   "speed_kph": 1182,
-   "width": 2325
+   "lanes": 908,
+   "speed_kph": 1190,
+   "width": 2337
   },
-  "edges": 2349,
-  "largest_component_nodes": 1868,
-  "largest_scc_nodes": 1797,
-  "nodes": 1950,
+  "edges": 2361,
+  "largest_component_nodes": 1875,
+  "largest_scc_nodes": 1801,
+  "nodes": 1957,
   "one_way_traps": 0,
   "oneway_dead_ends": 0,
   "parking": {
    "bays": 126,
-   "door_tier": 3,
+   "door_tier": 4,
    "garage_tier": 2,
-   "garages": 5,
+   "garages": 6,
    "kinds": {
     "multi-storey": 3,
     "street_side": 13,
@@ -8348,7 +8329,7 @@
   "ramp_problems": 0,
   "retaining_walls": {
    "metres": 700.1,
-   "stations": 99966,
+   "stations": 100508,
    "tallest_m": 7.18,
    "tops_lowered": 3,
    "wall_stations": 731,
@@ -8370,12 +8351,12 @@
    "bar": 21,
    "books_gifts": 26,
    "cafe": 61,
-   "clothes": 27,
+   "clothes": 29,
    "convenience": 25,
    "electronics": 4,
    "entertainment": 6,
    "fast_food": 49,
-   "grocery": 14,
+   "grocery": 13,
    "hair_beauty": 59,
    "health": 19,
    "home": 20,
@@ -8383,7 +8364,7 @@
    "pharmacy": 12,
    "restaurant": 91,
    "services": 15,
-   "shop": 36,
+   "shop": 35,
    "sports_bikes": 10
   },
   "storefront_narrow_faces": [
@@ -8407,9 +8388,9 @@
   ],
   "storefronts": {
    "fallback_faces": 18,
-   "filler": 224,
+   "filler": 223,
    "inside": 5,
-   "mapped": 333,
+   "mapped": 334,
    "narrow_faces": 17,
    "unplaced": 2,
    "vacant": 4
@@ -8417,39 +8398,39 @@
   "terrain": {
    "cells_carved": 2642,
    "cells_cut_under_paths": 76,
-   "cells_flattened": 190793,
+   "cells_flattened": 191474,
    "cells_held_before_walls": 202,
    "cells_lowered_for_water": 35559,
-   "cells_lowered_under_decks": 6340,
+   "cells_lowered_under_decks": 6336,
    "cells_raised_behind_walls": 55,
-   "cells_restored_under_roads": 1568,
-   "cells_under_buildings": 65170,
+   "cells_restored_under_roads": 1562,
+   "cells_under_buildings": 65379,
    "chunks": 144,
-   "junctions_flattened": 1020,
-   "path_points_lifted": 397,
+   "junctions_flattened": 1025,
+   "path_points_lifted": 395,
    "underpasses": {
     "tunnels": 3,
     "uncovered": 1
    }
   },
-  "total_length_km": 122.617,
+  "total_length_km": 123.254,
   "vegetation": {
    "areas": 218,
-   "bushes": 35719,
+   "bushes": 35722,
    "chunks_over_400_trees": 6,
    "max_trees_in_a_chunk": 1211,
    "skipped": {
-    "edge on a road, sidewalk, building or water": 531,
-    "frontage on a road, sidewalk, building or water": 24997,
+    "edge on a road, sidewalk, building or water": 528,
+    "frontage on a road, sidewalk, building or water": 24979,
     "outside the district": 187,
-    "scatter on a road, sidewalk, building or water": 886,
-    "tagged on a road, sidewalk, building or water": 204
+    "scatter on a road, sidewalk, building or water": 889,
+    "tagged on a road, sidewalk, building or water": 205
    },
-   "trees": 16050,
+   "trees": 16057,
    "trees_by_source": {
     "row": 185,
-    "scatter": 6792,
-    "tagged": 9073
+    "scatter": 6801,
+    "tagged": 9071
    }
   },
   "water": {
@@ -8459,10 +8440,10 @@
   "yards": {
    "fence_km": 67.15,
    "fences": 7969,
-   "with_back": 5537,
+   "with_back": 5536,
    "with_front": 5620,
    "with_path": 5458,
-   "yards": 5731
+   "yards": 5728
   }
  }
 }

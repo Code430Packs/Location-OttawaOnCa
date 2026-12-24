@@ -1,38 +1,38 @@
 # Road network validation: Ottawa Centretown
 
-- Nodes: 4363, edges: 5313, total length: 274.272 km
-- Connected components: 40 (largest has 4212 nodes)
-- Largest strongly connected component: 4045 nodes
-- Dead ends: bbox_edge 144, declared_noexit 21, likely_real 198, suspicious 0, parking 1010
+- Nodes: 4406, edges: 5352, total length: 275.019 km
+- Connected components: 46 (largest has 4253 nodes)
+- Largest strongly connected component: 4081 nodes
+- Dead ends: bbox_edge 144, declared_noexit 22, likely_real 207, suspicious 0, parking 1014
 - Ramp problems: 0; one-way traps: 0 (plus 33 one-way stubs that simply dead-end, counted under dead ends)
-- Defaulted fields: lanes 1997, speed_kph 2599, width 5303
+- Defaulted fields: lanes 1997, speed_kph 2602, width 5342
 
 ## Edge classes
 
 | Class | Edges |
 |---|---|
-| living_street | 11 |
+| living_street | 9 |
 | motorway | 70 |
 | motorway_link | 52 |
-| parking | 1696 |
-| primary | 349 |
+| parking | 1689 |
+| primary | 355 |
 | primary_link | 27 |
-| residential | 1483 |
-| secondary | 785 |
+| residential | 1497 |
+| secondary | 796 |
 | secondary_link | 15 |
-| service | 470 |
-| tertiary | 225 |
+| service | 479 |
+| tertiary | 231 |
 | tertiary_link | 3 |
 | trunk | 7 |
-| unclassified | 120 |
+| unclassified | 122 |
 
 ## Connected components
 
 | Nodes | Edges | Likely cause | Classes | Sample names | Sample way ids |
 |---|---|---|---|---|---|
-| 4212 | 5196 | main network | living_street 10, motorway 65, motorway_link 50, parking 1639, primary 349, primary_link 27, residential 1452, secondary 785, secondary_link 15, service 449, tertiary 225, tertiary_link 3, trunk 7, unclassified 120 | 1 Nelson Street, 2nd Avenue, 3rd Avenue, 4th Avenue, Academy Private, Albert Street, Alexandra Bridge, Allan Place | 4651824, 4852253, 4864286, 4970097, 5023388, 5023504, 5023513, 5023539 |
-| 28 | 31 | cut by bbox edge | parking 13, residential 7, service 11 | Laurel Street, Loretta Avenue North | 76419878, 532069196, 532957429, 680574436, 694104402, 738307856, 738307857, 738307858 |
+| 4253 | 5240 | main network | living_street 8, motorway 65, motorway_link 50, parking 1634, primary 355, primary_link 27, residential 1467, secondary 796, secondary_link 15, service 460, tertiary 231, tertiary_link 3, trunk 7, unclassified 122 | 1 Nelson Street, 4th Avenue, Academy Private, Albert Street, Alexandra Bridge, Allan Place, Allendale Private, Anderson Street | 4651824, 4852253, 4864286, 4970097, 5023388, 5023504, 5023513, 5023539 |
 | 19 | 18 | cut by bbox edge | parking 3, residential 8, service 7 | City Centre Avenue, Spruce Street West, Tuscan Private | 76422863, 76423710, 76424064, 484816102, 539939275, 680598004, 688779336, 714792395 |
+| 18 | 20 | cut by bbox edge | parking 11, residential 5, service 4 | Laurel Street, Loretta Avenue North | 76419878, 532069196, 532957429, 680574436, 694104402, 1310620247, 1310620248, 1310620251 |
 | 8 | 7 | cut by bbox edge | motorway 5, motorway_link 2 | Pont Macdonald-Cartier Bridge | 76419271, 76423554, 216955090, 621115407, 1443196960, 1443196961, 1443196962 |
 | 6 | 5 | cut by bbox edge | parking 5 | - | 681974180, 681974181, 834841319 |
 | 6 | 5 | cut by bbox edge | parking 5 | - | 152627343, 1502698624 |
@@ -54,6 +54,7 @@
 | 2 | 1 | cut by bbox edge | residential 1 | Echo Drive | 76730671 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 804759057 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 1310620256 |
+| 2 | 1 | cut by bbox edge | residential 1 | Rue Wright | 993686598 |
 | 2 | 1 | cut by bbox edge | service 1 | - | 1557864781 |
 | 2 | 1 | cut by bbox edge | living_street 1 | Walnut Court | 305081740 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 429538867 |
@@ -66,7 +67,12 @@
 | 2 | 1 | cut by bbox edge | parking 1 | - | 681869344 |
 | 2 | 1 | isolated island | parking 1 | - | 1237878328 |
 | 2 | 1 | isolated island | parking 1 | - | 1237875300 |
+| 2 | 1 | connector filtered out (access=no) | service 1 | - | 1593196112 |
 | 2 | 1 | isolated island | service 1 | - | 1494127368 |
+| 2 | 1 | connector filtered out (access=no) | service 1 | - | 1593196111 |
+| 2 | 1 | connector filtered out (access=no) | service 1 | - | 1593196113 |
+| 2 | 1 | connector filtered out (access=no) | service 1 | - | 1593196114 |
+| 2 | 1 | connector filtered out (access=no) | service 1 | - | 1593196115 |
 | 2 | 1 | isolated island | parking 1 | - | 681424135 |
 | 2 | 1 | isolated island | parking 1 | - | 1090887527 |
 | 2 | 1 | isolated island | parking 1 | - | 1090887528 |
@@ -77,7 +83,7 @@
 
 144 entries; listed in the JSON report only.
 
-### declared_noexit (21)
+### declared_noexit (22)
 
 | Node | Way | Class | Name |
 |---|---|---|---|
@@ -96,6 +102,7 @@
 | 901059299 | 76423020 | residential | Perkins Street |
 | 901060184 | 76422617 | residential | Cambridge Street South |
 | 901064767 | 881130912 | residential | Balsam Street |
+| 901212880 | 76442142 | residential | Prudhomme Private |
 | 901216399 | 461153741 | residential | Concord Street South |
 | 901218320 | 362343327 | residential | Hawthorne Avenue |
 | 901222949 | 76730466 | residential | Letchworth Road |
@@ -103,15 +110,15 @@
 | 9108026540 | 690791008 | service | - |
 | 9108026541 | 690791007 | service | - |
 
-### likely_real (198)
+### likely_real (207)
 
-198 entries; listed in the JSON report only.
+207 entries; listed in the JSON report only.
 
 ### suspicious (0)
 
 none
 
-### parking (1010)
+### parking (1014)
 
 | Node | Way | Class | Name |
 |---|---|---|---|
@@ -214,7 +221,6 @@ none
 | 11778878294 | 1268220108 | parking | - |
 | 11901295478 | 1282487451 | parking | - |
 | 11901295482 | 1282487452 | parking | - |
-| 11901295490 | 1282487453 | parking | - |
 | 11901336199 | 1282487457 | parking | - |
 | 11901336200 | 1282487457 | parking | - |
 | 11918432107 | 1284708748 | parking | - |
@@ -282,6 +288,7 @@ none
 | 12801690247 | 1382702947 | parking | - |
 | 12801690250 | 1382702948 | parking | - |
 | 12801690253 | 1382702949 | parking | - |
+| 12895989396 | 1594180067 | parking | - |
 | 1305863152 | 115630373 | parking | - |
 | 13060180123 | 1421219505 | parking | - |
 | 1309617629 | 116045980 | parking | - |
@@ -294,7 +301,19 @@ none
 | 14173490250 | 1558126543 | parking | - |
 | 1417638490 | 128240426 | parking | - |
 | 1417643964 | 128241130 | parking | - |
+| 14185565669 | 1559382747 | parking | - |
+| 14190791287 | 1560055727 | parking | - |
+| 14209760351 | 1561761237 | parking | - |
 | 14307154752 | 1240128792 | parking | - |
+| 14381554234 | 1579899620 | parking | - |
+| 14421159143 | 1585023852 | parking | - |
+| 14421159146 | 1585023853 | parking | - |
+| 14424814304 | 1585594491 | parking | - |
+| 14425604401 | 1585672442 | parking | - |
+| 14426050683 | 1585716668 | parking | - |
+| 14426091803 | 1585721298 | parking | - |
+| 14431931406 | 1586660863 | parking | - |
+| 14431931407 | 1586660864 | parking | - |
 | 1451076589 | 131905190 | parking | - |
 | 1451078658 | 131905463 | parking | - |
 | 1654326748 | 152627343 | parking | - |
@@ -405,7 +424,6 @@ none
 | 5629705535 | 589546129 | parking | - |
 | 5629705537 | 745404895 | parking | - |
 | 5629705540 | 589546127 | parking | - |
-| 5629705541 | 745404894 | parking | - |
 | 5629705547 | 589546130 | parking | - |
 | 5629705549 | 589546131 | parking | - |
 | 5629705551 | 589546132 | parking | - |
@@ -475,7 +493,6 @@ none
 | 6248007586 | 751115420 | parking | - |
 | 6248007587 | 584955021 | parking | - |
 | 6316126481 | 674434712 | parking | - |
-| 6316126483 | 674434713 | parking | - |
 | 6343029691 | 677425819 | parking | - |
 | 6343096174 | 677433585 | parking | - |
 | 6370633948 | 680383868 | parking | - |
@@ -608,8 +625,6 @@ none
 | 6586705262 | 701335480 | parking | - |
 | 6586705264 | 701335481 | parking | - |
 | 6586705274 | 701335483 | parking | - |
-| 6586705289 | 701335487 | parking | - |
-| 6586705291 | 701335488 | parking | - |
 | 6586705301 | 701335490 | parking | - |
 | 6586705302 | 701335491 | parking | - |
 | 6596914769 | 702486916 | parking | - |
@@ -662,8 +677,6 @@ none
 | 6872025444 | 733729460 | parking | - |
 | 6872026586 | 733729471 | parking | - |
 | 6881965406 | 734831813 | parking | - |
-| 6913342030 | 738307857 | parking | - |
-| 6913342032 | 738307858 | parking | - |
 | 6937370248 | 740990642 | parking | - |
 | 6937370251 | 740990643 | parking | - |
 | 6937370254 | 740990644 | parking | - |
@@ -755,7 +768,6 @@ none
 | 6960505657 | 743693738 | parking | - |
 | 6960505660 | 743693739 | parking | - |
 | 6960505689 | 743693748 | parking | - |
-| 6961249816 | 681424125 | parking | - |
 | 6961249825 | 743770735 | parking | - |
 | 6961249828 | 743770736 | parking | - |
 | 6961249842 | 743770739 | parking | - |
@@ -789,7 +801,6 @@ none
 | 6961266841 | 743770772 | parking | - |
 | 6961266844 | 743770773 | parking | - |
 | 6961266847 | 743770774 | parking | - |
-| 6961266849 | 743770775 | parking | - |
 | 6961266851 | 1516248751 | parking | - |
 | 6961266860 | 743770777 | parking | - |
 | 6961266863 | 743770778 | parking | - |
@@ -1136,7 +1147,7 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 ## Junction clusters
 
-- 289 merged junctions; each road keeps its own line through them. Largest arm offsets from the centroid:
+- 291 merged junctions; each road keeps its own line through them. Largest arm offsets from the centroid:
   - c6491645572 (OSM 901054897, 6491645572, 6491645579, 6491645584): 21.301 m
   - c7283468612 (OSM 901059649, 7283468612, 7283468684, 7283468904): 20.594 m
   - c7029411108 (OSM 7029411108, 7029411111, 7029411114, 7029411117, 7029411120, 7029411123, 7029411126, 7029411129): 20.241 m
@@ -1154,27 +1165,27 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 ## Barriers
 
-- curb 4082, parapet 107, guardrail 40, median 42, soundwall 25, roadblock 176
+- curb 4128, parapet 107, guardrail 40, median 42, soundwall 25, roadblock 176
 
 ## Retaining walls
 
-- 104 walls, 3116.2 m in all, the tallest 8.0 m (2846 of 219518 edge stations)
-- 14 tops lowered to the ground behind them (the fill was kept off another road's grading or a building)
+- 103 walls, 3073.1 m in all, the tallest 8.0 m (2814 of 220890 edge stations)
+- 13 tops lowered to the ground behind them (the fill was kept off another road's grading or a building)
 
 ## Buildings
 
-- Footprints written: 13322; height from tag/levels/default: {'levels': 1894, 'default': 11409, 'tag': 18}
-- With an entrance: 13218; by source: {'osm': 122, 'house_hint': 6470, 'storefront': 1029, 'street': 5597, 'override': 0}
-- Without an entrance: 104
-- Reserved wall spans by kind: {'garage_portal': 26, 'entrance': 13218, 'storefront': 3907}
-- Overlapping spans trimmed or dropped (warning): 1074
-- Facade styles: brick_row 476, stone_heritage 51, apartment_block 1547, office_glass 88, office_precast 589, institutional 228, industrial 328, house 10015
-- Facade sources: tag 158, use 9650, place 3301, override 0, default 213
+- Footprints written: 13323; height from tag/levels/default: {'levels': 1907, 'default': 11398, 'tag': 17}
+- With an entrance: 13221; by source: {'osm': 122, 'house_hint': 6470, 'storefront': 1032, 'street': 5597, 'override': 0}
+- Without an entrance: 102
+- Reserved wall spans by kind: {'garage_portal': 144, 'entrance': 13221, 'storefront': 3921}
+- Overlapping spans trimmed or dropped (warning): 1089
+- Facade styles: brick_row 477, stone_heritage 51, apartment_block 1550, office_glass 93, office_precast 586, institutional 228, industrial 326, house 10012
+- Facade sources: tag 158, use 9649, place 3305, override 0, default 211
 
 ## Elevation
 
 - Road height range: 41.518 m to 81.2 m
-- Bridge/tunnel (fixed) vertices: 291; approach vertices raised or lowered to meet them: 560
+- Bridge/tunnel (fixed) vertices: 291; approach vertices raised or lowered to meet them: 561
 - Conflicting bridge constraints: 15; bridge chains without a ground anchor: 0
 - Vertices under a bridge footprint refilled from neighbours (DTM keeps decks): 266
 - Worst residual grade: 0.2728; edges still over their class limit: 11
