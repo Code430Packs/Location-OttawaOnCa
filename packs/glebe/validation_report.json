@@ -8289,7 +8289,7 @@
    "reserved_conflicts": 186,
    "reserved_spans": {
     "entrance": 6405,
-    "garage_portal": 1,
+    "garage_portal": 3,
     "storefront": 745
    },
    "skipped": [],
@@ -8332,9 +8332,9 @@
   "oneway_dead_ends": 0,
   "parking": {
    "bays": 126,
-   "door_tier": 3,
+   "door_tier": 4,
    "garage_tier": 2,
-   "garages": 5,
+   "garages": 6,
    "kinds": {
     "multi-storey": 3,
     "street_side": 13,

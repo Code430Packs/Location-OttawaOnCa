@@ -1166,8 +1166,8 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 - Footprints written: 13322; height from tag/levels/default: {'levels': 1894, 'default': 11409, 'tag': 18}
 - With an entrance: 13218; by source: {'osm': 122, 'house_hint': 6470, 'storefront': 1029, 'street': 5597, 'override': 0}
 - Without an entrance: 104
-- Reserved wall spans by kind: {'garage_portal': 26, 'entrance': 13218, 'storefront': 3907}
-- Overlapping spans trimmed or dropped (warning): 1074
+- Reserved wall spans by kind: {'garage_portal': 142, 'entrance': 13218, 'storefront': 3907}
+- Overlapping spans trimmed or dropped (warning): 1085
 - Facade styles: brick_row 476, stone_heritage 51, apartment_block 1547, office_glass 88, office_precast 589, institutional 228, industrial 328, house 10015
 - Facade sources: tag 158, use 9650, place 3301, override 0, default 213
 

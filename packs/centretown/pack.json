@@ -7,7 +7,7 @@
   "Code 430 contributors"
  ],
  "build": {
-  "importer": "6532c8465718",
+  "importer": "5363a03594ce",
   "inputs": {
    "bridges": "2026-10-22T19:43:55Z",
    "buildings": "2026-10-22T19:42:51Z",
@@ -51,5 +51,5 @@
  "name": "Ottawa Centretown",
  "schema_version": 0,
  "type": "map",
- "version": "0.10.0"
+ "version": "0.11.0"
 }

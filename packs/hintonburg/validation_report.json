@@ -5305,10 +5305,10 @@
     "semi": 180,
     "terrace": 328
    },
-   "reserved_conflicts": 194,
+   "reserved_conflicts": 195,
    "reserved_spans": {
     "entrance": 3727,
-    "garage_portal": 4,
+    "garage_portal": 26,
     "storefront": 588
    },
    "skipped": [],
@@ -5352,9 +5352,9 @@
   "oneway_dead_ends": 4,
   "parking": {
    "bays": 238,
-   "door_tier": 2,
+   "door_tier": 8,
    "garage_tier": 1,
-   "garages": 3,
+   "garages": 9,
    "kinds": {
     "multi-storey": 3,
     "street_side": 3,
