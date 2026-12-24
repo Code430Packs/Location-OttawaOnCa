@@ -1,11 +1,11 @@
 # Road network validation: Ottawa Hintonburg
 
-- Nodes: 1545, edges: 1888, total length: 100.881 km
-- Connected components: 20 (largest has 908 nodes)
-- Largest strongly connected component: 852 nodes
-- Dead ends: bbox_edge 103, declared_noexit 9, likely_real 59, suspicious 0, parking 283
+- Nodes: 1549, edges: 1890, total length: 100.58 km
+- Connected components: 19 (largest has 914 nodes)
+- Largest strongly connected component: 858 nodes
+- Dead ends: bbox_edge 103, declared_noexit 8, likely_real 59, suspicious 0, parking 290
 - Ramp problems: 0; one-way traps: 0 (plus 4 one-way stubs that simply dead-end, counted under dead ends)
-- Defaulted fields: lanes 736, speed_kph 825, width 1888
+- Defaulted fields: lanes 742, speed_kph 833, width 1890
 
 ## Edge classes
 
@@ -14,13 +14,13 @@
 | living_street | 6 |
 | motorway | 18 |
 | motorway_link | 24 |
-| parking | 510 |
-| primary | 27 |
+| parking | 523 |
+| primary | 26 |
 | primary_link | 9 |
-| residential | 560 |
-| secondary | 249 |
+| residential | 557 |
+| secondary | 247 |
 | secondary_link | 4 |
-| service | 288 |
+| service | 283 |
 | tertiary | 53 |
 | trunk | 29 |
 | trunk_link | 12 |
@@ -30,7 +30,7 @@
 
 | Nodes | Edges | Likely cause | Classes | Sample names | Sample way ids |
 |---|---|---|---|---|---|
-| 908 | 1156 | main network | living_street 1, motorway 18, motorway_link 24, parking 284, primary 27, primary_link 9, residential 391, secondary 183, secondary_link 3, service 186, tertiary 22, unclassified 8 | Autoroute Guy-Lafleur, Booth Street, Boulevard Alexandre-Taché, Boulevard Saint-Joseph, Boulevard des Allumettières, Impasse du Cuvier, Pont de la Chaudière, Promenade du Lac-des-Fées | 1315581, 9589680, 9896832, 9896843, 9896892, 9896966, 9896995, 9897006 |
+| 914 | 1159 | main network | living_street 1, motorway 18, motorway_link 24, parking 298, primary 26, primary_link 9, residential 388, secondary 181, secondary_link 3, service 181, tertiary 22, unclassified 8 | Autoroute Guy-Lafleur, Booth Street, Boulevard Alexandre-Taché, Boulevard Saint-Joseph, Boulevard des Allumettières, Impasse du Cuvier, Pont de la Chaudière, Promenade du Lac-des-Fées | 1315581, 9589680, 9896832, 9896843, 9896892, 9896966, 9896995, 9897006 |
 | 581 | 694 | cut by bbox edge | parking 207, residential 158, secondary 66, secondary_link 1, service 99, tertiary 31, trunk 29, trunk_link 12, unclassified 91 | Albert Street, Armstrong Street, Bayswater Avenue, Bayview Station Road, Breezehill Avenue North, Bullman Street, Burnside Avenue, Carruthers Avenue | 4852253, 39451252, 64880469, 76417603, 76417606, 76417707, 76417713, 76417735 |
 | 8 | 7 | cut by bbox edge | residential 6, service 1 | Rue Edgar-Chénier, Rue Saint-Henri, Rue Saint-Hyacinthe | 10319862, 39421978, 197067071, 455744982 |
 | 7 | 6 | cut by bbox edge | residential 4, service 2 | Chaudière Private | 207595979, 551942811, 551942815, 594753553, 1447769240 |
@@ -49,7 +49,6 @@
 | 2 | 1 | cut by bbox edge | parking 1 | - | 693578293 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 701099225 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 752026260 |
-| 2 | 1 | cut by bbox edge | parking 1 | - | 1560055728 |
 
 ## Dead ends
 
@@ -57,12 +56,11 @@
 
 103 entries; listed in the JSON report only.
 
-### declared_noexit (9)
+### declared_noexit (8)
 
 | Node | Way | Class | Name |
 |---|---|---|---|
 | 112401142 | 1358236375 | unclassified | Rue Wìgwàs |
-| 112431256 | 12374138 | residential | Rue du Chanoine-Carrière |
 | 1205617993 | 104491839 | residential | Rue Sainte-Bernadette |
 | 1205729173 | 334582796 | residential | Rue Charles-Bagot |
 | 1236348529 | 107602616 | residential | Hintonburg Place |
@@ -79,7 +77,7 @@
 
 none
 
-### parking (283)
+### parking (290)
 
 | Node | Way | Class | Name |
 |---|---|---|---|
@@ -114,7 +112,6 @@ none
 | 0 | 694104402 | parking | - |
 | 0 | 701099225 | parking | - |
 | 0 | 752026260 | parking | - |
-| 14190791290 | 1560055728 | parking | - |
 | 1124860808 | 97094182 | parking | - |
 | 11284579247 | 1217873589 | parking | - |
 | 11497032327 | 1237763313 | parking | - |
@@ -123,6 +120,7 @@ none
 | 11524101907 | 1240361013 | parking | - |
 | 11620243604 | 1250092552 | parking | - |
 | 11620243607 | 1250092553 | parking | - |
+| 11620243610 | 1250092554 | parking | - |
 | 11620243613 | 1250092555 | parking | - |
 | 11620243616 | 1250092556 | parking | - |
 | 11620243620 | 1250092557 | parking | - |
@@ -173,13 +171,14 @@ none
 | 12647604561 | 1365737448 | parking | - |
 | 1306054455 | 104403018 | parking | - |
 | 1306054483 | 115656783 | parking | - |
-| 1309674581 | 116055349 | parking | - |
 | 1314305615 | 116622279 | parking | - |
 | 1314327971 | 116624786 | parking | - |
 | 1314328053 | 116624783 | parking | - |
 | 13204197171 | 1436607672 | parking | - |
 | 13204197173 | 1436607673 | parking | - |
 | 13204197175 | 1436607674 | parking | - |
+| 13204207906 | 1436607684 | parking | - |
+| 13204207908 | 1436607685 | parking | - |
 | 13526174367 | 1474397368 | parking | - |
 | 1357270557 | 121187584 | parking | - |
 | 13763760802 | 1504037632 | parking | - |
@@ -239,6 +238,12 @@ none
 | 5606026855 | 97094176 | parking | - |
 | 5629747801 | 589550114 | parking | - |
 | 5629747820 | 589550117 | parking | - |
+| 5853855714 | 619459480 | parking | - |
+| 5853855715 | 619459479 | parking | - |
+| 5853855718 | 619459480 | parking | - |
+| 5853855721 | 619459481 | parking | - |
+| 5853855722 | 619459482 | parking | - |
+| 5853855724 | 619459483 | parking | - |
 | 5853855729 | 619459484 | parking | - |
 | 5853855730 | 619459485 | parking | - |
 | 5853855734 | 619459487 | parking | - |
@@ -377,7 +382,7 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 ## Junction clusters
 
-- 92 merged junctions; each road keeps its own line through them. Largest arm offsets from the centroid:
+- 89 merged junctions; each road keeps its own line through them. Largest arm offsets from the centroid:
   - c1314327975 (OSM 80387543, 84758327, 1314327975, 1314328052): 16.232 m
   - c1203185609 (OSM 472497793, 1203185609, 1203185626, 1203185655, 1746681420, 3707404331): 14.883 m
   - c2251075615 (OSM 287909522, 2251075615, 2251075617, 2251075620, 2251075623): 12.931 m
@@ -395,32 +400,32 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 ## Barriers
 
-- curb 1248, parapet 52, median 17, guardrail 12, roadblock 128
+- curb 1244, parapet 52, median 17, guardrail 12, roadblock 128
 
 ## Retaining walls
 
-- 14 walls, 401.3 m in all, the tallest 6.82 m (439 of 82134 edge stations)
+- 14 walls, 401.3 m in all, the tallest 6.82 m (439 of 81560 edge stations)
 - 7 tops lowered to the ground behind them (the fill was kept off another road's grading or a building)
 
 ## Buildings
 
-- Footprints written: 3772; height from tag/levels/default: {'default': 3464, 'levels': 308, 'tag': 2}
-- With an entrance: 3728; by source: {'osm': 36, 'house_hint': 1617, 'storefront': 177, 'street': 1898, 'override': 0}
+- Footprints written: 3771; height from tag/levels/default: {'default': 3470, 'levels': 301, 'tag': 2}
+- With an entrance: 3727; by source: {'osm': 36, 'house_hint': 1619, 'storefront': 177, 'street': 1895, 'override': 0}
 - Without an entrance: 44
-- Reserved wall spans by kind: {'garage_portal': 26, 'entrance': 3728, 'storefront': 588}
+- Reserved wall spans by kind: {'garage_portal': 26, 'entrance': 3727, 'storefront': 588}
 - Overlapping spans trimmed or dropped (warning): 195
-- Facade styles: brick_row 74, stone_heritage 3, apartment_block 613, office_glass 7, office_precast 163, institutional 61, industrial 280, house 2571
-- Facade sources: tag 12, use 2723, place 981, override 0, default 56
+- Facade styles: brick_row 74, stone_heritage 3, apartment_block 610, office_glass 5, office_precast 163, institutional 62, industrial 281, house 2573
+- Facade sources: tag 12, use 2724, place 979, override 0, default 56
 
 ## Elevation
 
 - Road height range: 42.993 m to 83.256 m
-- Bridge/tunnel (fixed) vertices: 98; approach vertices raised or lowered to meet them: 104
+- Bridge/tunnel (fixed) vertices: 97; approach vertices raised or lowered to meet them: 104
 - Conflicting bridge constraints: 1; bridge chains without a ground anchor: 0
-- Vertices under a bridge footprint refilled from neighbours (DTM keeps decks): 130
+- Vertices under a bridge footprint refilled from neighbours (DTM keeps decks): 128
 - Worst residual grade: 0.1202; edges still over their class limit: 4
   w1334530420.0, w457921474.0, w76423548.0, w76423892.0
-- Shared heights: 36 deck and 114 ground vertices; largest step before 0.652 m, left after 0.174 m
+- Shared heights: 36 deck and 110 ground vertices; largest step before 0.652 m, left after 0.174 m
 - Span chains raised again for clearance after sharing: 0
 - Decks short of their clearance over a road: 0
 - Bridges inferred from untagged crossings: 0

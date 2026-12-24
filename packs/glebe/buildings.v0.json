@@ -1209,14 +1209,14 @@
    "facade": {
     "colour": null,
     "source": "place",
-    "style": "apartment_block",
+    "style": "industrial",
     "variant": 2115706180
    },
-   "ground_y": 65.88,
-   "height_m": 12.8,
+   "ground_y": 66.01,
+   "height_m": 6.4,
    "id": "r19545068.0",
    "kind": "construction",
-   "levels": 4.0,
+   "levels": 0.0,
    "material": "",
    "name": "Civic Hospital Parking Garage",
    "osm_id": 19545068,
@@ -1231,8 +1231,8 @@
    "rings": [
     [
      [
-      -1188.68,
-      2738.34
+      -1173.01,
+      2723.41
      ],
      [
       -1183.24,
@@ -1283,34 +1283,46 @@
       2773.54
      ],
      [
-      -1142.24,
-      2767.35
+      -1132.08,
+      2758.02
      ],
      [
-      -1189.44,
-      2743.06
+      -1114.31,
+      2750.16
+     ],
+     [
+      -1127.42,
+      2726.88
+     ],
+     [
+      -1113.17,
+      2719.57
+     ],
+     [
+      -1125.83,
+      2695.7
      ]
     ],
     [
      [
-      -1051.85,
-      2707.08
+      -1047.22,
+      2705.78
      ],
      [
-      -1084.69,
-      2647.81
+      -1080.06,
+      2646.52
      ],
      [
-      -1105.17,
-      2658.79
+      -1100.54,
+      2657.5
      ],
      [
-      -1073.35,
-      2718.6
+      -1068.72,
+      2717.3
      ],
      [
-      -1063.52,
-      2722.44
+      -1058.89,
+      2721.15
      ]
     ]
    ],
@@ -1318,27 +1330,27 @@
    "roof_shape": "",
    "roof_triangles": [
     2,
-    17,
-    18,
-    16,
-    17,
+    20,
+    21,
+    19,
+    20,
     2,
-    16,
+    19,
     2,
     3,
-    16,
+    19,
     3,
     4,
-    16,
+    19,
     4,
     5,
-    16,
+    19,
     5,
     6,
-    16,
+    19,
     6,
     7,
-    16,
+    19,
     7,
     8,
     8,
@@ -1347,41 +1359,50 @@
     8,
     10,
     11,
+    11,
     12,
     13,
+    11,
+    13,
     14,
-    12,
     14,
-    0,
-    12,
-    0,
-    1,
-    12,
-    1,
-    2,
-    12,
-    2,
-    18,
-    12,
-    18,
-    19,
     15,
     16,
-    8,
-    15,
-    8,
-    11,
-    11,
-    12,
+    17,
+    0,
+    1,
+    17,
+    1,
+    2,
+    17,
+    2,
+    21,
+    17,
+    21,
+    22,
+    18,
     19,
+    8,
+    18,
+    8,
     11,
-    19,
-    15
+    11,
+    14,
+    16,
+    16,
+    17,
+    22,
+    22,
+    18,
+    11,
+    22,
+    11,
+    16
    ],
    "roof_vertices": [
     [
-     -1188.68,
-     2738.34
+     -1173.01,
+     2723.41
     ],
     [
      -1183.24,
@@ -1432,32 +1453,44 @@
      2773.54
     ],
     [
-     -1142.24,
-     2767.35
+     -1132.08,
+     2758.02
     ],
     [
-     -1189.44,
-     2743.06
+     -1114.31,
+     2750.16
     ],
     [
-     -1051.85,
-     2707.08
+     -1127.42,
+     2726.88
     ],
     [
-     -1084.69,
-     2647.81
+     -1113.17,
+     2719.57
     ],
     [
-     -1105.17,
-     2658.79
+     -1125.83,
+     2695.7
     ],
     [
-     -1073.35,
-     2718.6
+     -1047.22,
+     2705.78
     ],
     [
-     -1063.52,
-     2722.44
+     -1080.06,
+     2646.52
+    ],
+    [
+     -1100.54,
+     2657.5
+    ],
+    [
+     -1068.72,
+     2717.3
+    ],
+    [
+     -1058.89,
+     2721.15
     ]
    ],
    "shopfront": false
@@ -1599,7 +1632,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "99",
    "osm_id": 102795024,
    "reserved": [
     [
@@ -7115,7 +7148,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "95",
    "osm_id": 164877433,
    "reserved": [
     [
@@ -9069,7 +9102,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "59",
    "osm_id": 227851484,
    "reserved": [
     [
@@ -9194,7 +9227,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "60",
    "osm_id": 227852624,
    "reserved": [
     [
@@ -9459,7 +9492,7 @@
    "kind": "commercial",
    "levels": 3.0,
    "material": "brick",
-   "name": null,
+   "name": "7",
    "osm_id": 227865969,
    "reserved": [
     [
@@ -9570,7 +9603,7 @@
    "kind": "yes",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "4",
    "osm_id": 227866337,
    "reserved": [
     [
@@ -9681,7 +9714,7 @@
    "kind": "greenhouse",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "50",
    "osm_id": 227866904,
    "reserved": [
     [
@@ -10400,7 +10433,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "76",
    "osm_id": 227872946,
    "reserved": [
     [
@@ -10525,7 +10558,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "75",
    "osm_id": 227872947,
    "reserved": [
     [
@@ -11299,7 +11332,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "140",
    "osm_id": 227874341,
    "reserved": [
     [
@@ -11368,7 +11401,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "54",
    "osm_id": 227875833,
    "reserved": [
     [
@@ -12762,13 +12795,13 @@
    "facade": {
     "colour": null,
     "source": "use",
-    "style": "institutional",
+    "style": "office_precast",
     "variant": 3856938515
    },
    "ground_y": 65.2,
    "height_m": 25.6,
    "id": "w232951503.0",
-   "kind": "government",
+   "kind": "commercial",
    "levels": 8.0,
    "material": "",
    "name": "Natural Resources Canada",
@@ -12861,7 +12894,7 @@
     4
    ],
    "roof_vertices": [],
-   "shopfront": false
+   "shopfront": true
   },
   {
    "colour": "",
@@ -12880,13 +12913,13 @@
    "facade": {
     "colour": null,
     "source": "use",
-    "style": "institutional",
+    "style": "office_precast",
     "variant": 3769311382
    },
    "ground_y": 63.88,
    "height_m": 12.8,
    "id": "w232951504.0",
-   "kind": "government",
+   "kind": "commercial",
    "levels": 4.0,
    "material": "",
    "name": "Mapping & Charting Establishment",
@@ -13007,7 +13040,7 @@
     6
    ],
    "roof_vertices": [],
-   "shopfront": false
+   "shopfront": true
   },
   {
    "colour": "",
@@ -13026,13 +13059,13 @@
    "facade": {
     "colour": null,
     "source": "use",
-    "style": "institutional",
+    "style": "office_precast",
     "variant": 3781773985
    },
    "ground_y": 66.39,
    "height_m": 12.8,
    "id": "w232951505.0",
-   "kind": "government",
+   "kind": "commercial",
    "levels": 4.0,
    "material": "",
    "name": "Natural Resources Canada Earth Sciences",
@@ -13118,7 +13151,7 @@
     0
    ],
    "roof_vertices": [],
-   "shopfront": false
+   "shopfront": true
   },
   {
    "colour": "",
@@ -13137,13 +13170,13 @@
    "facade": {
     "colour": null,
     "source": "use",
-    "style": "institutional",
+    "style": "office_precast",
     "variant": 3811570936
    },
    "ground_y": 69.58,
    "height_m": 22.4,
    "id": "w232951506.0",
-   "kind": "government",
+   "kind": "commercial",
    "levels": 7.0,
    "material": "",
    "name": "Natural Resources Canada - Geological Survey of Canada",
@@ -13299,7 +13332,7 @@
     6
    ],
    "roof_vertices": [],
-   "shopfront": false
+   "shopfront": true
   },
   {
    "colour": "",
@@ -13403,7 +13436,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "48",
    "osm_id": 236263197,
    "reserved": [
     [
@@ -13486,7 +13519,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "152",
    "osm_id": 236263485,
    "reserved": [
     [
@@ -14055,7 +14088,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": "Golden Ox Noodles",
+   "name": "Festival of India",
    "osm_id": 237109086,
    "reserved": [
     [
@@ -15799,7 +15832,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "40",
    "osm_id": 242708617,
    "reserved": [
     [
@@ -15868,7 +15901,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "36",
    "osm_id": 242708618,
    "reserved": [
     [
@@ -15937,7 +15970,7 @@
    "kind": "yes",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "37",
    "osm_id": 242708619,
    "reserved": [
     [
@@ -16006,7 +16039,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "34",
    "osm_id": 242708620,
    "reserved": [
     [
@@ -16131,7 +16164,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "39",
    "osm_id": 242708621,
    "reserved": [
     [
@@ -16242,7 +16275,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "45",
    "osm_id": 242708622,
    "reserved": [
     [
@@ -16315,8 +16348,8 @@
    },
    "facade": {
     "colour": null,
-    "source": "default",
-    "style": "house",
+    "source": "place",
+    "style": "institutional",
     "variant": 2014839827
    },
    "ground_y": 80.19,
@@ -16325,7 +16358,7 @@
    "kind": "yes",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "2",
    "osm_id": 242709931,
    "reserved": [
     [
@@ -16450,7 +16483,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "97",
    "osm_id": 242709932,
    "reserved": [
     [
@@ -27273,7 +27306,7 @@
     ],
     "front_edge": 6,
     "party_walls": [],
-    "setback_m": 4.29,
+    "setback_m": 4.28,
     "storeys": 2.0,
     "street": "w589252115.0",
     "type": "terrace"
@@ -28146,7 +28179,7 @@
      0,
      2
     ],
-    "setback_m": 3.8,
+    "setback_m": 3.79,
     "storeys": 2.0,
     "street": "w76420449.0",
     "type": "terrace"
@@ -28886,7 +28919,7 @@
     "party_walls": [
      2
     ],
-    "setback_m": 8.75,
+    "setback_m": 8.74,
     "storeys": 2.0,
     "street": "w436783598.0",
     "type": "semi"
@@ -30359,7 +30392,7 @@
     "party_walls": [],
     "setback_m": 27.36,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "detached"
    },
    "id": "w259458108.0",
@@ -30504,7 +30537,7 @@
    "kind": "yes",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "5",
    "osm_id": 261880643,
    "reserved": [
     [
@@ -40307,7 +40340,7 @@
     "style": "brick_row",
     "variant": 1972762614
    },
-   "ground_y": 71.43,
+   "ground_y": 71.59,
    "height_m": 3.2,
    "id": "w305186012.0",
    "kind": "retail",
@@ -40319,7 +40352,13 @@
     [
      0,
      0.0,
-     6.312289,
+     6.159012,
+     "storefront"
+    ],
+    [
+     0,
+     6.159012,
+     12.318023,
      "storefront"
     ],
     [
@@ -40357,19 +40396,13 @@
      25.832405,
      34.443206,
      "storefront"
-    ],
-    [
-     6,
-     0.0,
-     6.005738,
-     "storefront"
     ]
    ],
    "rings": [
     [
      [
-      879.51,
-      2833.27
+      881.68,
+      2838.87
      ],
      [
       877.24,
@@ -40390,31 +40423,24 @@
      [
       884.18,
       2837.45
-     ],
-     [
-      881.68,
-      2838.87
      ]
     ]
    ],
    "roof_levels": 0.0,
    "roof_shape": "",
    "roof_triangles": [
-    5,
-    6,
-    0,
+    4,
     5,
     0,
+    4,
+    0,
     1,
-    5,
+    4,
     1,
     2,
-    5,
+    4,
     2,
-    3,
-    5,
-    3,
-    4
+    3
    ],
    "roof_vertices": [],
    "shopfront": true
@@ -63018,7 +63044,7 @@
     "party_walls": [
      4
     ],
-    "setback_m": 5.96,
+    "setback_m": 5.95,
     "storeys": 2.0,
     "street": "w589252115.0",
     "type": "semi"
@@ -285105,7 +285131,7 @@
     "party_walls": [],
     "setback_m": 13.2,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859154.0",
@@ -285186,7 +285212,7 @@
     "party_walls": [],
     "setback_m": 14.6,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859155.0",
@@ -285323,7 +285349,7 @@
     "party_walls": [],
     "setback_m": 14.81,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859156.0",
@@ -287068,7 +287094,7 @@
     "party_walls": [],
     "setback_m": 14.94,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859170.0",
@@ -287198,7 +287224,7 @@
     "party_walls": [],
     "setback_m": 14.55,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859171.0",
@@ -287335,7 +287361,7 @@
     "party_walls": [],
     "setback_m": 19.07,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859172.0",
@@ -287444,7 +287470,7 @@
     "party_walls": [],
     "setback_m": 21.64,
     "storeys": 1.5,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "cottage"
    },
    "id": "w478859173.0",
@@ -287581,7 +287607,7 @@
     "party_walls": [],
     "setback_m": 24.43,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859174.0",
@@ -288424,7 +288450,7 @@
     "party_walls": [],
     "setback_m": 32.6,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859181.0",
@@ -288533,7 +288559,7 @@
     "party_walls": [],
     "setback_m": 33.75,
     "storeys": 2.0,
-    "street": "w76420486.0",
+    "street": "w76420486.1",
     "type": "detached"
    },
    "id": "w478859182.0",
@@ -288670,7 +288696,7 @@
     "party_walls": [],
     "setback_m": 42.08,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "detached"
    },
    "id": "w478859183.0",
@@ -288779,7 +288805,7 @@
     "party_walls": [],
     "setback_m": 40.17,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "detached"
    },
    "id": "w478859184.0",
@@ -290494,7 +290520,7 @@
     "party_walls": [],
     "setback_m": 43.1,
     "storeys": 2.0,
-    "street": "w76420486.2",
+    "street": "w76420486.3",
     "type": "detached"
    },
    "id": "w478859197.0",
@@ -291580,7 +291606,7 @@
     "party_walls": [],
     "setback_m": 33.55,
     "storeys": 2.0,
-    "street": "w76420486.3",
+    "street": "w76420486.4",
     "type": "detached"
    },
    "id": "w478859205.0",
@@ -291745,7 +291771,7 @@
     "party_walls": [],
     "setback_m": 30.73,
     "storeys": 2.0,
-    "street": "w76420486.3",
+    "street": "w76420486.4",
     "type": "detached"
    },
    "id": "w478859206.0",
@@ -291938,7 +291964,7 @@
     "party_walls": [],
     "setback_m": 26.89,
     "storeys": 1.5,
-    "street": "w76420486.5",
+    "street": "w76420486.6",
     "type": "cottage"
    },
    "id": "w478859207.0",
@@ -292033,7 +292059,7 @@
     "party_walls": [],
     "setback_m": 23.68,
     "storeys": 2.0,
-    "street": "w76420486.5",
+    "street": "w76420486.6",
     "type": "detached"
    },
    "id": "w478859208.0",
@@ -292989,7 +293015,7 @@
     "party_walls": [],
     "setback_m": 22.24,
     "storeys": 1.0,
-    "street": "w76420486.5",
+    "street": "w76420486.6",
     "type": "bungalow"
    },
    "id": "w478859215.0",
@@ -293212,7 +293238,7 @@
     ],
     "setback_m": 14.32,
     "storeys": 2.0,
-    "street": "w76420486.5",
+    "street": "w76420486.6",
     "type": "semi"
    },
    "id": "w478859216.0",
@@ -293365,7 +293391,7 @@
     ],
     "setback_m": 19.02,
     "storeys": 2.0,
-    "street": "w76420486.5",
+    "street": "w76420486.6",
     "type": "semi"
    },
    "id": "w478859217.0",
@@ -294737,7 +294763,7 @@
     "party_walls": [],
     "setback_m": 17.63,
     "storeys": 2.0,
-    "street": "w76420486.5",
+    "street": "w76420486.6",
     "type": "detached"
    },
    "id": "w478859229.0",
@@ -295769,7 +295795,7 @@
     "party_walls": [],
     "setback_m": 17.92,
     "storeys": 1.0,
-    "street": "w76420486.5",
+    "street": "w76420486.6",
     "type": "bungalow"
    },
    "id": "w478859237.0",
@@ -297363,7 +297389,7 @@
     "party_walls": [],
     "setback_m": 16.03,
     "storeys": 1.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "bungalow"
    },
    "id": "w478859247.0",
@@ -297500,7 +297526,7 @@
     "party_walls": [],
     "setback_m": 15.76,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "detached"
    },
    "id": "w478859248.0",
@@ -297651,7 +297677,7 @@
     "party_walls": [],
     "setback_m": 18.99,
     "storeys": 1.5,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "cottage"
    },
    "id": "w478859249.0",
@@ -297802,7 +297828,7 @@
     "party_walls": [],
     "setback_m": 20.37,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "detached"
    },
    "id": "w478859250.0",
@@ -297911,7 +297937,7 @@
     "party_walls": [],
     "setback_m": 20.94,
     "storeys": 1.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "bungalow"
    },
    "id": "w478859251.0",
@@ -298761,7 +298787,7 @@
     "party_walls": [],
     "setback_m": 23.91,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "detached"
    },
    "id": "w478859257.0",
@@ -298872,7 +298898,7 @@
     ],
     "setback_m": 28.61,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "semi"
    },
    "id": "w478859258.0",
@@ -299067,7 +299093,7 @@
     ],
     "setback_m": 31.37,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "semi"
    },
    "id": "w478859259.0",
@@ -299232,7 +299258,7 @@
     "party_walls": [],
     "setback_m": 33.15,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "detached"
    },
    "id": "w478859260.0",
@@ -301188,7 +301214,7 @@
     "party_walls": [],
     "setback_m": 36.33,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "detached"
    },
    "id": "w478859276.0",
@@ -301269,7 +301295,7 @@
     "party_walls": [],
     "setback_m": 36.16,
     "storeys": 1.5,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "cottage"
    },
    "id": "w478859277.0",
@@ -301408,7 +301434,7 @@
     ],
     "setback_m": 37.85,
     "storeys": 2.0,
-    "street": "w76420486.6",
+    "street": "w76420486.7",
     "type": "semi"
    },
    "id": "w478859278.0",
@@ -334047,7 +334073,7 @@
     ],
     "setback_m": 32.69,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w478859556.0",
@@ -337111,7 +337137,7 @@
     ],
     "setback_m": 33.93,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w478859578.0",
@@ -337558,7 +337584,7 @@
     ],
     "setback_m": 56.93,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w478859581.0",
@@ -410008,47 +410034,57 @@
   {
    "colour": "",
    "entrance": {
-    "edge": 5,
+    "edge": 3,
     "outward": [
-     0.332504,
-     0.943102
+     0.334218,
+     0.942496
     ],
     "point": [
-     -542.82,
-     1976.355
+     -538.1,
+     1975.97
     ],
-    "source": "storefront"
+    "source": "house_hint"
    },
    "facade": {
     "colour": null,
     "source": "use",
-    "style": "brick_row",
+    "style": "house",
     "variant": 2348369710
    },
    "ground_y": 74.86,
-   "height_m": 6.4,
+   "height_m": 6.0,
+   "house": {
+    "door": [
+     -538.1,
+     1975.97
+    ],
+    "front_edge": 3,
+    "party_walls": [
+     0,
+     7,
+     8
+    ],
+    "setback_m": 3.37,
+    "storeys": 2.0,
+    "street": "w76420169.1",
+    "type": "terrace"
+   },
    "id": "w479507035.0",
-   "kind": "retail",
+   "kind": "house",
    "levels": 0.0,
    "material": "",
    "name": "Hogan's Food Store",
    "osm_id": 479507035,
    "reserved": [
     [
-     5,
-     0.0,
-     1.881174,
-     "storefront"
-    ],
-    [
-     5,
-     1.881174,
-     3.081174,
+     3,
+     0.301387,
+     1.501387,
      "entrance"
     ],
     [
      5,
-     3.081174,
+     0.0,
      4.962348,
      "storefront"
     ]
@@ -415599,27 +415635,42 @@
   {
    "colour": "",
    "entrance": {
-    "edge": 6,
+    "edge": 8,
     "outward": [
-     -0.379426,
-     -0.925222
+     0.924154,
+     -0.382021
     ],
     "point": [
-     -670.9475,
-     1980.5925
+     -664.87,
+     1983.51
     ],
-    "source": "storefront"
+    "source": "house_hint"
    },
    "facade": {
     "colour": null,
     "source": "use",
-    "style": "brick_row",
+    "style": "house",
     "variant": 1484111005
    },
    "ground_y": 74.87,
-   "height_m": 6.4,
+   "height_m": 6.0,
+   "house": {
+    "door": [
+     -664.87,
+     1983.51
+    ],
+    "front_edge": 8,
+    "party_walls": [
+     0,
+     4
+    ],
+    "setback_m": 3.63,
+    "storeys": 2.0,
+    "street": "w76422105.4",
+    "type": "terrace"
+   },
    "id": "w479507083.0",
-   "kind": "retail",
+   "kind": "house",
    "levels": 0.0,
    "material": "",
    "name": "Abbas Grocery",
@@ -415628,20 +415679,14 @@
     [
      6,
      7.603581,
-     10.805372,
-     "storefront"
-    ],
-    [
-     6,
-     10.805372,
-     12.005372,
-     "entrance"
-    ],
-    [
-     6,
-     12.005372,
      15.207162,
      "storefront"
+    ],
+    [
+     8,
+     4.390008,
+     5.590008,
+     "entrance"
     ]
    ],
    "rings": [
@@ -618269,7 +618314,7 @@
    "kind": "garage",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "77",
    "osm_id": 482478965,
    "reserved": [
     [
@@ -618463,7 +618508,7 @@
    "kind": "garage",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "47",
    "osm_id": 482478968,
    "reserved": [
     [
@@ -676842,7 +676887,7 @@
    "kind": "shed",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "32",
    "osm_id": 491023052,
    "reserved": [
     [
@@ -755882,7 +755927,7 @@
     "variant": 3738099379
    },
    "ground_y": 74.76,
-   "height_m": 5.8,
+   "height_m": 6.0,
    "house": {
     "door": [
      -534.55,
@@ -755890,12 +755935,14 @@
     ],
     "front_edge": 7,
     "party_walls": [
-     1
+     0,
+     1,
+     8
     ],
     "setback_m": 3.83,
     "storeys": 2.0,
     "street": "w76420169.1",
-    "type": "semi"
+    "type": "terrace"
    },
    "id": "w589533371.0",
    "kind": "house",
@@ -756000,7 +756047,7 @@
     "variant": 3699925226
    },
    "ground_y": 74.83,
-   "height_m": 5.8,
+   "height_m": 6.0,
    "house": {
     "door": [
      -549.74,
@@ -756008,12 +756055,13 @@
     ],
     "front_edge": 3,
     "party_walls": [
+     0,
      8
     ],
     "setback_m": 6.12,
     "storeys": 2.0,
     "street": "w76422617.5",
-    "type": "semi"
+    "type": "terrace"
    },
    "id": "w589533372.0",
    "kind": "house",
@@ -756811,7 +756859,7 @@
     "variant": 2259537637
    },
    "ground_y": 75.21,
-   "height_m": 5.8,
+   "height_m": 6.0,
    "house": {
     "door": [
      -661.81,
@@ -756824,7 +756872,7 @@
     "setback_m": 4.8,
     "storeys": 2.0,
     "street": "w76422105.4",
-    "type": "semi"
+    "type": "terrace"
    },
    "id": "w589533381.0",
    "kind": "house",
@@ -756922,7 +756970,7 @@
     "variant": 2234063499
    },
    "ground_y": 74.11,
-   "height_m": 5.8,
+   "height_m": 6.0,
    "house": {
     "door": [
      -685.21,
@@ -756930,12 +756978,13 @@
     ],
     "front_edge": 1,
     "party_walls": [
-     0
+     0,
+     4
     ],
     "setback_m": 6.72,
     "storeys": 2.0,
     "street": "w76420816.2",
-    "type": "semi"
+    "type": "terrace"
    },
    "id": "w589533383.0",
    "kind": "house",
@@ -757026,7 +757075,7 @@
     "variant": 2154171406
    },
    "ground_y": 74.81,
-   "height_m": 5.8,
+   "height_m": 6.0,
    "house": {
     "door": [
      -662.7,
@@ -757034,12 +757083,13 @@
     ],
     "front_edge": 6,
     "party_walls": [
-     0
+     0,
+     4
     ],
     "setback_m": 3.68,
     "storeys": 2.0,
     "street": "w76422105.4",
-    "type": "semi"
+    "type": "terrace"
    },
    "id": "w589533384.0",
    "kind": "house",
@@ -757384,7 +757434,7 @@
     "variant": 1041344896
    },
    "ground_y": 73.71,
-   "height_m": 5.8,
+   "height_m": 6.0,
    "house": {
     "door": [
      -686.72,
@@ -757397,7 +757447,7 @@
     "setback_m": 6.76,
     "storeys": 2.0,
     "street": "w76420816.2",
-    "type": "semi"
+    "type": "terrace"
    },
    "id": "w589533391.0",
    "kind": "house",
@@ -761479,7 +761529,7 @@
     ],
     "setback_m": 33.42,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419233.0",
@@ -761577,7 +761627,7 @@
     ],
     "setback_m": 30.71,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419234.0",
@@ -761695,7 +761745,7 @@
     ],
     "setback_m": 30.68,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419235.0",
@@ -761821,7 +761871,7 @@
     ],
     "setback_m": 34.25,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419236.0",
@@ -761905,7 +761955,7 @@
     ],
     "setback_m": 34.8,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419237.0",
@@ -761989,7 +762039,7 @@
     ],
     "setback_m": 34.57,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419238.0",
@@ -762079,7 +762129,7 @@
     ],
     "setback_m": 35.08,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419239.0",
@@ -762185,7 +762235,7 @@
     ],
     "setback_m": 58.22,
     "storeys": 2.0,
-    "street": "w76420486.1",
+    "street": "w76420486.2",
     "type": "terrace"
    },
    "id": "w615419240.0",
@@ -798209,13 +798259,13 @@
    "facade": {
     "colour": null,
     "source": "use",
-    "style": "institutional",
+    "style": "office_precast",
     "variant": 1639785945
    },
    "ground_y": 68.78,
    "height_m": 6.4,
    "id": "w674571688.0",
-   "kind": "government",
+   "kind": "commercial",
    "levels": 2.0,
    "material": "",
    "name": "CANMET Mining",
@@ -798525,7 +798575,7 @@
     34
    ],
    "roof_vertices": [],
-   "shopfront": false
+   "shopfront": true
   },
   {
    "colour": "",
@@ -802162,7 +802212,7 @@
    "kind": "yes",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "3",
    "osm_id": 68660962,
    "reserved": [
     [
@@ -806776,7 +806826,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "94",
    "osm_id": 68999452,
    "reserved": [
     [
@@ -809741,8 +809791,8 @@
    },
    "facade": {
     "colour": null,
-    "source": "default",
-    "style": "apartment_block",
+    "source": "place",
+    "style": "institutional",
     "variant": 1235090578
    },
    "ground_y": 83.29,
@@ -809751,7 +809801,7 @@
    "kind": "greenhouse",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "50",
    "osm_id": 768585981,
    "reserved": [
     [
@@ -809855,7 +809905,7 @@
    "kind": "commercial",
    "levels": 0.0,
    "material": "",
-   "name": null,
+   "name": "50",
    "osm_id": 768585982,
    "reserved": [
     [

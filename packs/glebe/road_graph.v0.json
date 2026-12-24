@@ -2161,40 +2161,45 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 33.116,
+   "length_m": 29.998,
    "name": "National Capital Commission Driveway",
    "oneway": true,
    "osm_way_id": 112215391,
    "polyline": [
     [
-     -1032.129,
-     84.713,
-     3311.067
+     -1031.262,
+     84.699,
+     3309.994
     ],
     [
-     -1021.552,
-     84.589,
-     3308.501
+     -1022.134,
+     84.598,
+     3307.374
     ],
     [
-     -1018.303,
+     -1018.695,
+     84.552,
+     3306.182
+    ],
+    [
+     -1015.938,
+     84.527,
+     3305.14
+    ],
+    [
+     -1015.09,
      84.535,
-     3307.777
+     3304.858
     ],
     [
-     -1014.485,
-     84.49,
-     3306.846
+     -1010.701,
+     84.627,
+     3303.419
     ],
     [
-     -1009.324,
-     84.545,
-     3305.885
-    ],
-    [
-     -1000.095,
-     84.706,
-     3304.851
+     -1002.512,
+     84.711,
+     3301.537
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -2220,15 +2225,15 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 38.847,
+   "length_m": 38.855,
    "name": "National Capital Commission Driveway",
    "oneway": true,
    "osm_way_id": 112215401,
    "polyline": [
     [
-     -973.984,
+     -974.001,
      84.327,
-     3290.027
+     3290.024
     ],
     [
      -967.427,
@@ -4621,7 +4626,7 @@
    "lanes_backward": 0,
    "lanes_forward": 2,
    "layer": 0,
-   "length_m": 59.125,
+   "length_m": 59.127,
    "name": "Prince Of Wales Drive",
    "oneway": true,
    "osm_way_id": 1266753414,
@@ -4667,9 +4672,9 @@
      3304.129
     ],
     [
-     -973.19,
+     -973.228,
      84.327,
-     3290.619
+     3290.611
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -4695,65 +4700,40 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 33.275,
+   "length_m": 33.241,
    "name": null,
    "oneway": true,
    "osm_way_id": 1266753415,
    "polyline": [
     [
-     -982.843,
-     84.351,
-     3270.141
+     -982.769,
+     84.346,
+     3269.966
     ],
     [
-     -987.255,
-     84.424,
-     3268.661
+     -990.107,
+     84.456,
+     3268.092
     ],
     [
-     -990.116,
-     84.458,
-     3268.169
+     -995.911,
+     84.509,
+     3268.407
     ],
     [
-     -993.019,
-     84.481,
-     3268.099
+     -1001.354,
+     84.467,
+     3270.426
     ],
     [
-     -995.896,
-     84.511,
-     3268.474
+     -1005.941,
+     84.403,
+     3273.985
     ],
     [
-     -998.69,
-     84.502,
-     3269.272
-    ],
-    [
-     -1001.323,
-     84.469,
-     3270.482
-    ],
-    [
-     -1003.756,
-     84.433,
-     3272.071
-    ],
-    [
-     -1005.918,
-     84.404,
-     3274.008
-    ],
-    [
-     -1007.761,
+     -1010.667,
      84.398,
-     3276.247
-    ],
-    [
-     -1010.523,
-     84.399,
-     3280.889
+     3280.74
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -4779,60 +4759,35 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 27.856,
+   "length_m": 25.349,
    "name": null,
    "oneway": true,
    "osm_way_id": 1266753415,
    "polyline": [
     [
-     -1010.567,
-     84.399,
-     3281.095
+     -1010.748,
+     84.398,
+     3281.116
     ],
     [
-     -1011.214,
-     84.441,
-     3286.116
-    ],
-    [
-     -1011.198,
+     -1011.174,
      84.492,
      3288.672
     ],
     [
-     -1010.836,
-     84.568,
-     3291.208
-    ],
-    [
-     -1010.138,
+     -1010.099,
      84.652,
-     3293.669
+     3293.659
     ],
     [
-     -1009.125,
-     84.709,
-     3296.023
-    ],
-    [
-     -1007.798,
+     -1007.743,
      84.725,
-     3298.223
+     3298.19
     ],
     [
-     -1005.093,
-     84.71,
-     3301.324
-    ],
-    [
-     -1003.181,
-     84.705,
-     3302.886
-    ],
-    [
-     -1000.233,
-     84.706,
-     3304.584
+     -1002.604,
+     84.711,
+     3303.753
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -4858,55 +4813,35 @@
    "lanes_backward": 0,
    "lanes_forward": 2,
    "layer": 0,
-   "length_m": 24.042,
+   "length_m": 23.97,
    "name": null,
    "oneway": true,
    "osm_way_id": 1266753416,
    "polyline": [
     [
-     -972.755,
+     -972.644,
      84.327,
-     3290.62
+     3290.583
     ],
     [
-     -972.776,
-     84.227,
-     3285.998
+     -973.068,
+     84.202,
+     3283.652
     ],
     [
-     -973.084,
-     84.203,
-     3283.651
+     -974.508,
+     84.166,
+     3279.161
     ],
     [
-     -973.667,
+     -976.994,
      84.18,
-     3281.369
+     3275.151
     ],
     [
-     -974.532,
-     84.167,
-     3279.172
-    ],
-    [
-     -975.657,
-     84.164,
-     3277.096
-    ],
-    [
-     -977.033,
-     84.181,
-     3275.184
-    ],
-    [
-     -979.05,
-     84.235,
-     3273.055
-    ],
-    [
-     -982.757,
-     84.351,
-     3270.188
+     -982.436,
+     84.346,
+     3269.858
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -6933,6 +6868,57 @@
    "to": "c9370739423",
    "tunnel": false,
    "width_m": 7.0
+  },
+  {
+   "access": null,
+   "bridge": false,
+   "bus": "",
+   "bus_lane": -1,
+   "class": "service",
+   "control_from": "none",
+   "control_to": "none",
+   "defaulted_fields": [
+    "lanes",
+    "speed_kph",
+    "width"
+   ],
+   "from": "n12865215967",
+   "id": "w1271783815.0",
+   "lanes_backward": 0,
+   "lanes_forward": 1,
+   "layer": 0,
+   "length_m": 21.255,
+   "name": null,
+   "oneway": true,
+   "osm_way_id": 1271783815,
+   "polyline": [
+    [
+     -1096.612,
+     70.432,
+     2857.345
+    ],
+    [
+     -1093.904,
+     70.3,
+     2856.803
+    ],
+    [
+     -1083.232,
+     70.038,
+     2855.71
+    ],
+    [
+     -1075.802,
+     69.963,
+     2855.631
+    ]
+   ],
+   "shoulder_left_m": 0.0,
+   "shoulder_right_m": 0.0,
+   "speed_kph": 20,
+   "to": "n901053069",
+   "tunnel": false,
+   "width_m": 3.5
   },
   {
    "access": null,
@@ -11392,25 +11378,20 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 40.575,
+   "length_m": 17.16,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -282.178,
-     65.808,
-     3444.128
+     -298.601,
+     65.522,
+     3460.14
     ],
     [
-     -297.287,
-     65.598,
-     3456.674
-    ],
-    [
-     -313.389,
-     65.272,
-     3470.056
+     -313.201,
+     65.286,
+     3469.157
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -11436,20 +11417,20 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 18.564,
+   "length_m": 14.445,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -313.389,
-     65.272,
-     3470.056
+     -313.201,
+     65.286,
+     3469.157
     ],
     [
-     -322.455,
-     65.366,
-     3453.856
+     -319.956,
+     65.357,
+     3456.388
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -11475,20 +11456,20 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 19.892,
+   "length_m": 20.609,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -386.724,
-     65.846,
-     3333.639
+     -384.548,
+     65.863,
+     3332.836
     ],
     [
-     -387.021,
-     65.988,
-     3313.749
+     -384.526,
+     66.017,
+     3312.227
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -11514,15 +11495,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 62.179,
+   "length_m": 60.515,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -387.021,
-     65.988,
-     3313.749
+     -384.526,
+     66.017,
+     3312.227
     ],
     [
      -384.5,
@@ -11890,15 +11871,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 14.009,
+   "length_m": 17.565,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -322.455,
-     65.366,
-     3453.856
+     -319.956,
+     65.357,
+     3456.388
     ],
     [
      -332.658,
@@ -11948,7 +11929,7 @@
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 30,
-   "to": "n3071803287",
+   "to": "n5590646581",
    "tunnel": false,
    "width_m": 5.5
   },
@@ -11963,7 +11944,7 @@
    "defaulted_fields": [
     "width"
    ],
-   "from": "n3071803287",
+   "from": "n5590646581",
    "id": "w130332629.21",
    "lanes_backward": 1,
    "lanes_forward": 1,
@@ -12007,7 +11988,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 18.793,
+   "length_m": 16.46,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
@@ -12018,9 +11999,9 @@
      3444.257
     ],
     [
-     -345.787,
-     65.612,
-     3430.81
+     -344.561,
+     65.593,
+     3432.887
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -12046,15 +12027,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 16.165,
+   "length_m": 18.532,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -345.787,
-     65.612,
-     3430.81
+     -344.561,
+     65.593,
+     3432.887
     ],
     [
      -356.699,
@@ -12163,7 +12144,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 21.832,
+   "length_m": 21.079,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
@@ -12174,14 +12155,14 @@
      3392.609
     ],
     [
-     -386.465,
-     65.669,
-     3385.849
+     -384.609,
+     65.676,
+     3386.687
     ],
     [
-     -386.352,
-     65.738,
-     3373.74
+     -384.588,
+     65.755,
+     3373.444
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -12207,20 +12188,20 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 23.983,
+   "length_m": 25.009,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -386.352,
-     65.738,
-     3373.74
+     -384.588,
+     65.755,
+     3373.444
     ],
     [
-     -386.747,
-     65.793,
-     3349.76
+     -384.567,
+     65.83,
+     3348.435
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -12246,20 +12227,20 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 16.121,
+   "length_m": 15.599,
    "name": null,
    "oneway": false,
    "osm_way_id": 130332629,
    "polyline": [
     [
-     -386.747,
-     65.793,
-     3349.76
+     -384.567,
+     65.83,
+     3348.435
     ],
     [
-     -386.724,
-     65.846,
-     3333.639
+     -384.548,
+     65.863,
+     3332.836
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -13434,20 +13415,20 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 38.087,
+   "length_m": 40.17,
    "name": "Prince Of Wales Drive",
    "oneway": true,
    "osm_way_id": 1355835880,
    "polyline": [
     [
-     -1000.233,
-     84.706,
-     3304.584
+     -1001.155,
+     84.711,
+     3302.7
     ],
     [
-     -996.301,
-     84.643,
-     3310.09
+     -995.053,
+     84.612,
+     3312.479
     ],
     [
      -992.879,
@@ -13847,6 +13828,143 @@
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
+   "class": "service",
+   "control_from": "none",
+   "control_to": "none",
+   "defaulted_fields": [
+    "lanes",
+    "speed_kph",
+    "width"
+   ],
+   "from": "n12865215974",
+   "id": "w1389893605.0",
+   "lanes_backward": 0,
+   "lanes_forward": 1,
+   "layer": 0,
+   "length_m": 54.766,
+   "name": null,
+   "oneway": true,
+   "osm_way_id": 1389893605,
+   "polyline": [
+    [
+     -1065.85,
+     67.937,
+     2813.852
+    ],
+    [
+     -1075.23,
+     68.385,
+     2819.902
+    ],
+    [
+     -1076.65,
+     68.487,
+     2822.685
+    ],
+    [
+     -1077.465,
+     68.552,
+     2824.152
+    ],
+    [
+     -1080.014,
+     68.881,
+     2831.105
+    ],
+    [
+     -1082.564,
+     69.219,
+     2838.037
+    ],
+    [
+     -1085.759,
+     69.499,
+     2843.211
+    ],
+    [
+     -1086.994,
+     69.605,
+     2844.735
+    ],
+    [
+     -1090.117,
+     69.88,
+     2847.96
+    ],
+    [
+     -1098.071,
+     70.432,
+     2854.164
+    ]
+   ],
+   "shoulder_left_m": 0.0,
+   "shoulder_right_m": 0.0,
+   "speed_kph": 20,
+   "to": "n12865215967",
+   "tunnel": false,
+   "width_m": 3.5
+  },
+  {
+   "access": null,
+   "bridge": false,
+   "bus": "",
+   "bus_lane": -1,
+   "class": "service",
+   "control_from": "none",
+   "control_to": "none",
+   "defaulted_fields": [
+    "lanes",
+    "speed_kph",
+    "width"
+   ],
+   "from": "n12865215967",
+   "id": "w1389893606.0",
+   "lanes_backward": 1,
+   "lanes_forward": 1,
+   "layer": 0,
+   "length_m": 13.771,
+   "name": null,
+   "oneway": false,
+   "osm_way_id": 1389893606,
+   "polyline": [
+    [
+     -1097.342,
+     70.432,
+     2855.754
+    ],
+    [
+     -1102.554,
+     70.672,
+     2856.564
+    ],
+    [
+     -1103.872,
+     70.742,
+     2856.83
+    ],
+    [
+     -1105.215,
+     70.825,
+     2857.34
+    ],
+    [
+     -1110.548,
+     71.144,
+     2859.393
+    ]
+   ],
+   "shoulder_left_m": 0.0,
+   "shoulder_right_m": 0.0,
+   "speed_kph": 20,
+   "to": "n11810044877",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "access": null,
+   "bridge": false,
+   "bus": "",
+   "bus_lane": -1,
    "class": "unclassified",
    "control_from": "stop",
    "control_to": "none",
@@ -13992,7 +14110,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 20.319,
+   "length_m": 63.826,
    "name": null,
    "oneway": false,
    "osm_way_id": 1441815938,
@@ -14003,97 +14121,15 @@
      3458.877
     ],
     [
-     -226.762,
-     65.318,
-     3467.829
+     -264.642,
+     65.434,
+     3489.277
     ]
    ],
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 20,
-   "to": "n14395190177",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n14395190177",
-   "id": "w1441815938.1",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 19.631,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1441815938,
-   "polyline": [
-    [
-     -226.762,
-     65.318,
-     3467.829
-    ],
-    [
-     -244.381,
-     65.499,
-     3476.487
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "n14395190179",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n14395190179",
-   "id": "w1441815938.2",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 16.752,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1441815938,
-   "polyline": [
-    [
-     -244.381,
-     65.499,
-     3476.487
-    ],
-    [
-     -259.197,
-     65.474,
-     3484.303
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "n11773638497",
+   "to": "n13229846179",
    "tunnel": false,
    "width_m": 7.0
   },
@@ -14377,15 +14413,15 @@
    "lanes_backward": 2,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 68.736,
+   "length_m": 68.534,
    "name": "Champagne Avenue South",
    "oneway": false,
    "osm_way_id": 1485615609,
    "polyline": [
     [
-     -1217.326,
-     64.449,
-     2608.203
+     -1217.406,
+     64.443,
+     2608.019
     ],
     [
      -1225.098,
@@ -14802,12 +14838,12 @@
    ],
    "from": "n903991496",
    "id": "w1532782597.0",
-   "lanes_backward": 0,
-   "lanes_forward": 2,
+   "lanes_backward": 1,
+   "lanes_forward": 1,
    "layer": 0,
-   "length_m": 41.531,
+   "length_m": 70.483,
    "name": "Riverside Drive",
-   "oneway": true,
+   "oneway": false,
    "osm_way_id": 1532782597,
    "polyline": [
     [
@@ -14824,50 +14860,6 @@
      1266.983,
      59.087,
      3550.515
-    ],
-    [
-     1254.381,
-     59.093,
-     3563.319
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 60,
-   "to": "n903993905",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "primary",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "width"
-   ],
-   "from": "n903993905",
-   "id": "w1532782597.1",
-   "lanes_backward": 0,
-   "lanes_forward": 2,
-   "layer": 0,
-   "length_m": 28.952,
-   "name": "Riverside Drive",
-   "oneway": true,
-   "osm_way_id": 1532782597,
-   "polyline": [
-    [
-     1254.381,
-     59.093,
-     3563.319
-    ],
-    [
-     1251.483,
-     59.107,
-     3566.261
     ],
     [
      1249.532,
@@ -15511,265 +15503,6 @@
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n901065757",
-   "id": "w1575950881.0",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 262.792,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1575950881,
-   "polyline": [
-    [
-     -1068.46,
-     68.403,
-     2827.688
-    ],
-    [
-     -1081.69,
-     68.411,
-     2820.695
-    ],
-    [
-     -1224.346,
-     65.969,
-     2750.697
-    ],
-    [
-     -1202.003,
-     66.03,
-     2707.908
-    ],
-    [
-     -1200.009,
-     65.877,
-     2679.761
-    ],
-    [
-     -1200.189,
-     65.887,
-     2667.327
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "n14489119486",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "signals",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n14489119486",
-   "id": "w1575950881.1",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 62.071,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1575950881,
-   "polyline": [
-    [
-     -1200.189,
-     65.887,
-     2667.327
-    ],
-    [
-     -1201.541,
-     65.517,
-     2655.449
-    ],
-    [
-     -1203.404,
-     66.887,
-     2642.2
-    ],
-    [
-     -1211.252,
-     64.648,
-     2622.333
-    ],
-    [
-     -1216.901,
-     64.449,
-     2608.032
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "c31386437",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n14370257514",
-   "id": "w1578228463.0",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 61.489,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1578228463,
-   "polyline": [
-    [
-     1336.804,
-     58.414,
-     3582.468
-    ],
-    [
-     1360.136,
-     58.759,
-     3562.732
-    ],
-    [
-     1369.427,
-     58.981,
-     3568.477
-    ],
-    [
-     1382.049,
-     59.058,
-     3584.0
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "b11",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n14395190178",
-   "id": "w1581854731.0",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 51.778,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1581854731,
-   "polyline": [
-    [
-     -267.543,
-     65.838,
-     3430.178
-    ],
-    [
-     -244.381,
-     65.499,
-     3476.487
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "n14395190179",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "parking",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "speed_kph",
-    "width"
-   ],
-   "from": "n1435817825",
-   "id": "w1581854732.0",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 51.559,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1581854732,
-   "polyline": [
-    [
-     -248.889,
-     62.902,
-     3536.01
-    ],
-    [
-     -251.846,
-     63.605,
-     3525.752
-    ],
-    [
-     -260.815,
-     65.055,
-     3508.387
-    ],
-    [
-     -270.538,
-     65.337,
-     3489.393
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 15,
-   "to": "n7041093020",
-   "tunnel": false,
-   "width_m": 3.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
    "class": "tertiary",
    "control_from": "none",
    "control_to": "none",
@@ -15777,7 +15510,7 @@
     "speed_kph",
     "width"
    ],
-   "from": "b12",
+   "from": "b11",
    "id": "w158611951.0",
    "lanes_backward": 0,
    "lanes_forward": 2,
@@ -15858,225 +15591,6 @@
    "to": "n5648043268",
    "tunnel": false,
    "width_m": 10.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "primary",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "width"
-   ],
-   "from": "n14488808801",
-   "id": "w1594214083.0",
-   "lanes_backward": 0,
-   "lanes_forward": 3,
-   "layer": 0,
-   "length_m": 22.209,
-   "name": "Bronson Avenue",
-   "oneway": true,
-   "osm_way_id": 1594214083,
-   "polyline": [
-    [
-     -136.629,
-     70.752,
-     2719.574
-    ],
-    [
-     -143.023,
-     71.204,
-     2703.131
-    ],
-    [
-     -144.681,
-     71.33,
-     2698.877
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 50,
-   "to": "c901057297",
-   "tunnel": false,
-   "width_m": 10.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n14489119486",
-   "id": "w1594255955.0",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 78.05,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 1594255955,
-   "polyline": [
-    [
-     -1200.189,
-     65.887,
-     2667.327
-    ],
-    [
-     -1178.96,
-     67.104,
-     2666.37
-    ],
-    [
-     -1168.576,
-     67.334,
-     2661.406
-    ],
-    [
-     -1141.338,
-     65.788,
-     2644.748
-    ],
-    [
-     -1132.871,
-     66.286,
-     2634.412
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "n14489119490",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "secondary",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "width"
-   ],
-   "from": "n903992301",
-   "id": "w1596002281.0",
-   "lanes_backward": 0,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 139.611,
-   "name": "Queen Elizabeth Driveway",
-   "oneway": true,
-   "osm_way_id": 1596002281,
-   "polyline": [
-    [
-     688.655,
-     64.411,
-     2612.19
-    ],
-    [
-     662.113,
-     64.574,
-     2615.844
-    ],
-    [
-     655.323,
-     64.619,
-     2616.637
-    ],
-    [
-     649.117,
-     64.644,
-     2617.299
-    ],
-    [
-     649.08,
-     64.644,
-     2617.301
-    ],
-    [
-     642.329,
-     64.689,
-     2617.476
-    ],
-    [
-     634.943,
-     64.743,
-     2617.113
-    ],
-    [
-     627.755,
-     64.771,
-     2616.429
-    ],
-    [
-     619.882,
-     64.779,
-     2615.34
-    ],
-    [
-     613.049,
-     64.753,
-     2613.548
-    ],
-    [
-     606.897,
-     64.733,
-     2611.574
-    ],
-    [
-     599.057,
-     64.738,
-     2608.529
-    ],
-    [
-     591.369,
-     64.672,
-     2605.853
-    ],
-    [
-     583.452,
-     64.626,
-     2603.574
-    ],
-    [
-     576.248,
-     64.591,
-     2602.046
-    ],
-    [
-     568.695,
-     64.553,
-     2601.026
-    ],
-    [
-     559.341,
-     64.466,
-     2600.113
-    ],
-    [
-     551.747,
-     64.432,
-     2600.27
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 40,
-   "to": "n901061667",
-   "tunnel": false,
-   "width_m": 3.5
   },
   {
    "access": null,
@@ -17717,51 +17231,6 @@
    "bus_lane": -1,
    "class": "service",
    "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "width"
-   ],
-   "from": "n6361587680",
-   "id": "w227877705.0",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 36.453,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 227877705,
-   "polyline": [
-    [
-     -1225.304,
-     85.139,
-     3203.325
-    ],
-    [
-     -1245.048,
-     85.032,
-     3175.086
-    ],
-    [
-     -1246.666,
-     84.978,
-     3173.916
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 30,
-   "to": "n903975907",
-   "tunnel": false,
-   "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
    "control_to": "stop",
    "defaulted_fields": [
     "lanes",
@@ -17897,7 +17366,7 @@
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 30,
-   "to": "b13",
+   "to": "b12",
    "tunnel": false,
    "width_m": 3.5
   },
@@ -19995,7 +19464,7 @@
     "speed_kph",
     "width"
    ],
-   "from": "b14",
+   "from": "b13",
    "id": "w278141962.0",
    "lanes_backward": 0,
    "lanes_forward": 2,
@@ -20040,7 +19509,7 @@
     "speed_kph",
     "width"
    ],
-   "from": "b15",
+   "from": "b14",
    "id": "w278142126.0",
    "lanes_backward": 0,
    "lanes_forward": 2,
@@ -21448,7 +20917,7 @@
    "width_m": 14.0
   },
   {
-   "access": null,
+   "access": "no @ (2026 May 19-2026 Sep 06)",
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
@@ -21492,7 +20961,7 @@
    "width_m": 7.0
   },
   {
-   "access": null,
+   "access": "no @ (2026 May 19-2026 Sep 06)",
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
@@ -21737,7 +21206,7 @@
    "defaulted_fields": [
     "width"
    ],
-   "from": "b16",
+   "from": "b15",
    "id": "w305075354.0",
    "lanes_backward": 0,
    "lanes_forward": 3,
@@ -21816,7 +21285,7 @@
     "speed_kph",
     "width"
    ],
-   "from": "b17",
+   "from": "b16",
    "id": "w305075571.0",
    "lanes_backward": 1,
    "lanes_forward": 1,
@@ -24620,7 +24089,7 @@
    "defaulted_fields": [
     "width"
    ],
-   "from": "b18",
+   "from": "b17",
    "id": "w315254791.0",
    "lanes_backward": 0,
    "lanes_forward": 2,
@@ -25008,7 +24477,7 @@
     "speed_kph",
     "width"
    ],
-   "from": "b19",
+   "from": "b18",
    "id": "w315254944.1",
    "lanes_backward": 1,
    "lanes_forward": 1,
@@ -25307,7 +24776,7 @@
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 30,
-   "to": "b20",
+   "to": "b19",
    "tunnel": false,
    "width_m": 3.5
   },
@@ -25803,6 +25272,52 @@
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
+   "class": "service",
+   "control_from": "none",
+   "control_to": "none",
+   "defaulted_fields": [
+    "lanes",
+    "speed_kph",
+    "width"
+   ],
+   "from": "n3434095199",
+   "id": "w336365759.0",
+   "lanes_backward": 1,
+   "lanes_forward": 1,
+   "layer": 0,
+   "length_m": 30.107,
+   "name": null,
+   "oneway": false,
+   "osm_way_id": 336365759,
+   "polyline": [
+    [
+     1359.131,
+     58.753,
+     3564.913
+    ],
+    [
+     1338.623,
+     58.435,
+     3581.239
+    ],
+    [
+     1335.878,
+     58.42,
+     3584.0
+    ]
+   ],
+   "shoulder_left_m": 0.0,
+   "shoulder_right_m": 0.0,
+   "speed_kph": 20,
+   "to": "b20",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
+   "access": null,
+   "bridge": false,
+   "bus": "",
+   "bus_lane": -1,
    "class": "living_street",
    "control_from": "none",
    "control_to": "none",
@@ -26147,7 +25662,7 @@
    "lanes_backward": 0,
    "lanes_forward": 4,
    "layer": 0,
-   "length_m": 74.136,
+   "length_m": 75.603,
    "name": "Carling Avenue",
    "oneway": true,
    "osm_way_id": 359677961,
@@ -26158,19 +25673,14 @@
      2654.539
     ],
     [
-     -1228.09,
-     64.654,
-     2625.061
-    ],
-    [
      -1219.039,
      64.611,
      2619.453
     ],
     [
-     -1212.675,
-     64.449,
-     2615.462
+     -1211.405,
+     64.443,
+     2614.726
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -26196,20 +25706,20 @@
    "lanes_backward": 0,
    "lanes_forward": 3,
    "layer": 0,
-   "length_m": 90.164,
+   "length_m": 88.659,
    "name": "Carling Avenue",
    "oneway": true,
    "osm_way_id": 359677962,
    "polyline": [
     [
-     -1212.821,
-     64.449,
-     2615.58
+     -1211.535,
+     64.443,
+     2614.797
     ],
     [
-     -1205.573,
-     64.539,
-     2611.25
+     -1202.843,
+     64.52,
+     2609.619
     ],
     [
      -1172.775,
@@ -28070,7 +27580,7 @@
    "lanes_backward": 0,
    "lanes_forward": 2,
    "layer": 0,
-   "length_m": 34.801,
+   "length_m": 57.01,
    "name": "Bronson Avenue",
    "oneway": true,
    "osm_way_id": 436783598,
@@ -28081,15 +27591,20 @@
      2752.003
     ],
     [
-     -136.629,
-     70.752,
-     2719.574
+     -143.023,
+     71.204,
+     2703.131
+    ],
+    [
+     -144.681,
+     71.33,
+     2698.877
     ]
    ],
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 50,
-   "to": "n14488808801",
+   "to": "c901057297",
    "tunnel": false,
    "width_m": 7.0
   },
@@ -28822,7 +28337,7 @@
    "width_m": 7.0
   },
   {
-   "access": null,
+   "access": "no @ (2026 May 19-2026 Sep 06)",
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
@@ -28866,7 +28381,7 @@
    "width_m": 7.0
   },
   {
-   "access": null,
+   "access": "no @ (2026 May 19-2026 Sep 06)",
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
@@ -31311,7 +30826,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 77.549,
+   "length_m": 78.749,
    "name": "National Capital Commission Driveway",
    "oneway": false,
    "osm_way_id": 504503017,
@@ -31327,9 +30842,9 @@
      3347.022
     ],
     [
-     -1032.933,
-     84.713,
-     3309.512
+     -1031.262,
+     84.699,
+     3309.994
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -32819,7 +32334,7 @@
    "bus_lane": -1,
    "class": "residential",
    "control_from": "none",
-   "control_to": "stop",
+   "control_to": "none",
    "defaulted_fields": [
     "width"
    ],
@@ -32857,11 +32372,6 @@
      -1726.521,
      72.877,
      2496.727
-    ],
-    [
-     -1701.392,
-     72.843,
-     2497.296
     ],
     [
      -1691.399,
@@ -34224,12 +33734,12 @@
    ],
    "from": "n9175675725",
    "id": "w538861662.0",
-   "lanes_backward": 0,
-   "lanes_forward": 2,
+   "lanes_backward": 1,
+   "lanes_forward": 1,
    "layer": 0,
    "length_m": 57.203,
    "name": "Riverside Drive",
-   "oneway": true,
+   "oneway": false,
    "osm_way_id": 538861662,
    "polyline": [
     [
@@ -34268,12 +33778,12 @@
    ],
    "from": "n6139511793",
    "id": "w538861662.1",
-   "lanes_backward": 0,
-   "lanes_forward": 2,
+   "lanes_backward": 1,
+   "lanes_forward": 1,
    "layer": 0,
    "length_m": 40.212,
    "name": "Riverside Drive",
-   "oneway": true,
+   "oneway": false,
    "osm_way_id": 538861662,
    "polyline": [
     [
@@ -35564,11 +35074,6 @@
      -1491.355,
      81.328,
      2932.067
-    ],
-    [
-     -1485.686,
-     81.04,
-     2929.239
     ],
     [
      -1478.594,
@@ -40186,15 +39691,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 42.739,
+   "length_m": 39.891,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934559,
    "polyline": [
     [
-     -387.021,
-     65.988,
-     3313.749
+     -384.526,
+     66.017,
+     3312.227
     ],
     [
      -356.263,
@@ -40227,15 +39732,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 60.117,
+   "length_m": 57.976,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934560,
    "polyline": [
     [
-     -386.724,
-     65.846,
-     3333.639
+     -384.548,
+     65.863,
+     3332.836
     ],
     [
      -342.337,
@@ -40268,15 +39773,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 72.531,
+   "length_m": 70.024,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934561,
    "polyline": [
     [
-     -386.747,
-     65.793,
-     3349.76
+     -384.567,
+     65.83,
+     3348.435
     ],
     [
      -332.67,
@@ -40309,15 +39814,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 88.915,
+   "length_m": 87.418,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934562,
    "polyline": [
     [
-     -386.352,
-     65.738,
-     3373.74
+     -384.588,
+     65.755,
+     3373.444
     ],
     [
      -320.706,
@@ -40473,15 +39978,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 97.653,
+   "length_m": 98.183,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934566,
    "polyline": [
     [
-     -345.787,
-     65.612,
-     3430.81
+     -344.561,
+     65.593,
+     3432.887
     ],
     [
      -273.88,
@@ -40555,20 +40060,25 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 91.626,
+   "length_m": 91.524,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934568,
    "polyline": [
     [
-     -322.455,
-     65.366,
-     3453.856
+     -319.956,
+     65.357,
+     3456.388
     ],
     [
-     -307.555,
-     65.692,
-     3441.019
+     -306.408,
+     65.685,
+     3443.274
+    ],
+    [
+     -292.584,
+     65.877,
+     3429.895
     ],
     [
      -254.316,
@@ -40579,7 +40089,7 @@
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 15,
-   "to": "n3071803287",
+   "to": "n5590646581",
    "tunnel": false,
    "width_m": 5.5
   },
@@ -40601,7 +40111,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 40.586,
+   "length_m": 16.137,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934569,
@@ -40612,20 +40122,15 @@
      3487.103
     ],
     [
-     -285.908,
-     65.4,
-     3477.871
-    ],
-    [
-     -267.668,
-     65.602,
-     3468.897
+     -289.557,
+     65.343,
+     3479.784
     ]
    ],
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 15,
-   "to": "n14395190175",
+   "to": "n5590646583",
    "tunnel": false,
    "width_m": 5.5
   },
@@ -40642,71 +40147,25 @@
     "speed_kph",
     "width"
    ],
-   "from": "n11773638497",
+   "from": "n5590646587",
    "id": "w584934571.0",
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 12.431,
+   "length_m": 37.307,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934571,
    "polyline": [
     [
-     -259.197,
-     65.474,
-     3484.303
+     -279.952,
+     65.261,
+     3497.933
     ],
     [
-     -270.538,
-     65.337,
-     3489.393
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 15,
-   "to": "n7041093020",
-   "tunnel": false,
-   "width_m": 5.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "parking",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n7041093020",
-   "id": "w584934571.1",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 45.148,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 584934571,
-   "polyline": [
-    [
-     -270.538,
-     65.337,
-     3489.393
-    ],
-    [
-     -277.786,
-     65.284,
-     3492.83
-    ],
-    [
-     -296.511,
-     65.062,
-     3501.722
+     -295.017,
+     65.098,
+     3505.501
     ],
     [
      -303.939,
@@ -40735,11 +40194,11 @@
     "width"
    ],
    "from": "n5590646584",
-   "id": "w584934571.2",
+   "id": "w584934571.1",
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 19.491,
+   "length_m": 20.195,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934571,
@@ -40750,9 +40209,9 @@
      3487.103
     ],
     [
-     -313.389,
-     65.272,
-     3470.056
+     -313.201,
+     65.286,
+     3469.157
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -40891,31 +40350,41 @@
     "speed_kph",
     "width"
    ],
-   "from": "n11773638497",
+   "from": "n1435817825",
    "id": "w584934574.0",
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 17.581,
+   "length_m": 49.361,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934574,
    "polyline": [
     [
-     -259.197,
-     65.474,
-     3484.303
+     -248.889,
+     62.902,
+     3536.01
     ],
     [
-     -267.668,
-     65.602,
-     3468.897
+     -254.944,
+     64.128,
+     3520.159
+    ],
+    [
+     -261.664,
+     65.424,
+     3496.98
+    ],
+    [
+     -264.642,
+     65.434,
+     3489.277
     ]
    ],
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 15,
-   "to": "n14395190175",
+   "to": "n13229846179",
    "tunnel": false,
    "width_m": 3.5
   },
@@ -40931,116 +40400,61 @@
     "speed_kph",
     "width"
    ],
-   "from": "n14395190175",
+   "from": "n13229846179",
    "id": "w584934574.1",
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 28.706,
+   "length_m": 96.79,
    "name": null,
    "oneway": false,
    "osm_way_id": 584934574,
    "polyline": [
     [
-     -267.668,
-     65.602,
-     3468.897
+     -264.642,
+     65.434,
+     3489.277
     ],
     [
-     -282.178,
-     65.808,
-     3444.128
+     -270.148,
+     65.498,
+     3475.03
+    ],
+    [
+     -279.194,
+     65.761,
+     3452.942
+    ],
+    [
+     -279.437,
+     65.774,
+     3450.252
+    ],
+    [
+     -279.195,
+     65.788,
+     3447.721
+    ],
+    [
+     -278.675,
+     65.806,
+     3445.536
+    ],
+    [
+     -277.928,
+     65.82,
+     3444.221
+    ],
+    [
+     -236.335,
+     65.294,
+     3418.994
     ]
    ],
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 15,
-   "to": "n5590646582",
-   "tunnel": false,
-   "width_m": 3.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "parking",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "speed_kph",
-    "width"
-   ],
-   "from": "n5590646582",
-   "id": "w584934574.2",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 20.218,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 584934574,
-   "polyline": [
-    [
-     -282.178,
-     65.808,
-     3444.128
-    ],
-    [
-     -267.543,
-     65.838,
-     3430.178
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 15,
-   "to": "n14395190178",
-   "tunnel": false,
-   "width_m": 3.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "parking",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "speed_kph",
-    "width"
-   ],
-   "from": "n14395190178",
-   "id": "w584934574.3",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 71.336,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 584934574,
-   "polyline": [
-    [
-     -267.543,
-     65.838,
-     3430.178
-    ],
-    [
-     -256.815,
-     65.673,
-     3419.961
-    ],
-    [
-     -226.762,
-     65.318,
-     3467.829
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 15,
-   "to": "n14395190177",
+   "to": "n5590646593",
    "tunnel": false,
    "width_m": 3.5
   },
@@ -41161,7 +40575,7 @@
    "bus_lane": -1,
    "class": "residential",
    "control_from": "stop",
-   "control_to": "stop",
+   "control_to": "none",
    "defaulted_fields": [
     "speed_kph",
     "width"
@@ -41195,11 +40609,6 @@
      -980.951,
      62.351,
      2393.743
-    ],
-    [
-     -1000.541,
-     62.82,
-     2345.485
     ],
     [
      -1001.759,
@@ -41579,7 +40988,7 @@
    "lanes_backward": 0,
    "lanes_forward": 4,
    "layer": 0,
-   "length_m": 73.814,
+   "length_m": 72.295,
    "name": "Carling Avenue",
    "oneway": true,
    "osm_way_id": 600412840,
@@ -41590,14 +40999,14 @@
      2562.502
     ],
     [
-     -1212.831,
-     64.539,
-     2595.487
+     -1212.217,
+     64.537,
+     2595.126
     ],
     [
-     -1221.668,
-     64.449,
-     2600.753
+     -1220.362,
+     64.443,
+     2599.975
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -46143,15 +45552,15 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 13.772,
+   "length_m": 16.933,
    "name": null,
    "oneway": false,
    "osm_way_id": 674571685,
    "polyline": [
     [
-     -851.529,
-     68.778,
-     1829.129
+     -848.576,
+     68.856,
+     1827.999
     ],
     [
      -864.277,
@@ -46291,47 +45700,6 @@
    "shoulder_right_m": 0.0,
    "speed_kph": 15,
    "to": "n6317355034",
-   "tunnel": false,
-   "width_m": 5.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "parking",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "lanes",
-    "speed_kph",
-    "width"
-   ],
-   "from": "n6317355034",
-   "id": "w674571686.1",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 10.561,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 674571686,
-   "polyline": [
-    [
-     -864.277,
-     68.52,
-     1834.339
-    ],
-    [
-     -861.463,
-     68.859,
-     1844.518
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 15,
-   "to": "n14427555202",
    "tunnel": false,
    "width_m": 5.5
   },
@@ -71060,25 +70428,20 @@
    "lanes_backward": 0,
    "lanes_forward": 3,
    "layer": 0,
-   "length_m": 92.339,
+   "length_m": 93.856,
    "name": "Carling Avenue",
    "oneway": true,
    "osm_way_id": 76418956,
    "polyline": [
     [
-     -1221.766,
-     64.449,
-     2600.831
+     -1220.475,
+     64.443,
+     2600.036
     ],
     [
      -1228.295,
      64.592,
      2604.85
-    ],
-    [
-     -1233.096,
-     64.615,
-     2607.807
     ],
     [
      -1254.48,
@@ -75064,11 +74427,6 @@
      2628.909
     ],
     [
-     -954.154,
-     64.983,
-     2622.319
-    ],
-    [
      -964.661,
      64.369,
      2596.717
@@ -77237,7 +76595,7 @@
    "bus": "",
    "bus_lane": -1,
    "class": "residential",
-   "control_from": "stop",
+   "control_from": "none",
    "control_to": "none",
    "defaulted_fields": [
     "width"
@@ -77263,11 +76621,6 @@
      2578.42
     ],
     [
-     -1434.737,
-     68.767,
-     2577.104
-    ],
-    [
      -1394.62,
      67.492,
      2560.227
@@ -77291,8 +76644,127 @@
    "defaulted_fields": [
     "width"
    ],
-   "from": "n901061667",
+   "from": "n903992301",
    "id": "w76420486.0",
+   "lanes_backward": 0,
+   "lanes_forward": 1,
+   "layer": 0,
+   "length_m": 139.611,
+   "name": "Queen Elizabeth Driveway",
+   "oneway": true,
+   "osm_way_id": 76420486,
+   "polyline": [
+    [
+     688.655,
+     64.411,
+     2612.19
+    ],
+    [
+     662.113,
+     64.574,
+     2615.844
+    ],
+    [
+     655.323,
+     64.619,
+     2616.637
+    ],
+    [
+     649.117,
+     64.644,
+     2617.299
+    ],
+    [
+     649.08,
+     64.644,
+     2617.301
+    ],
+    [
+     642.329,
+     64.689,
+     2617.476
+    ],
+    [
+     634.943,
+     64.743,
+     2617.113
+    ],
+    [
+     627.755,
+     64.771,
+     2616.429
+    ],
+    [
+     619.882,
+     64.779,
+     2615.34
+    ],
+    [
+     613.049,
+     64.753,
+     2613.548
+    ],
+    [
+     606.897,
+     64.733,
+     2611.574
+    ],
+    [
+     599.057,
+     64.738,
+     2608.529
+    ],
+    [
+     591.369,
+     64.672,
+     2605.853
+    ],
+    [
+     583.452,
+     64.626,
+     2603.574
+    ],
+    [
+     576.248,
+     64.591,
+     2602.046
+    ],
+    [
+     568.695,
+     64.553,
+     2601.026
+    ],
+    [
+     559.341,
+     64.466,
+     2600.113
+    ],
+    [
+     551.747,
+     64.432,
+     2600.27
+    ]
+   ],
+   "shoulder_left_m": 0.0,
+   "shoulder_right_m": 0.0,
+   "speed_kph": 40,
+   "to": "n901061667",
+   "tunnel": false,
+   "width_m": 3.5
+  },
+  {
+   "access": null,
+   "bridge": false,
+   "bus": "",
+   "bus_lane": -1,
+   "class": "secondary",
+   "control_from": "none",
+   "control_to": "none",
+   "defaulted_fields": [
+    "width"
+   ],
+   "from": "n901061667",
+   "id": "w76420486.1",
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
@@ -77391,7 +76863,7 @@
     "width"
    ],
    "from": "n901051498",
-   "id": "w76420486.1",
+   "id": "w76420486.2",
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
@@ -77480,7 +76952,7 @@
     "width"
    ],
    "from": "n901063922",
-   "id": "w76420486.2",
+   "id": "w76420486.3",
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
@@ -77534,7 +77006,7 @@
     "width"
    ],
    "from": "n1308353664",
-   "id": "w76420486.3",
+   "id": "w76420486.4",
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
@@ -77583,7 +77055,7 @@
     "width"
    ],
    "from": "c7027802232",
-   "id": "w76420486.5",
+   "id": "w76420486.6",
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
@@ -77672,7 +77144,7 @@
     "width"
    ],
    "from": "n901055366",
-   "id": "w76420486.6",
+   "id": "w76420486.7",
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
@@ -78709,7 +78181,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 44.125,
+   "length_m": 44.123,
    "name": "Navy Private",
    "oneway": false,
    "osm_way_id": 76420570,
@@ -78730,9 +78202,9 @@
      2744.103
     ],
     [
-     -1007.349,
-     66.187,
-     2739.632
+     -1005.702,
+     66.167,
+     2742.002
     ],
     [
      -1010.645,
@@ -82412,7 +81884,7 @@
    "lanes_backward": 2,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 42.702,
+   "length_m": 42.704,
    "name": "Queen Elizabeth Driveway",
    "oneway": false,
    "osm_way_id": 76421186,
@@ -82423,9 +81895,9 @@
      2640.331
     ],
     [
-     -938.159,
-     64.947,
-     2623.67
+     -940.006,
+     65.031,
+     2626.332
     ],
     [
      -931.491,
@@ -83090,7 +82562,7 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 37.136,
+   "length_m": 37.053,
    "name": "National Capital Commission Driveway",
    "oneway": true,
    "osm_way_id": 76421275,
@@ -83116,9 +82588,9 @@
      3269.293
     ],
     [
-     -982.787,
-     84.351,
-     3271.401
+     -982.749,
+     84.346,
+     3271.16
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -83765,7 +83237,7 @@
    "bus_lane": -1,
    "class": "residential",
    "control_from": "none",
-   "control_to": "stop",
+   "control_to": "none",
    "defaulted_fields": [
     "width"
    ],
@@ -83783,11 +83255,6 @@
      -1382.624,
      67.804,
      2588.92
-    ],
-    [
-     -1390.749,
-     67.562,
-     2569.494
     ],
     [
      -1394.62,
@@ -85067,7 +84534,7 @@
    "bus_lane": -1,
    "class": "residential",
    "control_from": "none",
-   "control_to": "stop",
+   "control_to": "none",
    "defaulted_fields": [
     "speed_kph",
     "width"
@@ -85077,7 +84544,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 70.796,
+   "length_m": 70.797,
    "name": "Lebreton Street South",
    "oneway": false,
    "osm_way_id": 76421711,
@@ -85088,14 +84555,9 @@
      1871.829
     ],
     [
-     -838.747,
-     68.787,
-     1815.631
-    ],
-    [
-     -840.486,
-     68.77,
-     1811.349
+     -840.387,
+     68.769,
+     1811.639
     ],
     [
      -842.477,
@@ -85510,40 +84972,40 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 36.632,
+   "length_m": 35.873,
    "name": "National Capital Commission Driveway",
    "oneway": true,
    "osm_way_id": 76421747,
    "polyline": [
     [
-     -1009.581,
-     84.399,
-     3281.401
+     -1009.514,
+     84.398,
+     3281.531
     ],
     [
-     -1015.072,
-     84.425,
-     3288.917
+     -1014.813,
+     84.442,
+     3289.418
     ],
     [
-     -1017.945,
-     84.493,
-     3292.758
+     -1017.589,
+     84.518,
+     3293.448
     ],
     [
-     -1021.727,
-     84.533,
-     3296.764
+     -1021.258,
+     84.547,
+     3297.671
     ],
     [
-     -1026.232,
-     84.59,
-     3301.425
+     -1025.63,
+     84.605,
+     3302.588
     ],
     [
-     -1033.736,
-     84.713,
-     3307.958
+     -1031.262,
+     84.699,
+     3309.994
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -86113,7 +85575,7 @@
    "lanes_backward": 1,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 108.505,
+   "length_m": 107.822,
    "name": null,
    "oneway": false,
    "osm_way_id": 76421965,
@@ -86149,35 +85611,15 @@
      3226.012
     ],
     [
-     -1227.657,
-     84.985,
-     3209.181
-    ],
-    [
-     -1225.907,
-     85.031,
-     3207.841
-    ],
-    [
-     -1225.276,
-     85.071,
-     3206.369
-    ],
-    [
-     -1225.179,
-     85.099,
-     3205.181
-    ],
-    [
-     -1225.304,
-     85.139,
-     3203.325
+     -1222.198,
+     85.096,
+     3206.263
     ]
    ],
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 30,
-   "to": "n6361587680",
+   "to": "n903975973",
    "tunnel": false,
    "width_m": 7.0
   },
@@ -86197,85 +85639,50 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 35.26,
+   "length_m": 37.219,
    "name": null,
    "oneway": true,
    "osm_way_id": 76422002,
    "polyline": [
     [
-     -1000.233,
-     84.706,
-     3304.584
+     -1002.3,
+     84.711,
+     3303.905
     ],
     [
-     -997.498,
-     84.707,
-     3305.658
+     -995.506,
+     84.71,
+     3306.042
     ],
     [
-     -995.522,
-     84.709,
-     3306.13
+     -990.866,
+     84.697,
+     3306.327
     ],
     [
-     -993.2,
-     84.703,
-     3306.417
+     -986.287,
+     84.673,
+     3305.501
     ],
     [
-     -990.859,
-     84.695,
-     3306.427
+     -982.051,
+     84.598,
+     3303.605
     ],
     [
-     -988.531,
-     84.69,
-     3306.147
+     -978.385,
+     84.519,
+     3300.759
     ],
     [
-     -986.256,
-     84.672,
-     3305.59
+     -975.519,
+     84.435,
+     3297.107
     ],
     [
-     -984.073,
-     84.635,
-     3304.764
-    ],
-    [
-     -982.004,
-     84.596,
-     3303.672
-    ],
-    [
-     -980.09,
-     84.562,
-     3302.355
-    ],
-    [
-     -978.339,
-     84.518,
-     3300.804
-    ],
-    [
-     -976.797,
-     84.474,
-     3299.051
-    ],
-    [
-     -975.473,
-     84.434,
-     3297.129
-    ],
-    [
-     -974.398,
-     84.397,
-     3295.072
-    ],
-    [
-     -972.784,
+     -972.692,
      84.327,
-     3290.768
+     3290.844
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -87383,7 +86790,7 @@
    "lanes_backward": 0,
    "lanes_forward": 2,
    "layer": 0,
-   "length_m": 58.07,
+   "length_m": 58.067,
    "name": "Prince Of Wales Drive",
    "oneway": true,
    "osm_way_id": 76422132,
@@ -87424,9 +86831,9 @@
      3272.754
     ],
     [
-     -1009.645,
-     84.399,
-     3281.227
+     -1009.669,
+     84.398,
+     3281.22
     ]
    ],
    "shoulder_left_m": 0.0,
@@ -92663,11 +92070,6 @@
      3182.046
     ],
     [
-     -1042.494,
-     82.66,
-     3139.84
-    ],
-    [
      -1047.848,
      82.366,
      3124.672
@@ -92703,6 +92105,11 @@
      2872.805
     ],
     [
+     -1076.652,
+     70.269,
+     2861.036
+    ],
+    [
      -1076.144,
      69.963,
      2854.885
@@ -92731,7 +92138,7 @@
    "lanes_backward": 2,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 28.382,
+   "length_m": 41.762,
    "name": "Prince Of Wales Drive",
    "oneway": false,
    "osm_way_id": 76423123,
@@ -92742,20 +92149,45 @@
      2854.885
     ],
     [
-     -1073.184,
-     69.081,
-     2839.635
+     -1075.398,
+     69.786,
+     2851.948
+    ],
+    [
+     -1073.972,
+     69.455,
+     2846.483
+    ],
+    [
+     -1072.954,
+     69.231,
+     2842.914
+    ],
+    [
+     -1071.494,
+     68.884,
+     2837.094
     ],
     [
      -1068.46,
      68.403,
      2827.688
+    ],
+    [
+     -1063.95,
+     68.023,
+     2817.773
+    ],
+    [
+     -1062.748,
+     67.937,
+     2815.473
     ]
    ],
    "shoulder_left_m": 0.0,
    "shoulder_right_m": 0.0,
    "speed_kph": 60,
-   "to": "n901065757",
+   "to": "n12865215974",
    "tunnel": false,
    "width_m": 10.5
   },
@@ -92770,31 +92202,16 @@
    "defaulted_fields": [
     "width"
    ],
-   "from": "n901065757",
+   "from": "n12865215974",
    "id": "w76423123.1",
    "lanes_backward": 2,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 62.999,
+   "length_m": 49.511,
    "name": "Prince Of Wales Drive",
    "oneway": false,
    "osm_way_id": 76423123,
    "polyline": [
-    [
-     -1068.46,
-     68.403,
-     2827.688
-    ],
-    [
-     -1063.95,
-     68.023,
-     2817.773
-    ],
-    [
-     -1063.218,
-     67.968,
-     2816.369
-    ],
     [
      -1062.748,
      67.937,
@@ -92804,11 +92221,6 @@
      -1061.506,
      67.865,
      2813.117
-    ],
-    [
-     -1060.982,
-     67.834,
-     2812.277
     ],
     [
      -1050.438,
@@ -92883,15 +92295,15 @@
    "lanes_backward": 0,
    "lanes_forward": 1,
    "layer": 0,
-   "length_m": 53.947,
+   "length_m": 53.885,
    "name": "Prince Of Wales Drive",
    "oneway": true,
    "osm_way_id": 76423143,
    "polyline": [
     [
-     -983.643,
-     84.351,
-     3270.886
+     -983.627,
+     84.346,
+     3270.802
     ],
     [
      -988.949,
@@ -93515,7 +92927,7 @@
    "bus_lane": -1,
    "class": "residential",
    "control_from": "none",
-   "control_to": "stop",
+   "control_to": "none",
    "defaulted_fields": [
     "width"
    ],
@@ -93533,11 +92945,6 @@
      -1394.62,
      67.492,
      2560.227
-    ],
-    [
-     -1354.694,
-     66.632,
-     2543.681
     ],
     [
      -1351.96,
@@ -94459,85 +93866,6 @@
    "to": "n901063248",
    "tunnel": false,
    "width_m": 3.5
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "stop",
-   "control_to": "none",
-   "defaulted_fields": [
-    "width"
-   ],
-   "from": "n903976017",
-   "id": "w76722663.0",
-   "lanes_backward": 1,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 109.008,
-   "name": null,
-   "oneway": false,
-   "osm_way_id": 76722663,
-   "polyline": [
-    [
-     -1340.927,
-     82.837,
-     3225.346
-    ],
-    [
-     -1334.17,
-     82.841,
-     3223.461
-    ],
-    [
-     -1319.456,
-     83.074,
-     3219.347
-    ],
-    [
-     -1302.925,
-     83.746,
-     3212.538
-    ],
-    [
-     -1271.548,
-     85.496,
-     3192.128
-    ],
-    [
-     -1257.588,
-     85.201,
-     3179.397
-    ],
-    [
-     -1254.094,
-     85.076,
-     3176.439
-    ],
-    [
-     -1251.428,
-     85.016,
-     3175.096
-    ],
-    [
-     -1249.04,
-     84.979,
-     3174.173
-    ],
-    [
-     -1246.666,
-     84.978,
-     3173.916
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 30,
-   "to": "n903975907",
-   "tunnel": false,
-   "width_m": 7.0
   },
   {
    "access": null,
@@ -99905,6 +99233,71 @@
    "width_m": 7.0
   },
   {
+   "access": "no @ (2026 May 19-2026 Sep 06)",
+   "bridge": false,
+   "bus": "",
+   "bus_lane": -1,
+   "class": "primary_link",
+   "control_from": "none",
+   "control_to": "none",
+   "defaulted_fields": [
+    "speed_kph",
+    "width"
+   ],
+   "from": "n903991496",
+   "id": "w76728662.0",
+   "lanes_backward": 0,
+   "lanes_forward": 2,
+   "layer": 0,
+   "length_m": 51.597,
+   "name": null,
+   "oneway": true,
+   "osm_way_id": 76728662,
+   "polyline": [
+    [
+     1284.185,
+     59.036,
+     3534.417
+    ],
+    [
+     1279.448,
+     58.952,
+     3546.621
+    ],
+    [
+     1274.504,
+     58.976,
+     3561.989
+    ],
+    [
+     1272.548,
+     59.013,
+     3569.227
+    ],
+    [
+     1271.575,
+     59.029,
+     3576.019
+    ],
+    [
+     1271.604,
+     59.054,
+     3580.952
+    ],
+    [
+     1271.976,
+     59.056,
+     3584.0
+    ]
+   ],
+   "shoulder_left_m": 0.0,
+   "shoulder_right_m": 0.0,
+   "speed_kph": 50,
+   "to": "b110",
+   "tunnel": false,
+   "width_m": 7.0
+  },
+  {
    "access": null,
    "bridge": false,
    "bus": "",
@@ -99917,12 +99310,12 @@
    ],
    "from": "n16585970",
    "id": "w76728667.0",
-   "lanes_backward": 0,
-   "lanes_forward": 3,
+   "lanes_backward": 1,
+   "lanes_forward": 2,
    "layer": 0,
    "length_m": 26.064,
    "name": "Riverside Drive",
-   "oneway": true,
+   "oneway": false,
    "osm_way_id": 76728667,
    "polyline": [
     [
@@ -99956,12 +99349,12 @@
    ],
    "from": "n6743277053",
    "id": "w76728667.1",
-   "lanes_backward": 0,
-   "lanes_forward": 3,
+   "lanes_backward": 1,
+   "lanes_forward": 2,
    "layer": 0,
    "length_m": 52.619,
    "name": "Riverside Drive",
-   "oneway": true,
+   "oneway": false,
    "osm_way_id": 76728667,
    "polyline": [
     [
@@ -100661,12 +100054,12 @@
    ],
    "from": "c489851169",
    "id": "w76728902.0",
-   "lanes_backward": 0,
-   "lanes_forward": 2,
+   "lanes_backward": 1,
+   "lanes_forward": 1,
    "layer": 0,
    "length_m": 309.984,
    "name": "Riverside Drive",
-   "oneway": true,
+   "oneway": false,
    "osm_way_id": 76728902,
    "polyline": [
     [
@@ -100954,7 +100347,7 @@
    "width_m": 7.0
   },
   {
-   "access": null,
+   "access": "no @ (2026 May 19-2026 Sep 06)",
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
@@ -101600,7 +100993,7 @@
    "defaulted_fields": [
     "width"
    ],
-   "from": "b110",
+   "from": "b111",
    "id": "w76729080.0",
    "lanes_backward": 0,
    "lanes_forward": 2,
@@ -102041,46 +101434,6 @@
    "to": "n903993092",
    "tunnel": false,
    "width_m": 7.0
-  },
-  {
-   "access": null,
-   "bridge": false,
-   "bus": "",
-   "bus_lane": -1,
-   "class": "service",
-   "control_from": "none",
-   "control_to": "none",
-   "defaulted_fields": [
-    "speed_kph",
-    "width"
-   ],
-   "from": "n903993905",
-   "id": "w76729123.0",
-   "lanes_backward": 0,
-   "lanes_forward": 1,
-   "layer": 0,
-   "length_m": 23.409,
-   "name": null,
-   "oneway": true,
-   "osm_way_id": 76729123,
-   "polyline": [
-    [
-     1254.381,
-     59.093,
-     3563.319
-    ],
-    [
-     1265.348,
-     59.245,
-     3584.0
-    ]
-   ],
-   "shoulder_left_m": 0.0,
-   "shoulder_right_m": 0.0,
-   "speed_kph": 20,
-   "to": "b111",
-   "tunnel": false,
-   "width_m": 3.5
   },
   {
    "access": null,
@@ -112329,7 +111682,7 @@
    "width_m": 3.5
   },
   {
-   "access": null,
+   "access": "no @ (2026 May 19-2026 Sep 06)",
    "bridge": false,
    "bus": "",
    "bus_lane": -1,
@@ -115925,7 +115278,7 @@
   "elevation": {
    "attribution": "Elevation: High Resolution Digital Elevation Model (HRDEM), Natural Resources Canada, Open Government Licence - Canada",
    "bridge_clearance_m": 6.0,
-   "fetched_at": "2026-12-24T17:36:31+00:00",
+   "fetched_at": "2026-10-22T23:41:05+00:00",
    "grid_origin_local": [
     -2108.0,
     1460.0
@@ -115948,16 +115301,17 @@
   "generator": "code430 osm_import",
   "license": "ODbL-1.0",
   "notes": {
-   "edges_removed_in_clusters": 252,
+   "edges_removed_in_clusters": 251,
    "filter_dropped": {
-    "access=no": 2,
-    "access=private": 17,
-    "area=yes": 2
+    "access=no": 3,
+    "access=private": 13,
+    "area=yes": 2,
+    "highway=construction": 3
    },
-   "forks": 12,
-   "junction_clusters": 187,
+   "forks": 14,
+   "junction_clusters": 186,
    "merges": 11,
-   "nodes_merged": 452,
+   "nodes_merged": 450,
    "splits": 20
   },
   "origin": {
@@ -115977,12 +115331,12 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:36:24+00:00",
-    "generator": "Overpass API via overpass-rust v.0.3.6",
+    "fetched_at": "2026-10-22T23:40:58+00:00",
+    "generator": "Overpass API 0.7.62.11 87bfad18",
     "kind": "overpass",
     "layer": "roads",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:34:56Z",
+    "osm_base_timestamp": "2026-10-22T23:39:53Z",
     "query": "[out:json][timeout:180];(way[\"highway\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out body;>;out body qt;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -115994,11 +115348,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:36:34+00:00",
+    "fetched_at": "2026-10-22T23:42:01+00:00",
     "kind": "overpass",
     "layer": "water",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:34:56Z",
+    "osm_base_timestamp": "2026-10-22T23:40:49Z",
     "query": "[out:json][timeout:180];(way[\"natural\"=\"water\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"natural\"=\"water\"](45.3876029,-75.7176992,45.4040106,-75.6717152);way[\"waterway\"=\"riverbank\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"waterway\"=\"riverbank\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out body geom;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -116010,11 +115364,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:36:36+00:00",
+    "fetched_at": "2026-10-22T23:42:27+00:00",
     "kind": "overpass",
     "layer": "buildings",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:34:56Z",
+    "osm_base_timestamp": "2026-10-22T23:40:49Z",
     "query": "[out:json][timeout:240];(way[\"building\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"building\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out body geom;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -116026,11 +115380,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:36:56+00:00",
+    "fetched_at": "2026-10-22T23:43:21+00:00",
     "kind": "overpass",
     "layer": "bridges",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:34:56Z",
+    "osm_base_timestamp": "2026-10-22T23:41:57Z",
     "query": "[out:json][timeout:180];(way[\"man_made\"=\"bridge\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"man_made\"=\"bridge\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out body geom;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -116042,11 +115396,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:37:11+00:00",
+    "fetched_at": "2026-10-22T23:44:03+00:00",
     "kind": "overpass",
     "layer": "parking",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:35:55Z",
+    "osm_base_timestamp": "2026-10-22T23:42:55Z",
     "query": "[out:json][timeout:180];(way[\"amenity\"=\"parking\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"amenity\"=\"parking\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out body geom;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -116058,11 +115412,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:37:41+00:00",
+    "fetched_at": "2026-10-22T23:45:18+00:00",
     "kind": "overpass",
     "layer": "vegetation",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:35:55Z",
+    "osm_base_timestamp": "2026-10-22T23:43:57Z",
     "query": "[out:json][timeout:180];(node[\"natural\"=\"tree\"](45.3876029,-75.7176992,45.4040106,-75.6717152);way[\"natural\"=\"tree_row\"](45.3876029,-75.7176992,45.4040106,-75.6717152);way[\"natural\"~\"^(wood|scrub)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"natural\"~\"^(wood|scrub)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152);way[\"landuse\"~\"^(forest|grass)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"landuse\"~\"^(forest|grass)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152);way[\"leisure\"~\"^(park|garden)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"leisure\"~\"^(park|garden)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out body geom;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -116074,11 +115428,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:37:45+00:00",
+    "fetched_at": "2026-10-22T23:46:05+00:00",
     "kind": "overpass",
     "layer": "services",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:35:55Z",
+    "osm_base_timestamp": "2026-10-22T23:44:55Z",
     "query": "[out:json][timeout:120];(nwr[\"amenity\"~\"^(police|hospital|fire_station|clinic)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152);nwr[\"aeroway\"~\"^(helipad|heliport)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152);nwr[\"emergency\"=\"ambulance_station\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out center tags;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -116090,11 +115444,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:37:46+00:00",
+    "fetched_at": "2026-12-20T01:26:49+00:00",
     "kind": "overpass",
     "layer": "storefronts",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:35:55Z",
+    "osm_base_timestamp": "2026-12-20T01:25:13Z",
     "query": "[out:json][timeout:180];(nwr[\"shop\"](45.3876029,-75.7176992,45.4040106,-75.6717152);nwr[\"disused:shop\"](45.3876029,-75.7176992,45.4040106,-75.6717152);nwr[\"office\"](45.3876029,-75.7176992,45.4040106,-75.6717152);nwr[\"amenity\"~\"^(bank|bar|bureau_de_change|cafe|car_rental|cathedral|chapel|church|cinema|civic|clinic|college|community_centre|courthouse|dentist|doctors|fast_food|fire_station|government|hospital|ice_cream|kindergarten|library|mosque|nightclub|pharmacy|place_of_worship|police|post_office|pub|public|restaurant|school|social_facility|synagogue|temple|townhall|university|veterinary)$\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out tags center;(way[\"landuse\"=\"retail\"](45.3876029,-75.7176992,45.4040106,-75.6717152);relation[\"landuse\"=\"retail\"](45.3876029,-75.7176992,45.4040106,-75.6717152););out geom;",
     "url": "https://overpass-api.de/api/interpreter"
    },
@@ -116106,11 +115460,11 @@
      45.4040106,
      -75.6717152
     ],
-    "fetched_at": "2026-12-24T17:37:53+00:00",
+    "fetched_at": "2026-12-20T01:27:25+00:00",
     "kind": "overpass",
     "layer": "entrances",
     "license": "ODbL-1.0",
-    "osm_base_timestamp": "2026-12-24T17:35:55Z",
+    "osm_base_timestamp": "2026-12-20T01:26:21Z",
     "query": "[out:json][timeout:180];node[\"entrance\"](45.3876029,-75.7176992,45.4040106,-75.6717152);out body;",
     "url": "https://overpass-api.de/api/interpreter"
    }
@@ -116264,38 +115618,38 @@
   },
   {
    "control": "none",
-   "ground_y": 59.058,
+   "ground_y": 64.024,
    "id": "b11",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
-    1382.049,
-    59.058,
+    -1068.251,
+    64.024,
+    1792.0
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 59.056,
+   "id": "b110",
+   "junction_type": "dead_end",
+   "osm_node_ids": [],
+   "position": [
+    1271.976,
+    59.056,
     3584.0
    ]
   },
   {
    "control": "none",
    "ground_y": 61.63,
-   "id": "b110",
+   "id": "b111",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
     1792.0,
     61.63,
     2249.553
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 59.245,
-   "id": "b111",
-   "junction_type": "dead_end",
-   "osm_node_ids": [],
-   "position": [
-    1265.348,
-    59.245,
-    3584.0
    ]
   },
   {
@@ -116396,14 +115750,14 @@
   },
   {
    "control": "none",
-   "ground_y": 64.024,
+   "ground_y": 82.159,
    "id": "b12",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
-    -1068.251,
-    64.024,
-    1792.0
+    -1183.049,
+    82.159,
+    3584.0
    ]
   },
   {
@@ -116504,20 +115858,8 @@
   },
   {
    "control": "none",
-   "ground_y": 82.159,
-   "id": "b13",
-   "junction_type": "dead_end",
-   "osm_node_ids": [],
-   "position": [
-    -1183.049,
-    82.159,
-    3584.0
-   ]
-  },
-  {
-   "control": "none",
    "ground_y": 72.162,
-   "id": "b14",
+   "id": "b13",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
@@ -116529,7 +115871,7 @@
   {
    "control": "none",
    "ground_y": 71.679,
-   "id": "b15",
+   "id": "b14",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
@@ -116541,7 +115883,7 @@
   {
    "control": "none",
    "ground_y": 81.867,
-   "id": "b16",
+   "id": "b15",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
@@ -116553,7 +115895,7 @@
   {
    "control": "none",
    "ground_y": 81.616,
-   "id": "b17",
+   "id": "b16",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
@@ -116565,7 +115907,7 @@
   {
    "control": "none",
    "ground_y": 63.775,
-   "id": "b18",
+   "id": "b17",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
@@ -116577,13 +115919,25 @@
   {
    "control": "none",
    "ground_y": 80.493,
-   "id": "b19",
+   "id": "b18",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
     -1792.0,
     80.493,
     3062.215
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 81.257,
+   "id": "b19",
+   "junction_type": "dead_end",
+   "osm_node_ids": [],
+   "position": [
+    -1335.757,
+    81.257,
+    3584.0
    ]
   },
   {
@@ -116600,13 +115954,13 @@
   },
   {
    "control": "none",
-   "ground_y": 81.257,
+   "ground_y": 58.42,
    "id": "b20",
    "junction_type": "dead_end",
    "osm_node_ids": [],
    "position": [
-    -1335.757,
-    81.257,
+    1335.878,
+    58.42,
     3584.0
    ]
   },
@@ -117791,14 +117145,14 @@
     1276227734
    ],
    "position": [
-    -973.173,
+    -973.196,
     84.327,
-    3290.622
+    3290.617
    ]
   },
   {
    "control": "none",
-   "ground_y": 84.399,
+   "ground_y": 84.398,
    "id": "c1276227753",
    "junction_type": "junction",
    "osm_node_ids": [
@@ -117806,9 +117160,9 @@
     1276227753
    ],
    "position": [
-    -1010.067,
-    84.399,
-    3281.16
+    -1010.075,
+    84.398,
+    3281.154
    ]
   },
   {
@@ -118044,7 +117398,7 @@
   },
   {
    "control": "none",
-   "ground_y": 64.449,
+   "ground_y": 64.443,
    "id": "c31386437",
    "junction_type": "junction",
    "osm_node_ids": [
@@ -118052,9 +117406,9 @@
     320093219
    ],
    "position": [
-    -1217.248,
-    64.449,
-    2608.169
+    -1215.95,
+    64.443,
+    2607.386
    ]
   },
   {
@@ -120316,7 +119670,7 @@
   },
   {
    "control": "none",
-   "ground_y": 84.706,
+   "ground_y": 84.711,
    "id": "c901066096",
    "junction_type": "junction",
    "osm_node_ids": [
@@ -120324,14 +119678,14 @@
     901067342
    ],
    "position": [
-    -1000.233,
-    84.706,
-    3304.584
+    -1002.108,
+    84.711,
+    3303.295
    ]
   },
   {
    "control": "none",
-   "ground_y": 84.351,
+   "ground_y": 84.346,
    "id": "c901070559",
    "junction_type": "junction",
    "osm_node_ids": [
@@ -120339,9 +119693,9 @@
     901070693
    ],
    "position": [
-    -982.937,
-    84.351,
-    3270.421
+    -982.85,
+    84.346,
+    3270.283
    ]
   },
   {
@@ -121518,20 +120872,6 @@
   },
   {
    "control": "none",
-   "ground_y": 65.474,
-   "id": "n11773638497",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    11773638497
-   ],
-   "position": [
-    -259.197,
-    65.474,
-    3484.303
-   ]
-  },
-  {
-   "control": "none",
    "ground_y": 65.974,
    "id": "n11773783719",
    "junction_type": "dead_end",
@@ -121556,6 +120896,20 @@
     -74.397,
     64.955,
     3098.786
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 71.144,
+   "id": "n11810044877",
+   "junction_type": "dead_end",
+   "osm_node_ids": [
+    11810044877
+   ],
+   "position": [
+    -1110.548,
+    71.144,
+    2859.393
    ]
   },
   {
@@ -122106,6 +121460,34 @@
   },
   {
    "control": "none",
+   "ground_y": 70.432,
+   "id": "n12865215967",
+   "junction_type": "junction",
+   "osm_node_ids": [
+    12865215967
+   ],
+   "position": [
+    -1097.342,
+    70.432,
+    2855.754
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 67.937,
+   "id": "n12865215974",
+   "junction_type": "fork",
+   "osm_node_ids": [
+    12865215974
+   ],
+   "position": [
+    -1062.748,
+    67.937,
+    2815.473
+   ]
+  },
+  {
+   "control": "none",
    "ground_y": 70.657,
    "id": "n12880174994",
    "junction_type": "dead_end",
@@ -122172,6 +121554,20 @@
     -1282.869,
     67.108,
     1871.594
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 65.434,
+   "id": "n13229846179",
+   "junction_type": "junction",
+   "osm_node_ids": [
+    13229846179
+   ],
+   "position": [
+    -264.642,
+    65.434,
+    3489.277
    ]
   },
   {
@@ -122694,16 +122090,16 @@
   },
   {
    "control": "none",
-   "ground_y": 65.272,
+   "ground_y": 65.286,
    "id": "n1435817911",
    "junction_type": "junction",
    "osm_node_ids": [
     1435817911
    ],
    "position": [
-    -313.389,
-    65.272,
-    3470.056
+    -313.201,
+    65.286,
+    3469.157
    ]
   },
   {
@@ -122718,132 +122114,6 @@
     -190.93,
     65.13,
     3482.283
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 58.414,
-   "id": "n14370257514",
-   "junction_type": "dead_end",
-   "osm_node_ids": [
-    14370257514
-   ],
-   "position": [
-    1336.804,
-    58.414,
-    3582.468
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 65.602,
-   "id": "n14395190175",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    14395190175
-   ],
-   "position": [
-    -267.668,
-    65.602,
-    3468.897
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 65.318,
-   "id": "n14395190177",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    14395190177
-   ],
-   "position": [
-    -226.762,
-    65.318,
-    3467.829
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 65.838,
-   "id": "n14395190178",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    14395190178
-   ],
-   "position": [
-    -267.543,
-    65.838,
-    3430.178
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 65.499,
-   "id": "n14395190179",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    14395190179
-   ],
-   "position": [
-    -244.381,
-    65.499,
-    3476.487
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 68.859,
-   "id": "n14427555202",
-   "junction_type": "dead_end",
-   "osm_node_ids": [
-    14427555202
-   ],
-   "position": [
-    -861.463,
-    68.859,
-    1844.518
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 70.752,
-   "id": "n14488808801",
-   "junction_type": "pass_through",
-   "osm_node_ids": [
-    14488808801
-   ],
-   "position": [
-    -136.629,
-    70.752,
-    2719.574
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 65.887,
-   "id": "n14489119486",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    14489119486
-   ],
-   "position": [
-    -1200.189,
-    65.887,
-    2667.327
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 66.286,
-   "id": "n14489119490",
-   "junction_type": "dead_end",
-   "osm_node_ids": [
-    14489119490
-   ],
-   "position": [
-    -1132.871,
-    66.286,
-    2634.412
    ]
   },
   {
@@ -123968,44 +123238,30 @@
   },
   {
    "control": "none",
-   "ground_y": 65.612,
+   "ground_y": 65.593,
    "id": "n3071803286",
    "junction_type": "junction",
    "osm_node_ids": [
     3071803286
    ],
    "position": [
-    -345.787,
-    65.612,
-    3430.81
+    -344.561,
+    65.593,
+    3432.887
    ]
   },
   {
    "control": "none",
-   "ground_y": 65.482,
-   "id": "n3071803287",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    3071803287
-   ],
-   "position": [
-    -254.316,
-    65.482,
-    3392.607
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 65.366,
+   "ground_y": 65.357,
    "id": "n3071803288",
    "junction_type": "junction",
    "osm_node_ids": [
     3071803288
    ],
    "position": [
-    -322.455,
-    65.366,
-    3453.856
+    -319.956,
+    65.357,
+    3456.388
    ]
   },
   {
@@ -124412,6 +123668,20 @@
     -1411.573,
     82.677,
     3123.994
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 58.753,
+   "id": "n3434095199",
+   "junction_type": "dead_end",
+   "osm_node_ids": [
+    3434095199
+   ],
+   "position": [
+    1359.131,
+    58.753,
+    3564.913
    ]
   },
   {
@@ -126054,16 +125324,16 @@
   },
   {
    "control": "none",
-   "ground_y": 65.988,
+   "ground_y": 66.017,
    "id": "n5590646565",
    "junction_type": "junction",
    "osm_node_ids": [
     5590646565
    ],
    "position": [
-    -387.021,
-    65.988,
-    3313.749
+    -384.526,
+    66.017,
+    3312.227
    ]
   },
   {
@@ -126082,16 +125352,16 @@
   },
   {
    "control": "none",
-   "ground_y": 65.846,
+   "ground_y": 65.863,
    "id": "n5590646567",
    "junction_type": "junction",
    "osm_node_ids": [
     5590646567
    ],
    "position": [
-    -386.724,
-    65.846,
-    3333.639
+    -384.548,
+    65.863,
+    3332.836
    ]
   },
   {
@@ -126110,16 +125380,16 @@
   },
   {
    "control": "none",
-   "ground_y": 65.793,
+   "ground_y": 65.83,
    "id": "n5590646569",
    "junction_type": "junction",
    "osm_node_ids": [
     5590646569
    ],
    "position": [
-    -386.747,
-    65.793,
-    3349.76
+    -384.567,
+    65.83,
+    3348.435
    ]
   },
   {
@@ -126138,16 +125408,16 @@
   },
   {
    "control": "none",
-   "ground_y": 65.738,
+   "ground_y": 65.755,
    "id": "n5590646571",
    "junction_type": "junction",
    "osm_node_ids": [
     5590646571
    ],
    "position": [
-    -386.352,
-    65.738,
-    3373.74
+    -384.588,
+    65.755,
+    3373.444
    ]
   },
   {
@@ -126278,16 +125548,44 @@
   },
   {
    "control": "none",
-   "ground_y": 65.808,
-   "id": "n5590646582",
+   "ground_y": 65.482,
+   "id": "n5590646581",
    "junction_type": "junction",
+   "osm_node_ids": [
+    5590646581
+   ],
+   "position": [
+    -254.316,
+    65.482,
+    3392.607
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 65.522,
+   "id": "n5590646582",
+   "junction_type": "dead_end",
    "osm_node_ids": [
     5590646582
    ],
    "position": [
-    -282.178,
-    65.808,
-    3444.128
+    -298.601,
+    65.522,
+    3460.14
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 65.343,
+   "id": "n5590646583",
+   "junction_type": "dead_end",
+   "osm_node_ids": [
+    5590646583
+   ],
+   "position": [
+    -289.557,
+    65.343,
+    3479.784
    ]
   },
   {
@@ -126306,9 +125604,23 @@
   },
   {
    "control": "none",
+   "ground_y": 65.261,
+   "id": "n5590646587",
+   "junction_type": "dead_end",
+   "osm_node_ids": [
+    5590646587
+   ],
+   "position": [
+    -279.952,
+    65.261,
+    3497.933
+   ]
+  },
+  {
+   "control": "none",
    "ground_y": 65.294,
    "id": "n5590646593",
-   "junction_type": "pass_through",
+   "junction_type": "junction",
    "osm_node_ids": [
     5590646593
    ],
@@ -127622,16 +126934,16 @@
   },
   {
    "control": "none",
-   "ground_y": 68.778,
+   "ground_y": 68.856,
    "id": "n6317355033",
    "junction_type": "dead_end",
    "osm_node_ids": [
     6317355033
    ],
    "position": [
-    -851.529,
-    68.778,
-    1829.129
+    -848.576,
+    68.856,
+    1827.999
    ]
   },
   {
@@ -127758,20 +127070,6 @@
     -1070.091,
     85.688,
     3253.945
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 85.139,
-   "id": "n6361587680",
-   "junction_type": "pass_through",
-   "osm_node_ids": [
-    6361587680
-   ],
-   "position": [
-    -1225.304,
-    85.139,
-    3203.325
    ]
   },
   {
@@ -136344,20 +135642,6 @@
   },
   {
    "control": "none",
-   "ground_y": 65.337,
-   "id": "n7041093020",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    7041093020
-   ],
-   "position": [
-    -270.538,
-    65.337,
-    3489.393
-   ]
-  },
-  {
-   "control": "none",
    "ground_y": 66.726,
    "id": "n7057347982",
    "junction_type": "pass_through",
@@ -137925,10 +137209,10 @@
    ]
   },
   {
-   "control": "none",
+   "control": "signals",
    "ground_y": 69.963,
    "id": "n901053069",
-   "junction_type": "pass_through",
+   "junction_type": "junction",
    "osm_node_ids": [
     901053069
    ],
@@ -140851,20 +140135,6 @@
    ]
   },
   {
-   "control": "signals",
-   "ground_y": 68.403,
-   "id": "n901065757",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    901065757
-   ],
-   "position": [
-    -1068.46,
-    68.403,
-    2827.688
-   ]
-  },
-  {
    "control": "none",
    "ground_y": 69.79,
    "id": "n901065804",
@@ -141034,16 +140304,16 @@
   },
   {
    "control": "none",
-   "ground_y": 84.713,
+   "ground_y": 84.699,
    "id": "n901068365",
    "junction_type": "junction",
    "osm_node_ids": [
     901068365
    ],
    "position": [
-    -1032.933,
-    84.713,
-    3309.512
+    -1031.262,
+    84.699,
+    3309.994
    ]
   },
   {
@@ -141230,20 +140500,6 @@
   },
   {
    "control": "none",
-   "ground_y": 84.978,
-   "id": "n903975907",
-   "junction_type": "pass_through",
-   "osm_node_ids": [
-    903975907
-   ],
-   "position": [
-    -1246.666,
-    84.978,
-    3173.916
-   ]
-  },
-  {
-   "control": "none",
    "ground_y": 82.47,
    "id": "n903975966",
    "junction_type": "pass_through",
@@ -141254,6 +140510,20 @@
     -1434.848,
     82.47,
     3090.612
+   ]
+  },
+  {
+   "control": "none",
+   "ground_y": 85.096,
+   "id": "n903975973",
+   "junction_type": "dead_end",
+   "osm_node_ids": [
+    903975973
+   ],
+   "position": [
+    -1222.198,
+    85.096,
+    3206.263
    ]
   },
   {
@@ -141806,7 +141076,7 @@
    "control": "none",
    "ground_y": 59.036,
    "id": "n903991496",
-   "junction_type": "pass_through",
+   "junction_type": "junction",
    "osm_node_ids": [
     903991496
    ],
@@ -142640,20 +141910,6 @@
     1573.776,
     64.13,
     1886.253
-   ]
-  },
-  {
-   "control": "none",
-   "ground_y": 59.093,
-   "id": "n903993905",
-   "junction_type": "junction",
-   "osm_node_ids": [
-    903993905
-   ],
-   "position": [
-    1254.381,
-    59.093,
-    3563.319
    ]
   },
   {
@@ -145171,6 +144427,117 @@
    "width_m": 3.0
   },
   {
+   "class": "footway",
+   "covered": false,
+   "id": "p68660896",
+   "kind": "crossing",
+   "name": null,
+   "osm_way_id": 68660896,
+   "polyline": [
+    [
+     -963.989,
+     65.112,
+     2644.975
+    ],
+    [
+     -958.126,
+     65.112,
+     2636.927
+    ],
+    [
+     -955.78,
+     65.084,
+     2634.11
+    ],
+    [
+     -955.778,
+     65.084,
+     2634.108
+    ],
+    [
+     -955.492,
+     65.081,
+     2633.764
+    ],
+    [
+     -955.49,
+     65.081,
+     2633.762
+    ],
+    [
+     -953.114,
+     65.152,
+     2630.909
+    ],
+    [
+     -952.826,
+     65.149,
+     2630.563
+    ],
+    [
+     -951.449,
+     65.134,
+     2628.909
+    ],
+    [
+     -950.315,
+     65.109,
+     2627.171
+    ],
+    [
+     -950.069,
+     65.104,
+     2626.794
+    ],
+    [
+     -946.411,
+     65.023,
+     2621.187
+    ],
+    [
+     -940.798,
+     64.607,
+     2613.103
+    ],
+    [
+     -940.087,
+     64.604,
+     2610.914
+    ],
+    [
+     -939.948,
+     64.603,
+     2610.486
+    ],
+    [
+     -939.913,
+     64.603,
+     2610.378
+    ],
+    [
+     -939.459,
+     64.598,
+     2606.893
+    ],
+    [
+     -939.466,
+     64.598,
+     2606.828
+    ],
+    [
+     -939.512,
+     64.598,
+     2606.38
+    ],
+    [
+     -939.539,
+     64.598,
+     2606.115
+    ]
+   ],
+   "width_m": 2.0
+  },
+  {
    "class": "path",
    "covered": false,
    "id": "p68661075",
@@ -146846,11 +146213,6 @@
      -950.623,
      65.436,
      2653.147
-    ],
-    [
-     -947.826,
-     65.435,
-     2654.905
     ],
     [
      -947.055,
@@ -149520,6 +148882,16 @@
      3347.022
     ],
     [
+     -1094.143,
+     85.664,
+     3350.002
+    ],
+    [
+     -1093.916,
+     85.764,
+     3350.391
+    ],
+    [
      -1093.268,
      85.764,
      3351.501
@@ -149632,9 +149004,9 @@
      2854.629
     ],
     [
-     -1068.994,
-     69.489,
-     2845.616
+     -1068.428,
+     69.731,
+     2850.687
     ]
    ],
    "width_m": 4.0
@@ -149750,6 +149122,52 @@
     ]
    ],
    "width_m": 1.5
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p206780047",
+   "kind": "crossing",
+   "name": null,
+   "osm_way_id": 206780047,
+   "polyline": [
+    [
+     -946.411,
+     65.023,
+     2621.187
+    ],
+    [
+     -944.421,
+     65.043,
+     2622.785
+    ],
+    [
+     -944.07,
+     65.044,
+     2623.067
+    ],
+    [
+     -940.006,
+     65.051,
+     2626.332
+    ],
+    [
+     -935.945,
+     65.059,
+     2629.641
+    ],
+    [
+     -935.596,
+     65.06,
+     2629.925
+    ],
+    [
+     -932.537,
+     65.066,
+     2632.419
+    ]
+   ],
+   "width_m": 3.0
   },
   {
    "class": "cycleway",
@@ -151155,59 +150573,29 @@
    "osm_way_id": 286603941,
    "polyline": [
     [
-     -277.786,
-     65.304,
-     3492.83
+     -279.952,
+     65.281,
+     3497.933
     ],
     [
-     -275.36,
-     65.314,
-     3494.674
+     -276.131,
+     65.381,
+     3496.088
     ],
     [
-     -275.002,
-     65.415,
-     3494.946
+     -266.814,
+     65.146,
+     3513.968
     ],
     [
-     -266.578,
-     65.293,
-     3501.349
+     -264.423,
+     64.595,
+     3523.61
     ],
     [
-     -266.22,
-     65.187,
-     3501.622
-    ],
-    [
-     -265.545,
-     65.177,
-     3502.135
-    ],
-    [
-     -257.067,
-     64.223,
-     3519.385
-    ],
-    [
-     -257.067,
-     64.221,
-     3519.405
-    ],
-    [
-     -257.072,
-     64.292,
-     3519.855
-    ],
-    [
-     -257.101,
-     64.126,
-     3522.385
-    ],
-    [
-     -257.862,
-     63.701,
-     3527.967
+     -264.17,
+     64.108,
+     3528.634
     ],
     [
      -264.759,
@@ -153176,22 +152564,12 @@
    "polyline": [
     [
      -1302.925,
-     83.766,
+     83.749,
      3212.538
     ],
     [
-     -1302.351,
-     83.735,
-     3216.034
-    ],
-    [
-     -1302.278,
-     83.832,
-     3216.478
-    ],
-    [
      -1302.241,
-     83.83,
+     83.689,
      3216.7
     ],
     [
@@ -153597,16 +152975,6 @@
      -1259.09,
      84.79,
      3218.359
-    ],
-    [
-     -1256.345,
-     84.62,
-     3222.713
-    ],
-    [
-     -1256.105,
-     84.52,
-     3223.094
     ],
     [
      -1255.717,
@@ -156043,34 +155411,34 @@
    "osm_way_id": 403402718,
    "polyline": [
     [
-     -974.676,
-     65.427,
-     2642.604
+     -972.767,
+     65.385,
+     2642.62
     ],
     [
-     -970.291,
-     65.373,
-     2632.621
+     -978.76,
+     65.509,
+     2642.323
     ],
     [
-     -971.225,
-     64.883,
-     2624.88
+     -980.118,
+     65.563,
+     2634.79
     ],
     [
-     -976.27,
-     64.645,
-     2612.881
+     -977.921,
+     65.642,
+     2619.954
     ],
     [
-     -996.295,
-     63.652,
-     2562.286
+     -1002.587,
+     65.587,
+     2571.052
     ],
     [
-     -1006.827,
-     63.438,
-     2540.561
+     -1007.53,
+     64.347,
+     2547.532
     ],
     [
      -1015.006,
@@ -159122,7 +158490,7 @@
    "polyline": [
     [
      -1139.657,
-     59.032,
+     58.972,
      2512.705
     ],
     [
@@ -159158,12 +158526,12 @@
    "polyline": [
     [
      -1139.657,
-     59.032,
+     58.972,
      2512.705
     ],
     [
      -1139.152,
-     59.667,
+     59.578,
      2514.031
     ],
     [
@@ -162384,6 +161752,152 @@
   {
    "class": "footway",
    "covered": false,
+   "id": "p585259170",
+   "kind": "crossing",
+   "name": null,
+   "osm_way_id": 585259170,
+   "polyline": [
+    [
+     -1216.109,
+     64.635,
+     2625.445
+    ],
+    [
+     -1219.039,
+     64.631,
+     2619.453
+    ],
+    [
+     -1222.76,
+     64.632,
+     2613.582
+    ],
+    [
+     -1223.001,
+     64.632,
+     2613.202
+    ],
+    [
+     -1225.27,
+     64.61,
+     2609.622
+    ],
+    [
+     -1225.511,
+     64.611,
+     2609.242
+    ],
+    [
+     -1228.295,
+     64.612,
+     2604.85
+    ],
+    [
+     -1230.934,
+     64.61,
+     2600.368
+    ],
+    [
+     -1231.162,
+     64.61,
+     2599.98
+    ],
+    [
+     -1233.076,
+     64.609,
+     2596.73
+    ],
+    [
+     -1229.648,
+     64.542,
+     2593.963
+    ],
+    [
+     -1229.298,
+     64.542,
+     2593.68
+    ],
+    [
+     -1225.098,
+     64.549,
+     2590.29
+    ],
+    [
+     -1220.343,
+     64.549,
+     2588.186
+    ],
+    [
+     -1219.931,
+     64.549,
+     2588.004
+    ],
+    [
+     -1216.925,
+     64.55,
+     2586.674
+    ],
+    [
+     -1215.821,
+     64.556,
+     2588.657
+    ],
+    [
+     -1215.602,
+     64.556,
+     2589.05
+    ],
+    [
+     -1212.217,
+     64.557,
+     2595.126
+    ],
+    [
+     -1208.441,
+     64.556,
+     2600.964
+    ],
+    [
+     -1208.197,
+     64.556,
+     2601.342
+    ],
+    [
+     -1205.913,
+     64.538,
+     2604.872
+    ],
+    [
+     -1205.669,
+     64.539,
+     2605.25
+    ],
+    [
+     -1202.843,
+     64.54,
+     2609.619
+    ],
+    [
+     -1200.596,
+     64.536,
+     2614.333
+    ],
+    [
+     -1200.402,
+     64.536,
+     2614.74
+    ],
+    [
+     -1200.168,
+     64.536,
+     2615.231
+    ]
+   ],
+   "width_m": 3.0
+  },
+  {
+   "class": "footway",
+   "covered": false,
    "id": "p585259172",
    "kind": "crossing",
    "name": null,
@@ -163491,9 +163005,49 @@
      3254.564
     ],
     [
-     -1003.404,
+     -1002.563,
+     84.231,
+     3255.039
+    ],
+    [
+     -1002.117,
      84.232,
-     3255.22
+     3255.101
+    ],
+    [
+     -999.836,
+     84.285,
+     3255.418
+    ],
+    [
+     -997.53,
+     84.287,
+     3254.473
+    ],
+    [
+     -997.114,
+     84.287,
+     3254.302
+    ],
+    [
+     -995.538,
+     84.288,
+     3253.656
+    ],
+    [
+     -994.264,
+     84.282,
+     3252.378
+    ],
+    [
+     -993.946,
+     84.281,
+     3252.059
+    ],
+    [
+     -990.586,
+     84.264,
+     3248.689
     ]
    ],
    "width_m": 3.0
@@ -163588,38 +163142,78 @@
    "osm_way_id": 585506057,
    "polyline": [
     [
-     -1019.511,
+     -1012.208,
+     84.554,
+     3313.639
+    ],
+    [
+     -1014.419,
      84.555,
-     3299.298
+     3306.901
     ],
     [
-     -1020.393,
-     84.556,
-     3298.477
+     -1014.419,
+     84.555,
+     3306.901
     ],
     [
-     -1020.722,
-     84.556,
-     3298.17
+     -1014.56,
+     84.555,
+     3306.474
+    ],
+    [
+     -1014.56,
+     84.555,
+     3306.474
+    ],
+    [
+     -1015.09,
+     84.555,
+     3304.858
+    ],
+    [
+     -1015.716,
+     84.554,
+     3303.275
+    ],
+    [
+     -1015.882,
+     84.554,
+     3302.857
+    ],
+    [
+     -1016.307,
+     84.553,
+     3301.781
+    ],
+    [
+     -1019.603,
+     84.567,
+     3299.045
+    ],
+    [
+     -1019.95,
+     84.567,
+     3298.758
     ],
     [
      -1021.258,
-     84.556,
+     84.567,
      3297.671
     ],
     [
-     -1023.113,
-     84.555,
-     3295.752
+     -1022.444,
+     84.567,
+     3296.444
     ],
     [
-     -1023.426,
-     84.555,
-     3295.428
+     -1022.757,
+     84.566,
+     3296.121
     ],
     [
      -1024.431,
-     84.554,
+     84.565,
      3294.388
     ]
    ],
@@ -163654,19 +163248,49 @@
      3321.651
     ],
     [
-     -987.665,
+     -987.662,
      84.509,
-     3321.062
+     3321.067
     ],
     [
-     -987.242,
+     -987.238,
      84.509,
-     3320.909
+     3320.915
     ],
     [
-     -986.687,
+     -983.702,
      84.509,
-     3320.707
+     3319.644
+    ],
+    [
+     -981.488,
+     84.476,
+     3319.587
+    ],
+    [
+     -981.038,
+     84.476,
+     3319.576
+    ],
+    [
+     -977.587,
+     84.475,
+     3319.487
+    ],
+    [
+     -974.142,
+     84.478,
+     3320.212
+    ],
+    [
+     -973.702,
+     84.479,
+     3320.304
+    ],
+    [
+     -968.71,
+     84.484,
+     3321.354
     ]
    ],
    "width_m": 3.0
@@ -163695,29 +163319,29 @@
      3292.819
     ],
     [
-     -968.206,
-     84.307,
-     3308.526
+     -967.973,
+     84.279,
+     3309.639
     ],
     [
-     -970.644,
-     84.579,
-     3320.426
+     -968.71,
+     84.269,
+     3321.354
     ],
     [
-     -970.327,
-     84.667,
-     3333.383
+     -968.61,
+     84.683,
+     3334.009
     ],
     [
-     -970.529,
-     84.712,
-     3338.713
+     -969.7,
+     84.732,
+     3340.87
     ],
     [
-     -970.546,
-     84.616,
-     3339.163
+     -969.771,
+     84.636,
+     3341.314
     ],
     [
      -970.897,
@@ -163773,7 +163397,7 @@
    "polyline": [
     [
      -1024.431,
-     84.654,
+     84.665,
      3294.388
     ],
     [
@@ -163863,12 +163487,94 @@
      3318.448
     ],
     [
-     -1013.121,
-     84.451,
-     3313.364
+     -1012.208,
+     84.45,
+     3313.639
     ]
    ],
    "width_m": 2.0
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p585506071",
+   "kind": "crossing",
+   "name": null,
+   "osm_way_id": 585506071,
+   "polyline": [
+    [
+     -1083.542,
+     69.565,
+     2846.088
+    ],
+    [
+     -1084.47,
+     69.551,
+     2845.026
+    ],
+    [
+     -1084.766,
+     69.547,
+     2844.688
+    ],
+    [
+     -1085.177,
+     69.542,
+     2844.218
+    ],
+    [
+     -1086.797,
+     69.511,
+     2842.37
+    ]
+   ],
+   "width_m": 3.0
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p585506072",
+   "kind": "crossing",
+   "name": null,
+   "osm_way_id": 585506072,
+   "polyline": [
+    [
+     -1070.898,
+     70.264,
+     2860.998
+    ],
+    [
+     -1072.738,
+     70.272,
+     2861.01
+    ],
+    [
+     -1073.188,
+     70.274,
+     2861.013
+    ],
+    [
+     -1076.652,
+     70.289,
+     2861.036
+    ],
+    [
+     -1080.109,
+     70.3,
+     2860.976
+    ],
+    [
+     -1080.559,
+     70.302,
+     2860.968
+    ],
+    [
+     -1084.322,
+     70.098,
+     2860.902
+    ]
+   ],
+   "width_m": 3.0
   },
   {
    "class": "path",
@@ -167932,42 +167638,57 @@
    "width_m": 2.0
   },
   {
-   "class": "footway",
+   "class": "path",
    "covered": false,
    "id": "p640915974",
-   "kind": "sidewalk",
+   "kind": "path",
    "name": null,
    "osm_way_id": 640915974,
    "polyline": [
     [
-     -974.676,
-     65.427,
-     2642.604
+     -972.767,
+     65.385,
+     2642.62
     ],
     [
-     -974.291,
-     65.498,
-     2645.962
+     -973.446,
+     65.468,
+     2645.97
     ],
     [
-     -974.126,
-     65.639,
-     2649.486
+     -973.649,
+     65.605,
+     2649.49
     ],
     [
-     -975.499,
-     65.59,
-     2656.973
+     -972.454,
+     65.717,
+     2656.067
     ],
     [
-     -978.799,
-     65.665,
-     2664.599
+     -972.067,
+     65.651,
+     2658.281
     ],
     [
-     -997.025,
-     65.985,
-     2694.381
+     -972.236,
+     65.602,
+     2660.657
+    ],
+    [
+     -972.769,
+     65.626,
+     2663.43
+    ],
+    [
+     -973.98,
+     65.65,
+     2665.775
+    ],
+    [
+     -993.763,
+     65.978,
+     2695.499
     ],
     [
      -1012.739,
@@ -167980,7 +167701,7 @@
      2747.587
     ]
    ],
-   "width_m": 3.5
+   "width_m": 3.0
   },
   {
    "class": "footway",
@@ -170269,14 +169990,14 @@
    "osm_way_id": 679366763,
    "polyline": [
     [
-     -1054.317,
-     67.933,
-     2815.414
+     -1067.324,
+     69.398,
+     2845.33
     ],
     [
-     -1052.601,
-     67.926,
-     2816.173
+     -1062.116,
+     68.502,
+     2829.922
     ],
     [
      -1029.589,
@@ -172380,18 +172101,28 @@
     ],
     [
      -1255.997,
-     65.016,
+     65.024,
      2650.036
     ],
     [
-     -1225.711,
-     64.782,
-     2631.36
+     -1216.109,
+     64.735,
+     2625.445
     ],
     [
-     -1222.028,
-     64.762,
-     2629.092
+     -1200.168,
+     64.636,
+     2615.231
+    ],
+    [
+     -1156.452,
+     64.509,
+     2589.607
+    ],
+    [
+     -1134.796,
+     64.461,
+     2575.777
     ]
    ],
    "width_m": 3.5
@@ -173293,14 +173024,14 @@
      2560.926
     ],
     [
-     -1171.776,
+     -1171.764,
      64.522,
-     2562.362
+     2562.357
     ],
     [
-     -1172.19,
+     -1172.178,
      64.523,
-     2562.538
+     2562.533
     ],
     [
      -1183.488,
@@ -173309,16 +173040,31 @@
     ],
     [
      -1214.483,
-     64.65,
+     64.649,
      2585.818
     ],
     [
      -1216.925,
      64.656,
      2586.674
+    ],
+    [
+     -1219.581,
+     64.674,
+     2585.984
+    ],
+    [
+     -1220.741,
+     64.7,
+     2584.462
+    ],
+    [
+     -1223.27,
+     64.772,
+     2580.107
     ]
    ],
-   "width_m": 3.5
+   "width_m": 2.0
   },
   {
    "class": "footway",
@@ -173583,28 +173329,18 @@
    "osm_way_id": 679366824,
    "polyline": [
     [
-     -1013.121,
-     84.612,
-     3313.364
+     -1012.208,
+     84.654,
+     3313.639
     ],
     [
-     -1016.46,
-     84.646,
-     3312.001
-    ],
-    [
-     -1019.845,
-     84.693,
-     3311.505
-    ],
-    [
-     -1025.245,
-     84.762,
-     3313.013
+     -1018.091,
+     84.687,
+     3311.387
     ],
     [
      -1030.915,
-     84.833,
+     84.854,
      3316.019
     ],
     [
@@ -174439,43 +174175,33 @@
     ],
     [
      -118.492,
-     70.741,
+     70.745,
      2749.34
     ],
     [
      -119.467,
-     70.747,
+     70.762,
      2748.054
     ],
     [
      -120.849,
-     70.76,
+     70.799,
      2744.998
     ],
     [
      -130.509,
-     70.853,
+     71.074,
      2722.36
     ],
     [
      -138.012,
-     71.281,
+     71.306,
      2702.986
     ],
     [
      -138.224,
      71.326,
      2701.206
-    ],
-    [
-     -138.199,
-     71.327,
-     2701.149
-    ],
-    [
-     -138.018,
-     71.336,
-     2700.738
     ],
     [
      -137.601,
@@ -175786,14 +175512,14 @@
      2744.103
     ],
     [
-     -1002.355,
+     -1002.337,
      66.378,
-     2740.877
+     2740.848
     ],
     [
-     -1002.118,
+     -1002.1,
      66.371,
-     2740.494
+     2740.465
     ],
     [
      -999.38,
@@ -176260,7 +175986,7 @@
     ],
     [
      -1233.076,
-     64.638,
+     64.637,
      2596.73
     ]
    ],
@@ -177006,8 +176732,13 @@
     ],
     [
      -1017.792,
-     62.602,
+     62.514,
      2510.111
+    ],
+    [
+     -1014.657,
+     62.58,
+     2512.361
     ]
    ],
    "width_m": 3.5
@@ -177400,7 +177131,7 @@
     ],
     [
      -1005.396,
-     62.964,
+     62.971,
      2345.709
     ]
    ],
@@ -178108,32 +177839,27 @@
    "polyline": [
     [
      -1233.076,
-     64.708,
+     64.709,
      2596.73
     ],
     [
-     -1234.912,
-     64.726,
-     2600.781
-    ],
-    [
      -1234.992,
-     64.727,
+     64.733,
      2600.958
     ],
     [
      -1236.639,
-     64.739,
+     64.748,
      2603.099
     ],
     [
      -1244.748,
-     64.799,
+     64.804,
      2608.36
     ],
     [
      -1249.942,
-     64.837,
+     64.84,
      2611.536
     ],
     [
@@ -178175,6 +177901,57 @@
      -1295.266,
      65.232,
      2637.367
+    ]
+   ],
+   "width_m": 3.5
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p679366870",
+   "kind": "sidewalk",
+   "name": null,
+   "osm_way_id": 679366870,
+   "polyline": [
+    [
+     -1014.657,
+     62.58,
+     2512.361
+    ],
+    [
+     -993.559,
+     63.868,
+     2563.576
+    ],
+    [
+     -978.834,
+     64.434,
+     2599.58
+    ],
+    [
+     -978.664,
+     64.44,
+     2599.997
+    ],
+    [
+     -964.524,
+     65.093,
+     2634.571
+    ],
+    [
+     -963.959,
+     65.167,
+     2638.043
+    ],
+    [
+     -963.885,
+     65.212,
+     2642.943
+    ],
+    [
+     -963.989,
+     65.212,
+     2644.975
     ]
    ],
    "width_m": 3.5
@@ -178587,22 +178364,22 @@
     ],
     [
      -1036.723,
-     84.833,
+     84.855,
      3306.068
     ],
     [
      -1032.765,
-     84.79,
+     84.779,
      3303.803
     ],
     [
      -1026.772,
-     84.691,
+     84.701,
      3297.945
     ],
     [
      -1024.431,
-     84.654,
+     84.665,
      3294.388
     ]
    ],
@@ -178985,32 +178762,67 @@
      2766.854
     ],
     [
-     -1055.093,
-     67.401,
-     2786.142
+     -1075.377,
+     68.458,
+     2817.506
     ],
     [
-     -1071.343,
-     67.73,
-     2801.287
+     -1075.582,
+     68.472,
+     2817.841
     ],
     [
-     -1073.354,
-     67.783,
-     2802.914
+     -1075.818,
+     68.488,
+     2818.224
     ],
     [
-     -1075.31,
-     67.877,
-     2805.485
+     -1079.105,
+     68.673,
+     2823.569
     ],
     [
-     -1072.822,
-     67.985,
-     2806.551
+     -1079.34,
+     68.692,
+     2823.952
+    ],
+    [
+     -1088.417,
+     69.507,
+     2838.712
+    ],
+    [
+     -1093.825,
+     70.115,
+     2846.608
+    ],
+    [
+     -1096.397,
+     70.302,
+     2848.874
+    ],
+    [
+     -1105.649,
+     70.894,
+     2853.711
+    ],
+    [
+     -1106.048,
+     70.92,
+     2853.919
+    ],
+    [
+     -1107.705,
+     71.023,
+     2854.785
+    ],
+    [
+     -1105.215,
+     70.945,
+     2857.34
     ]
    ],
-   "width_m": 3.5
+   "width_m": 1.5
   },
   {
    "class": "footway",
@@ -179729,24 +179541,9 @@
    "osm_way_id": 679366887,
    "polyline": [
     [
-     -1085.369,
-     68.53,
-     2830.428
-    ],
-    [
-     -1083.447,
-     69.201,
-     2837.011
-    ],
-    [
-     -1082.707,
-     69.534,
-     2843.751
-    ],
-    [
-     -1083.316,
-     70.436,
-     2861.344
+     -1084.322,
+     70.414,
+     2860.902
     ],
     [
      -1083.829,
@@ -179774,13 +179571,8 @@
      3104.76
     ],
     [
-     -1049.008,
-     82.801,
-     3143.538
-    ],
-    [
      -1047.193,
-     82.89,
+     82.861,
      3148.998
     ],
     [
@@ -207774,27 +207566,37 @@
    "osm_way_id": 680262664,
    "polyline": [
     [
-     1260.813,
-     59.351,
+     1264.627,
+     59.175,
      3584.0
     ],
     [
-     1253.379,
-     59.248,
-     3569.867
+     1264.812,
+     59.14,
+     3571.251
     ],
     [
-     1253.17,
-     59.245,
-     3569.469
+     1269.293,
+     59.208,
+     3554.179
     ],
     [
-     1251.483,
-     59.221,
-     3566.261
+     1269.114,
+     59.096,
+     3553.895
+    ],
+    [
+     1268.874,
+     59.096,
+     3553.514
+    ],
+    [
+     1266.983,
+     59.207,
+     3550.515
     ]
    ],
-   "width_m": 1.5
+   "width_m": 3.5
   },
   {
    "class": "footway",
@@ -236353,7 +236155,7 @@
     ],
     [
      -996.433,
-     62.974,
+     62.979,
      2341.233
     ],
     [
@@ -240648,7 +240450,7 @@
    "polyline": [
     [
      -1005.396,
-     62.964,
+     62.971,
      2345.709
     ],
     [
@@ -243031,39 +242833,39 @@
    "osm_way_id": 680606107,
    "polyline": [
     [
-     -847.552,
-     68.664,
-     1813.876
+     -847.825,
+     68.653,
+     1814.573
     ],
     [
-     -844.16,
-     68.79,
-     1812.663
+     -840.387,
+     68.789,
+     1811.639
     ],
     [
-     -843.737,
-     68.79,
-     1812.511
+     -837.185,
+     68.789,
+     1810.354
     ],
     [
-     -840.486,
-     68.79,
-     1811.349
+     -837.185,
+     68.789,
+     1810.354
     ],
     [
-     -837.233,
-     68.79,
-     1810.191
+     -836.767,
+     68.789,
+     1810.187
     ],
     [
-     -836.809,
-     68.79,
-     1810.04
+     -836.767,
+     68.789,
+     1810.187
     ],
     [
-     -834.457,
-     69.067,
-     1809.202
+     -833.829,
+     69.093,
+     1809.008
     ]
    ],
    "width_m": 3.0
@@ -243107,28 +242909,13 @@
      1854.327
     ],
     [
-     -861.463,
-     68.879,
-     1844.518
-    ],
-    [
-     -858.952,
-     68.868,
-     1843.468
-    ],
-    [
-     -858.536,
-     68.966,
-     1843.294
-    ],
-    [
      -852.123,
      68.96,
      1840.612
     ],
     [
      -838.116,
-     69.092,
+     69.109,
      1834.757
     ]
    ],
@@ -244569,22 +244356,17 @@
    "osm_way_id": 680606137,
    "polyline": [
     [
-     -834.457,
-     68.891,
-     1809.202
+     -833.829,
+     69.193,
+     1809.008
     ],
     [
-     -834.02,
-     69.206,
-     1807.573
+     -831.741,
+     69.301,
+     1806.582
     ],
     [
-     -832.844,
-     69.263,
-     1806.516
-    ],
-    [
-     -796.309,
+     -795.623,
      70.393,
      1792.0
     ]
@@ -244616,28 +244398,28 @@
     ],
     [
      -831.319,
-     69.275,
+     69.285,
      1851.271
     ],
     [
      -838.116,
-     69.092,
+     69.109,
      1834.757
     ],
     [
      -845.496,
-     68.902,
+     68.917,
      1816.816
     ],
     [
      -846.501,
-     68.895,
+     68.9,
      1815.363
     ],
     [
-     -847.552,
-     68.891,
-     1813.876
+     -847.825,
+     68.889,
+     1814.573
     ]
    ],
    "width_m": 2.0
@@ -246334,18 +246116,18 @@
     ],
     [
      -812.034,
-     69.469,
+     69.471,
      1863.728
     ],
     [
-     -834.265,
-     68.899,
-     1811.426
+     -833.475,
+     68.914,
+     1811.533
     ],
     [
-     -834.457,
-     68.891,
-     1809.202
+     -833.829,
+     68.89,
+     1809.008
     ]
    ],
    "width_m": 2.0
@@ -247009,24 +246791,34 @@
    "osm_way_id": 680606207,
    "polyline": [
     [
-     -847.552,
-     68.764,
-     1813.876
+     -847.825,
+     68.753,
+     1814.573
     ],
     [
-     -850.034,
-     68.713,
-     1813.987
+     -849.938,
+     68.71,
+     1814.666
     ],
     [
-     -866.323,
+     -866.287,
      68.331,
-     1821.226
+     1821.32
     ],
     [
-     -866.734,
+     -866.288,
+     68.331,
+     1821.32
+    ],
+    [
+     -866.704,
      68.321,
-     1821.409
+     1821.489
+    ],
+    [
+     -866.705,
+     68.321,
+     1821.49
     ],
     [
      -869.206,
@@ -254593,12 +254385,12 @@
    "polyline": [
     [
      -1036.723,
-     84.833,
+     84.855,
      3306.068
     ],
     [
      -1060.097,
-     85.459,
+     85.46,
      3261.477
     ],
     [
@@ -254752,7 +254544,7 @@
     ],
     [
      -831.319,
-     69.275,
+     69.285,
      1851.271
     ]
    ],
@@ -261913,7 +261705,7 @@
     ],
     [
      1260.809,
-     59.208,
+     59.209,
      3547.408
     ],
     [
@@ -263669,9 +263461,9 @@
    "osm_way_id": 1267500468,
    "polyline": [
     [
-     -930.607,
-     65.059,
-     2628.325
+     -929.791,
+     65.054,
+     2627.288
     ],
     [
      -890.315,
@@ -264366,9 +264158,14 @@
      3373.965
     ],
     [
-     56.214,
-     58.674,
-     3374.049
+     55.354,
+     58.665,
+     3373.953
+    ],
+    [
+     55.714,
+     58.668,
+     3373.967
     ],
     [
      60.417,
@@ -264790,9 +264587,19 @@
    "osm_way_id": 1267603787,
    "polyline": [
     [
-     64.975,
+     68.563,
+     58.764,
+     3316.471
+    ],
+    [
+     65.553,
+     58.765,
+     3318.194
+    ],
+    [
+     65.162,
      58.665,
-     3318.562
+     3318.418
     ],
     [
      60.648,
@@ -264825,9 +264632,49 @@
      3329.334
     ],
     [
-     41.474,
+     40.311,
      58.685,
-     3332.158
+     3332.838
+    ],
+    [
+     39.922,
+     58.619,
+     3333.065
+    ],
+    [
+     38.099,
+     58.716,
+     3334.129
+    ],
+    [
+     35.077,
+     58.718,
+     3334.428
+    ],
+    [
+     34.63,
+     58.618,
+     3334.472
+    ],
+    [
+     32.936,
+     58.619,
+     3334.64
+    ],
+    [
+     31.239,
+     58.619,
+     3334.752
+    ],
+    [
+     30.79,
+     58.719,
+     3334.781
+    ],
+    [
+     28.314,
+     58.719,
+     3334.945
     ]
    ],
    "width_m": 2.5
@@ -264999,19 +264846,59 @@
    "osm_way_id": 1267603791,
    "polyline": [
     [
-     39.061,
-     58.6,
-     3345.126
+     26.407,
+     58.671,
+     3342.794
     ],
     [
-     39.354,
+     28.627,
+     58.642,
+     3344.069
+    ],
+    [
+     29.619,
+     58.639,
+     3344.277
+    ],
+    [
+     31.19,
+     58.639,
+     3344.225
+    ],
+    [
+     31.64,
+     58.539,
+     3344.21
+    ],
+    [
+     33.339,
+     58.539,
+     3344.154
+    ],
+    [
+     35.036,
+     58.539,
+     3344.034
+    ],
+    [
+     35.484,
+     58.639,
+     3344.002
+    ],
+    [
+     38.501,
+     58.602,
+     3343.787
+    ],
+    [
+     39.357,
      58.599,
-     3345.82
+     3345.819
     ],
     [
-     39.53,
+     39.531,
      58.498,
-     3346.235
+     3346.234
     ],
     [
      40.196,
@@ -265044,9 +264931,49 @@
      3356.25
     ],
     [
-     46.377,
-     58.545,
-     3360.054
+     46.691,
+     58.547,
+     3361.01
+    ],
+    [
+     46.876,
+     58.647,
+     3361.42
+    ],
+    [
+     47.781,
+     58.667,
+     3363.422
+    ],
+    [
+     47.56,
+     58.668,
+     3366.957
+    ],
+    [
+     47.532,
+     58.568,
+     3367.406
+    ],
+    [
+     47.463,
+     58.569,
+     3368.519
+    ],
+    [
+     47.571,
+     58.569,
+     3370.812
+    ],
+    [
+     47.592,
+     58.669,
+     3371.262
+    ],
+    [
+     47.727,
+     58.669,
+     3374.143
     ]
    ],
    "width_m": 2.5
@@ -265085,6 +265012,11 @@
    "name": null,
    "osm_way_id": 1267603793,
    "polyline": [
+    [
+     51.789,
+     58.658,
+     3363.412
+    ],
     [
      56.542,
      58.61,
@@ -265131,9 +265063,19 @@
      3351.51
     ],
     [
-     81.716,
-     58.923,
-     3349.004
+     83.312,
+     58.922,
+     3348.112
+    ],
+    [
+     83.704,
+     59.022,
+     3347.892
+    ],
+    [
+     84.532,
+     59.022,
+     3347.429
     ]
    ],
    "width_m": 2.5
@@ -265147,9 +265089,24 @@
    "osm_way_id": 1267603794,
    "polyline": [
     [
-     56.548,
+     55.714,
+     58.668,
+     3373.967
+    ],
+    [
+     56.436,
+     58.675,
+     3371.94
+    ],
+    [
+     56.581,
+     58.677,
+     3371.452
+    ],
+    [
+     56.578,
      58.576,
-     3370.786
+     3371.014
     ],
     [
      56.56,
@@ -265157,19 +265114,19 @@
      3368.475
     ],
     [
-     56.558,
+     56.557,
      58.575,
      3367.611
     ],
     [
-     56.557,
+     56.555,
      58.675,
      3367.161
     ],
     [
-     56.555,
-     58.675,
-     3366.308
+     56.542,
+     58.61,
+     3363.297
     ]
    ],
    "width_m": 2.5
@@ -265314,14 +265271,19 @@
    "osm_way_id": 1267603796,
    "polyline": [
     [
-     87.091,
-     58.329,
-     3333.974
+     88.703,
+     58.328,
+     3336.743
     ],
     [
-     87.06,
-     58.229,
-     3333.914
+     87.329,
+     58.328,
+     3334.278
+    ],
+    [
+     87.11,
+     58.228,
+     3333.885
     ],
     [
      86.282,
@@ -265354,9 +265316,19 @@
      3325.209
     ],
     [
-     80.545,
+     80.501,
      58.268,
-     3322.296
+     3322.128
+    ],
+    [
+     80.297,
+     58.368,
+     3321.727
+    ],
+    [
+     78.737,
+     58.368,
+     3318.647
     ]
    ],
    "width_m": 2.5
@@ -265370,73 +265342,13 @@
    "osm_way_id": 1267697720,
    "polyline": [
     [
-     -277.786,
-     65.304,
-     3492.83
-    ],
-    [
-     -279.076,
-     65.303,
-     3490.453
-    ],
-    [
-     -279.291,
-     65.403,
-     3490.058
-    ],
-    [
-     -284.404,
-     65.521,
-     3480.641
-    ],
-    [
-     -284.618,
-     65.421,
-     3480.246
-    ],
-    [
-     -285.908,
-     65.42,
-     3477.871
-    ],
-    [
-     -287.185,
-     65.419,
-     3475.492
-    ],
-    [
-     -287.398,
-     65.519,
-     3475.095
-    ],
-    [
-     -295.77,
-     65.708,
-     3459.499
-    ],
-    [
-     -295.983,
-     65.61,
-     3459.103
-    ],
-    [
-     -297.287,
-     65.618,
-     3456.674
-    ],
-    [
-     -298.59,
-     65.624,
-     3454.246
-    ],
-    [
-     -298.803,
-     65.725,
-     3453.849
+     -276.131,
+     65.381,
+     3496.088
     ],
     [
      -299.552,
-     65.728,
+     65.674,
      3452.455
     ],
     [
@@ -265445,22 +265357,43 @@
      3449.091
     ],
     [
-     -305.726,
-     65.807,
-     3443.599
+     -304.452,
+     65.8,
+     3445.761
     ],
     [
-     -305.986,
-     65.708,
-     3443.232
+     -304.73,
+     65.701,
+     3445.407
     ],
     [
-     -307.555,
-     65.712,
-     3441.019
+     -306.408,
+     65.705,
+     3443.274
     ]
    ],
    "width_m": 3.0
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1267709413",
+   "kind": "sidewalk",
+   "name": null,
+   "osm_way_id": 1267709413,
+   "polyline": [
+    [
+     -1068.428,
+     69.731,
+     2850.687
+    ],
+    [
+     -1067.324,
+     69.398,
+     2845.33
+    ]
+   ],
+   "width_m": 4.0
   },
   {
    "class": "footway",
@@ -265476,13 +265409,8 @@
      2509.809
     ],
     [
-     -1137.842,
-     61.166,
-     2511.921
-    ],
-    [
      -1139.657,
-     59.032,
+     58.972,
      2512.705
     ]
    ],
@@ -266261,14 +266189,9 @@
      2644.975
     ],
     [
-     -970.221,
-     65.338,
-     2643.309
-    ],
-    [
-     -974.676,
-     65.427,
-     2642.604
+     -972.767,
+     65.385,
+     2642.62
     ]
    ],
    "width_m": 3.0
@@ -266287,9 +266210,9 @@
      2632.419
     ],
     [
-     -930.607,
-     65.059,
-     2628.325
+     -929.791,
+     65.054,
+     2627.288
     ]
    ],
    "width_m": 2.0
@@ -266297,48 +266220,282 @@
   {
    "class": "footway",
    "covered": false,
-   "id": "p1271783824",
+   "id": "p1271783816",
    "kind": "crossing",
+   "name": null,
+   "osm_way_id": 1271783816,
+   "polyline": [
+    [
+     -1080.495,
+     69.634,
+     2847.581
+    ],
+    [
+     -1080.042,
+     69.623,
+     2847.505
+    ],
+    [
+     -1079.598,
+     69.612,
+     2847.43
+    ],
+    [
+     -1073.972,
+     69.475,
+     2846.483
+    ],
+    [
+     -1068.994,
+     69.342,
+     2845.616
+    ]
+   ],
+   "width_m": 3.0
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783817",
+   "kind": "sidewalk",
+   "name": null,
+   "osm_way_id": 1271783817,
+   "polyline": [
+    [
+     -1084.322,
+     70.414,
+     2860.902
+    ],
+    [
+     -1084.567,
+     70.338,
+     2859.355
+    ]
+   ],
+   "width_m": 3.5
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783818",
+   "kind": "sidewalk",
+   "name": null,
+   "osm_way_id": 1271783818,
+   "polyline": [
+    [
+     -1068.575,
+     69.93,
+     2854.097
+    ],
+    [
+     -1068.863,
+     70.355,
+     2860.983
+    ],
+    [
+     -1070.898,
+     70.199,
+     2860.998
+    ]
+   ],
+   "width_m": 1.8
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783819",
+   "kind": "crossing",
+   "name": null,
+   "osm_way_id": 1271783819,
+   "polyline": [
+    [
+     -1068.428,
+     69.631,
+     2850.687
+    ],
+    [
+     -1068.575,
+     69.83,
+     2854.097
+    ]
+   ],
+   "width_m": 3.0
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783820",
+   "kind": "crossing",
+   "name": null,
+   "osm_way_id": 1271783820,
+   "polyline": [
+    [
+     -1084.567,
+     70.1,
+     2859.355
+    ],
+    [
+     -1084.314,
+     70.09,
+     2857.966
+    ],
+    [
+     -1084.233,
+     70.087,
+     2857.523
+    ],
+    [
+     -1083.712,
+     70.067,
+     2854.663
+    ],
+    [
+     -1083.57,
+     70.062,
+     2854.033
+    ],
+    [
+     -1083.471,
+     70.059,
+     2853.594
+    ],
+    [
+     -1082.75,
+     70.053,
+     2850.394
+    ]
+   ],
+   "width_m": 3.0
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783821",
+   "kind": "sidewalk",
+   "name": null,
+   "osm_way_id": 1271783821,
+   "polyline": [
+    [
+     -1082.75,
+     69.794,
+     2850.394
+    ],
+    [
+     -1082.18,
+     69.693,
+     2847.866
+    ],
+    [
+     -1080.495,
+     69.623,
+     2847.581
+    ]
+   ],
+   "width_m": 1.8
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783822",
+   "kind": "sidewalk",
+   "name": null,
+   "osm_way_id": 1271783822,
+   "polyline": [
+    [
+     -1082.18,
+     70.083,
+     2847.866
+    ],
+    [
+     -1083.542,
+     70.083,
+     2846.088
+    ]
+   ],
+   "width_m": 3.5
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783823",
+   "kind": "sidewalk",
+   "name": null,
+   "osm_way_id": 1271783823,
+   "polyline": [
+    [
+     -1068.994,
+     69.442,
+     2845.616
+    ],
+    [
+     -1068.277,
+     69.424,
+     2845.493
+    ],
+    [
+     -1067.834,
+     69.412,
+     2845.418
+    ],
+    [
+     -1067.324,
+     69.398,
+     2845.33
+    ]
+   ],
+   "width_m": 3.5
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1271783824",
+   "kind": "sidewalk",
    "name": null,
    "osm_way_id": 1271783824,
    "polyline": [
     [
-     -1085.369,
-     68.581,
-     2830.428
+     -1086.797,
+     69.428,
+     2842.37
     ],
     [
-     -1083.079,
-     68.431,
-     2824.368
+     -1086.985,
+     69.481,
+     2841.945
     ],
     [
-     -1082.92,
-     68.431,
-     2823.947
+     -1087.168,
+     69.467,
+     2841.533
     ],
     [
-     -1081.69,
-     68.431,
-     2820.695
-    ],
-    [
-     -1080.498,
-     68.425,
-     2817.436
-    ],
-    [
-     -1080.344,
-     68.425,
-     2817.014
-    ],
-    [
-     -1079.725,
-     68.422,
-     2815.323
+     -1088.417,
+     69.339,
+     2838.712
     ]
    ],
-   "width_m": 3.0
+   "width_m": 1.8
+  },
+  {
+   "class": "footway",
+   "covered": false,
+   "id": "p1273201150",
+   "kind": "footway",
+   "name": null,
+   "osm_way_id": 1273201150,
+   "polyline": [
+    [
+     -1327.733,
+     66.395,
+     2747.817
+    ],
+    [
+     -1352.27,
+     66.066,
+     2708.569
+    ]
+   ],
+   "width_m": 1.5
   },
   {
    "class": "cycleway",
@@ -268835,24 +268992,34 @@
      2701.206
     ],
     [
+     -139.403,
+     71.225,
+     2701.679
+    ],
+    [
+     -139.821,
+     71.225,
+     2701.847
+    ],
+    [
      -143.023,
      71.224,
      2703.131
     ],
     [
-     -147.838,
-     71.125,
-     2705.097
+     -146.218,
+     71.224,
+     2704.436
+    ],
+    [
+     -146.634,
+     71.224,
+     2704.606
     ],
     [
      -148.046,
      71.125,
      2705.182
-    ],
-    [
-     -148.255,
-     71.125,
-     2705.267
     ],
     [
      -148.462,
@@ -269840,19 +270007,19 @@
    "osm_way_id": 1339037870,
    "polyline": [
     [
-     47.632,
+     47.781,
      58.667,
-     3363.42
+     3363.422
+    ],
+    [
+     50.035,
+     58.661,
+     3363.452
     ],
     [
      51.789,
      58.658,
      3363.412
-    ],
-    [
-     56.542,
-     58.61,
-     3363.297
     ]
    ],
    "width_m": 2.5
@@ -272052,64 +272219,24 @@
    "osm_way_id": 1410876350,
    "polyline": [
     [
-     -1225.304,
-     85.191,
-     3203.325
-    ],
-    [
-     -1228.15,
-     85.188,
-     3205.275
-    ],
-    [
-     -1228.521,
-     85.178,
-     3205.529
-    ],
-    [
-     -1228.689,
-     85.174,
-     3205.644
-    ],
-    [
-     -1228.767,
-     85.131,
-     3205.697
-    ],
-    [
-     -1229.061,
-     85.123,
-     3205.899
-    ],
-    [
-     -1229.138,
-     85.121,
-     3205.952
-    ],
-    [
-     -1229.282,
-     85.118,
-     3206.05
-    ],
-    [
-     -1229.651,
-     85.108,
-     3206.303
-    ],
-    [
-     -1229.653,
-     85.108,
-     3206.305
-    ],
-    [
-     -1230.022,
-     85.096,
-     3206.558
+     -1224.472,
+     85.211,
+     3203.121
     ],
     [
      -1234.605,
-     85.01,
+     85.02,
      3209.698
+    ],
+    [
+     -1236.272,
+     84.989,
+     3210.804
+    ],
+    [
+     -1236.647,
+     84.982,
+     3211.053
     ],
     [
      -1255.717,
@@ -272196,6 +272323,362 @@
      -1792.0,
      71.539,
      1896.806
+    ]
+   ],
+   "width_m": 2.5
+  },
+  {
+   "class": "cycleway",
+   "covered": false,
+   "id": "p1482601477",
+   "kind": "cycleway",
+   "name": null,
+   "osm_way_id": 1482601477,
+   "polyline": [
+    [
+     1080.775,
+     59.955,
+     3187.203
+    ],
+    [
+     1073.739,
+     59.967,
+     3189.702
+    ],
+    [
+     1073.315,
+     59.972,
+     3189.852
+    ],
+    [
+     1072.279,
+     59.987,
+     3190.22
+    ],
+    [
+     1064.515,
+     60.098,
+     3193.687
+    ],
+    [
+     1056.867,
+     60.208,
+     3197.345
+    ],
+    [
+     1052.289,
+     60.198,
+     3199.805
+    ],
+    [
+     1051.893,
+     60.098,
+     3200.018
+    ],
+    [
+     1050.395,
+     60.097,
+     3200.823
+    ],
+    [
+     1048.917,
+     60.099,
+     3201.663
+    ],
+    [
+     1048.526,
+     60.199,
+     3201.886
+    ],
+    [
+     1039.052,
+     60.307,
+     3207.271
+    ],
+    [
+     1025.569,
+     60.239,
+     3214.38
+    ],
+    [
+     1025.171,
+     60.138,
+     3214.59
+    ],
+    [
+     1023.664,
+     60.136,
+     3215.384
+    ],
+    [
+     1022.204,
+     60.135,
+     3216.255
+    ],
+    [
+     1021.817,
+     60.235,
+     3216.486
+    ],
+    [
+     1002.979,
+     60.331,
+     3227.719
+    ],
+    [
+     1001.508,
+     60.331,
+     3228.573
+    ],
+    [
+     1001.119,
+     60.431,
+     3228.799
+    ],
+    [
+     971.617,
+     60.864,
+     3245.923
+    ],
+    [
+     971.227,
+     60.764,
+     3246.149
+    ],
+    [
+     969.756,
+     60.763,
+     3247.003
+    ],
+    [
+     968.286,
+     60.762,
+     3247.859
+    ],
+    [
+     967.898,
+     60.862,
+     3248.085
+    ],
+    [
+     954.551,
+     61.132,
+     3255.854
+    ],
+    [
+     954.162,
+     61.032,
+     3256.08
+    ],
+    [
+     952.693,
+     61.032,
+     3256.935
+    ],
+    [
+     951.211,
+     61.032,
+     3257.77
+    ],
+    [
+     950.819,
+     61.132,
+     3257.991
+    ],
+    [
+     932.471,
+     61.366,
+     3268.325
+    ],
+    [
+     932.079,
+     61.266,
+     3268.546
+    ],
+    [
+     930.597,
+     61.266,
+     3269.38
+    ],
+    [
+     929.124,
+     61.267,
+     3270.23
+    ],
+    [
+     928.734,
+     61.367,
+     3270.455
+    ],
+    [
+     908.843,
+     61.594,
+     3281.927
+    ],
+    [
+     908.454,
+     61.494,
+     3282.152
+    ],
+    [
+     906.981,
+     61.494,
+     3283.001
+    ],
+    [
+     905.513,
+     61.494,
+     3283.858
+    ],
+    [
+     905.124,
+     61.594,
+     3284.085
+    ],
+    [
+     874.717,
+     61.826,
+     3301.826
+    ],
+    [
+     872.094,
+     61.84,
+     3303.203
+    ],
+    [
+     871.696,
+     61.74,
+     3303.413
+    ],
+    [
+     868.638,
+     61.74,
+     3305.018
+    ],
+    [
+     865.712,
+     61.74,
+     3306.85
+    ],
+    [
+     865.331,
+     61.84,
+     3307.088
+    ],
+    [
+     862.578,
+     61.804,
+     3308.811
+    ],
+    [
+     814.45,
+     61.737,
+     3336.4
+    ],
+    [
+     781.604,
+     61.293,
+     3355.408
+    ],
+    [
+     756.089,
+     60.576,
+     3370.457
+    ],
+    [
+     732.942,
+     59.939,
+     3383.959
+    ],
+    [
+     701.005,
+     59.248,
+     3401.963
+    ],
+    [
+     686.042,
+     58.925,
+     3410.343
+    ],
+    [
+     685.65,
+     58.917,
+     3410.563
+    ],
+    [
+     682.638,
+     58.767,
+     3412.25
+    ],
+    [
+     679.667,
+     58.836,
+     3414.004
+    ],
+    [
+     679.279,
+     58.834,
+     3414.233
+    ],
+    [
+     664.163,
+     58.749,
+     3423.158
+    ],
+    [
+     636.355,
+     58.595,
+     3438.976
+    ],
+    [
+     608.082,
+     58.437,
+     3455.169
+    ],
+    [
+     607.692,
+     58.335,
+     3455.393
+    ],
+    [
+     603.691,
+     58.313,
+     3457.684
+    ],
+    [
+     571.153,
+     58.159,
+     3476.216
+    ],
+    [
+     555.392,
+     58.144,
+     3485.637
+    ],
+    [
+     553.371,
+     58.151,
+     3486.523
+    ],
+    [
+     552.958,
+     58.152,
+     3486.703
+    ],
+    [
+     552.419,
+     58.154,
+     3486.94
+    ],
+    [
+     552.007,
+     58.256,
+     3487.12
+    ],
+    [
+     549.774,
+     58.185,
+     3488.1
     ]
    ],
    "width_m": 2.5
@@ -272746,7 +273229,7 @@
     ],
     [
      -1025.951,
-     83.226,
+     83.215,
      3164.562
     ],
     [
@@ -272765,34 +273248,69 @@
      3004.011
     ],
     [
-     -1069.574,
-     70.486,
-     2867.954
+     -1070.361,
+     70.693,
+     2867.58
     ],
     [
-     -1069.552,
-     70.32,
-     2860.154
+     -1070.898,
+     70.364,
+     2860.998
     ],
     [
-     -1069.243,
-     69.731,
-     2849.913
+     -1069.651,
+     69.763,
+     2850.927
+    ],
+    [
+     -1069.596,
+     69.637,
+     2850.48
     ],
     [
      -1068.994,
-     69.489,
+     69.342,
      2845.616
     ],
     [
-     -1062.821,
-     68.514,
-     2829.96
+     -1063.793,
+     68.475,
+     2830.319
     ],
     [
-     -1056.849,
-     68.08,
-     2819.424
+     -1063.648,
+     68.553,
+     2829.893
+    ],
+    [
+     -1063.638,
+     68.552,
+     2829.862
+    ],
+    [
+     -1063.493,
+     68.407,
+     2829.436
+    ],
+    [
+     -1063.409,
+     68.398,
+     2829.188
+    ],
+    [
+     -1063.332,
+     68.393,
+     2829.074
+    ],
+    [
+     -1063.081,
+     68.477,
+     2828.7
+    ],
+    [
+     -1030.873,
+     67.144,
+     2780.778
     ]
    ],
    "width_m": 2.5
@@ -272800,50 +273318,82 @@
   {
    "class": "cycleway",
    "covered": false,
-   "id": "p1565339259.0",
+   "id": "p1565339259",
    "kind": "cycleway",
    "name": null,
    "osm_way_id": 1565339259,
    "polyline": [
     [
-     -1009.584,
-     66.307,
-     2743.238
+     -1018.334,
+     66.733,
+     2762.234
     ],
     [
-     -1009.346,
-     66.207,
-     2742.855
+     -1007.964,
+     66.301,
+     2745.624
     ],
     [
-     -1007.349,
-     66.207,
-     2739.632
+     -1007.726,
+     66.199,
+     2745.242
     ],
     [
-     -1005.249,
-     66.221,
-     2736.468
+     -1005.702,
+     66.187,
+     2742.002
     ],
     [
-     -1005.0,
-     66.322,
-     2736.093
+     -1003.641,
+     66.2,
+     2738.824
     ],
     [
-     -960.403,
-     65.606,
-     2668.883
+     -1003.396,
+     66.302,
+     2738.446
     ],
     [
-     -953.188,
-     65.524,
-     2662.947
+     -950.314,
+     65.461,
+     2656.594
     ],
     [
-     -947.826,
-     65.435,
-     2654.905
+     -951.731,
+     65.454,
+     2654.799
+    ],
+    [
+     -952.01,
+     65.353,
+     2654.446
+    ],
+    [
+     -955.408,
+     65.337,
+     2650.139
+    ]
+   ],
+   "width_m": 2.5
+  },
+  {
+   "class": "cycleway",
+   "covered": false,
+   "id": "p1565339260",
+   "kind": "cycleway",
+   "layer": 1,
+   "name": null,
+   "osm_way_id": 1565339260,
+   "polyline": [
+    [
+     -1030.873,
+     66.983,
+     2780.778
+    ],
+    [
+     -1018.334,
+     66.668,
+     2762.234
     ]
    ],
    "width_m": 2.5
@@ -272914,1454 +273464,6 @@
     ]
    ],
    "width_m": 1.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1575950882.0",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1575950882,
-   "polyline": [
-    [
-     -970.221,
-     65.338,
-     2643.309
-    ],
-    [
-     -973.165,
-     65.828,
-     2660.316
-    ],
-    [
-     -1015.919,
-     66.361,
-     2730.579
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1575950882.1",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1575950882,
-   "polyline": [
-    [
-     -1053.971,
-     67.42,
-     2788.541
-    ],
-    [
-     -1056.3,
-     67.466,
-     2790.831
-    ],
-    [
-     -1069.328,
-     67.755,
-     2802.649
-    ],
-    [
-     -1072.822,
-     67.912,
-     2806.551
-    ],
-    [
-     -1074.019,
-     68.011,
-     2809.152
-    ],
-    [
-     -1074.674,
-     68.066,
-     2810.568
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1575950883",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1575950883,
-   "polyline": [
-    [
-     -1056.849,
-     68.08,
-     2819.424
-    ],
-    [
-     -1054.317,
-     67.933,
-     2815.414
-    ],
-    [
-     -1031.732,
-     67.138,
-     2779.681
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1575950884",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1575950884,
-   "polyline": [
-    [
-     -946.684,
-     64.986,
-     2618.429
-    ],
-    [
-     -940.798,
-     64.607,
-     2613.103
-    ],
-    [
-     -940.087,
-     64.604,
-     2610.914
-    ],
-    [
-     -939.948,
-     64.603,
-     2610.486
-    ],
-    [
-     -939.913,
-     64.603,
-     2610.378
-    ],
-    [
-     -939.459,
-     64.598,
-     2606.893
-    ],
-    [
-     -939.466,
-     64.598,
-     2606.828
-    ],
-    [
-     -939.512,
-     64.598,
-     2606.38
-    ],
-    [
-     -939.539,
-     64.598,
-     2606.115
-    ]
-   ],
-   "width_m": 2.0
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1575950885",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1575950885,
-   "polyline": [
-    [
-     -930.607,
-     65.059,
-     2628.325
-    ],
-    [
-     -933.342,
-     65.062,
-     2626.639
-    ],
-    [
-     -933.725,
-     64.962,
-     2626.403
-    ],
-    [
-     -938.159,
-     64.967,
-     2623.67
-    ],
-    [
-     -942.589,
-     64.969,
-     2620.946
-    ],
-    [
-     -942.973,
-     65.069,
-     2620.711
-    ],
-    [
-     -946.684,
-     65.107,
-     2618.429
-    ],
-    [
-     -950.028,
-     65.079,
-     2619.477
-    ],
-    [
-     -952.35,
-     65.092,
-     2621.076
-    ],
-    [
-     -952.72,
-     64.994,
-     2621.332
-    ],
-    [
-     -954.154,
-     65.003,
-     2622.319
-    ],
-    [
-     -955.517,
-     65.013,
-     2623.481
-    ],
-    [
-     -955.86,
-     65.115,
-     2623.773
-    ],
-    [
-     -959.374,
-     64.99,
-     2626.771
-    ],
-    [
-     -959.716,
-     64.892,
-     2627.063
-    ],
-    [
-     -962.522,
-     64.916,
-     2629.456
-    ],
-    [
-     -964.936,
-     64.941,
-     2632.161
-    ],
-    [
-     -965.235,
-     65.044,
-     2632.497
-    ],
-    [
-     -966.672,
-     65.059,
-     2634.108
-    ],
-    [
-     -970.221,
-     65.338,
-     2643.309
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1575950886",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1575950886,
-   "polyline": [
-    [
-     -1074.674,
-     68.066,
-     2810.568
-    ],
-    [
-     -1068.259,
-     68.09,
-     2813.816
-    ],
-    [
-     -1067.857,
-     67.99,
-     2814.019
-    ],
-    [
-     -1063.218,
-     67.988,
-     2816.369
-    ],
-    [
-     -1058.526,
-     67.982,
-     2818.62
-    ],
-    [
-     -1058.121,
-     68.082,
-     2818.814
-    ],
-    [
-     -1056.849,
-     68.08,
-     2819.424
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1592609382",
-   "kind": "sidewalk",
-   "name": null,
-   "osm_way_id": 1592609382,
-   "polyline": [
-    [
-     -1203.026,
-     64.65,
-     2617.061
-    ],
-    [
-     -1200.168,
-     64.65,
-     2615.231
-    ],
-    [
-     -1156.452,
-     64.509,
-     2589.607
-    ],
-    [
-     -1134.796,
-     64.461,
-     2575.777
-    ]
-   ],
-   "width_m": 3.5
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1592609383",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1592609383,
-   "polyline": [
-    [
-     -1222.028,
-     64.662,
-     2629.092
-    ],
-    [
-     -1216.109,
-     64.784,
-     2625.445
-    ],
-    [
-     -1214.592,
-     64.748,
-     2624.473
-    ],
-    [
-     -1214.213,
-     64.739,
-     2624.23
-    ],
-    [
-     -1211.252,
-     64.668,
-     2622.333
-    ],
-    [
-     -1208.291,
-     64.659,
-     2620.435
-    ],
-    [
-     -1207.912,
-     64.658,
-     2620.192
-    ],
-    [
-     -1203.026,
-     64.55,
-     2617.061
-    ],
-    [
-     -1203.288,
-     64.551,
-     2616.463
-    ],
-    [
-     -1203.469,
-     64.552,
-     2616.051
-    ],
-    [
-     -1205.573,
-     64.559,
-     2611.25
-    ],
-    [
-     -1207.76,
-     64.557,
-     2606.5
-    ],
-    [
-     -1207.948,
-     64.557,
-     2606.091
-    ],
-    [
-     -1209.72,
-     64.552,
-     2602.245
-    ],
-    [
-     -1209.908,
-     64.553,
-     2601.836
-    ],
-    [
-     -1212.831,
-     64.559,
-     2595.487
-    ],
-    [
-     -1215.778,
-     64.557,
-     2589.145
-    ],
-    [
-     -1215.967,
-     64.557,
-     2588.737
-    ],
-    [
-     -1216.925,
-     64.55,
-     2586.674
-    ]
-   ],
-   "width_m": 3.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1592609384",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1592609384,
-   "polyline": [
-    [
-     -1225.711,
-     64.682,
-     2631.36
-    ],
-    [
-     -1228.09,
-     64.674,
-     2625.061
-    ],
-    [
-     -1230.101,
-     64.666,
-     2618.129
-    ],
-    [
-     -1230.226,
-     64.665,
-     2617.697
-    ],
-    [
-     -1231.467,
-     64.645,
-     2613.422
-    ],
-    [
-     -1231.592,
-     64.644,
-     2612.99
-    ],
-    [
-     -1233.096,
-     64.635,
-     2607.807
-    ],
-    [
-     -1234.458,
-     64.629,
-     2602.537
-    ],
-    [
-     -1234.571,
-     64.628,
-     2602.101
-    ],
-    [
-     -1234.912,
-     64.626,
-     2600.781
-    ]
-   ],
-   "width_m": 3.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1592609385",
-   "kind": "sidewalk",
-   "name": null,
-   "osm_way_id": 1592609385,
-   "polyline": [
-    [
-     -1216.925,
-     64.656,
-     2586.674
-    ],
-    [
-     -1219.588,
-     64.674,
-     2585.984
-    ],
-    [
-     -1220.741,
-     64.7,
-     2584.462
-    ],
-    [
-     -1223.27,
-     64.772,
-     2580.107
-    ]
-   ],
-   "width_m": 2.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1592609386",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1592609386,
-   "polyline": [
-    [
-     -1233.076,
-     64.608,
-     2596.73
-    ],
-    [
-     -1229.648,
-     64.542,
-     2593.961
-    ],
-    [
-     -1229.298,
-     64.543,
-     2593.678
-    ],
-    [
-     -1227.077,
-     64.546,
-     2591.884
-    ],
-    [
-     -1225.098,
-     64.549,
-     2590.29
-    ],
-    [
-     -1220.864,
-     64.568,
-     2586.98
-    ],
-    [
-     -1220.509,
-     64.57,
-     2586.703
-    ],
-    [
-     -1219.588,
-     64.574,
-     2585.984
-    ]
-   ],
-   "width_m": 3.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594182117",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1594182117,
-   "polyline": [
-    [
-     -1072.822,
-     67.885,
-     2806.551
-    ],
-    [
-     -1066.096,
-     67.873,
-     2809.804
-    ],
-    [
-     -1065.691,
-     67.871,
-     2810.0
-    ],
-    [
-     -1060.982,
-     67.854,
-     2812.277
-    ],
-    [
-     -1056.243,
-     67.839,
-     2814.507
-    ],
-    [
-     -1055.836,
-     67.838,
-     2814.699
-    ],
-    [
-     -1054.317,
-     67.833,
-     2815.414
-    ]
-   ],
-   "width_m": 3.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594182118",
-   "kind": "sidewalk",
-   "name": null,
-   "osm_way_id": 1594182118,
-   "polyline": [
-    [
-     -1079.725,
-     68.522,
-     2815.323
-    ],
-    [
-     -1075.31,
-     67.877,
-     2805.485
-    ]
-   ],
-   "width_m": 1.8
-  },
-  {
-   "class": "path",
-   "covered": false,
-   "id": "p1594183337",
-   "kind": "path",
-   "name": null,
-   "osm_way_id": 1594183337,
-   "polyline": [
-    [
-     -1485.686,
-     81.06,
-     2929.239
-    ],
-    [
-     -1484.414,
-     81.042,
-     2930.509
-    ],
-    [
-     -1484.096,
-     81.138,
-     2930.827
-    ],
-    [
-     -1482.497,
-     81.115,
-     2932.423
-    ],
-    [
-     -1479.88,
-     81.006,
-     2933.024
-    ],
-    [
-     -1438.16,
-     80.387,
-     2936.927
-    ],
-    [
-     -1430.839,
-     80.267,
-     2937.625
-    ],
-    [
-     -1428.514,
-     80.231,
-     2938.446
-    ],
-    [
-     -1426.284,
-     80.11,
-     2939.465
-    ]
-   ],
-   "width_m": 1.5
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594184001",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1594184001,
-   "polyline": [
-    [
-     -997.975,
-     84.288,
-     3254.823
-    ],
-    [
-     -997.477,
-     84.288,
-     3254.585
-    ],
-    [
-     -997.072,
-     84.288,
-     3254.391
-    ],
-    [
-     -995.538,
-     84.288,
-     3253.656
-    ],
-    [
-     -994.264,
-     84.282,
-     3252.378
-    ],
-    [
-     -993.946,
-     84.281,
-     3252.059
-    ],
-    [
-     -990.586,
-     84.264,
-     3248.689
-    ]
-   ],
-   "width_m": 3.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594184002",
-   "kind": "sidewalk",
-   "name": null,
-   "osm_way_id": 1594184002,
-   "polyline": [
-    [
-     -1003.404,
-     84.332,
-     3255.22
-    ],
-    [
-     -1002.587,
-     84.332,
-     3255.266
-    ],
-    [
-     -1002.138,
-     84.332,
-     3255.29
-    ],
-    [
-     -999.836,
-     84.385,
-     3255.418
-    ],
-    [
-     -997.975,
-     84.388,
-     3254.823
-    ]
-   ],
-   "width_m": 3.5
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594184003",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1594184003,
-   "polyline": [
-    [
-     -982.175,
-     84.476,
-     3319.602
-    ],
-    [
-     -981.488,
-     84.476,
-     3319.585
-    ],
-    [
-     -981.038,
-     84.476,
-     3319.574
-    ],
-    [
-     -977.587,
-     84.475,
-     3319.487
-    ],
-    [
-     -974.141,
-     84.477,
-     3319.953
-    ],
-    [
-     -973.695,
-     84.478,
-     3320.013
-    ],
-    [
-     -970.644,
-     84.479,
-     3320.426
-    ]
-   ],
-   "width_m": 3.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594184004",
-   "kind": "sidewalk",
-   "name": null,
-   "osm_way_id": 1594184004,
-   "polyline": [
-    [
-     -986.687,
-     84.609,
-     3320.707
-    ],
-    [
-     -984.675,
-     84.609,
-     3319.88
-    ],
-    [
-     -982.175,
-     84.576,
-     3319.602
-    ]
-   ],
-   "width_m": 3.5
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594184005",
-   "kind": "crossing",
-   "name": null,
-   "osm_way_id": 1594184005,
-   "polyline": [
-    [
-     -1013.121,
-     84.512,
-     3313.364
-    ],
-    [
-     -1014.191,
-     84.512,
-     3308.987
-    ],
-    [
-     -1014.298,
-     84.512,
-     3308.55
-    ],
-    [
-     -1014.92,
-     84.513,
-     3306.004
-    ],
-    [
-     -1015.188,
-     84.513,
-     3305.267
-    ],
-    [
-     -1015.342,
-     84.514,
-     3304.844
-    ],
-    [
-     -1016.128,
-     84.596,
-     3302.683
-    ]
-   ],
-   "width_m": 3.0
-  },
-  {
-   "class": "footway",
-   "covered": false,
-   "id": "p1594184006",
-   "kind": "sidewalk",
-   "name": null,
-   "osm_way_id": 1594184006,
-   "polyline": [
-    [
-     -1016.128,
-     84.842,
-     3302.683
-    ],
-    [
-     -1017.412,
-     84.829,
-     3300.949
-    ],
-    [
-     -1019.511,
-     84.61,
-     3299.298
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114187",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114187,
-   "polyline": [
-    [
-     36.007,
-     58.717,
-     3334.333
-    ],
-    [
-     35.077,
-     58.718,
-     3334.426
-    ],
-    [
-     34.63,
-     58.618,
-     3334.471
-    ],
-    [
-     32.936,
-     58.619,
-     3334.64
-    ],
-    [
-     31.241,
-     58.619,
-     3334.799
-    ],
-    [
-     30.793,
-     58.719,
-     3334.841
-    ],
-    [
-     30.217,
-     58.719,
-     3334.894
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114188",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114188,
-   "polyline": [
-    [
-     28.627,
-     58.642,
-     3344.069
-    ],
-    [
-     29.619,
-     58.639,
-     3344.277
-    ],
-    [
-     31.19,
-     58.639,
-     3344.225
-    ],
-    [
-     31.64,
-     58.539,
-     3344.21
-    ],
-    [
-     33.339,
-     58.539,
-     3344.154
-    ],
-    [
-     35.036,
-     58.539,
-     3344.035
-    ],
-    [
-     35.484,
-     58.639,
-     3344.003
-    ],
-    [
-     36.441,
-     58.64,
-     3343.936
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114189",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114189,
-   "polyline": [
-    [
-     47.599,
-     58.668,
-     3366.375
-    ],
-    [
-     47.562,
-     58.668,
-     3366.957
-    ],
-    [
-     47.533,
-     58.568,
-     3367.406
-    ],
-    [
-     47.463,
-     58.569,
-     3368.519
-    ],
-    [
-     47.574,
-     58.569,
-     3370.812
-    ],
-    [
-     47.582,
-     58.669,
-     3370.986
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114190",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114190,
-   "polyline": [
-    [
-     81.716,
-     58.923,
-     3349.004
-    ],
-    [
-     83.311,
-     58.922,
-     3348.112
-    ],
-    [
-     83.704,
-     59.022,
-     3347.892
-    ],
-    [
-     84.532,
-     59.022,
-     3347.429
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114191",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114191,
-   "polyline": [
-    [
-     68.563,
-     58.764,
-     3316.471
-    ],
-    [
-     65.566,
-     58.765,
-     3318.218
-    ],
-    [
-     65.177,
-     58.665,
-     3318.444
-    ],
-    [
-     64.975,
-     58.665,
-     3318.562
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114192",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114192,
-   "polyline": [
-    [
-     80.545,
-     58.268,
-     3322.296
-    ],
-    [
-     80.47,
-     58.268,
-     3322.145
-    ],
-    [
-     80.271,
-     58.368,
-     3321.742
-    ],
-    [
-     78.737,
-     58.368,
-     3318.647
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114193",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114193,
-   "polyline": [
-    [
-     88.703,
-     58.328,
-     3336.743
-    ],
-    [
-     87.091,
-     58.329,
-     3333.974
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114194",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114194,
-   "polyline": [
-    [
-     41.474,
-     58.685,
-     3332.158
-    ],
-    [
-     40.311,
-     58.685,
-     3332.838
-    ],
-    [
-     39.922,
-     58.62,
-     3333.064
-    ],
-    [
-     38.099,
-     58.716,
-     3334.129
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114195",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114195,
-   "polyline": [
-    [
-     46.377,
-     58.545,
-     3360.054
-    ],
-    [
-     46.726,
-     58.546,
-     3360.99
-    ],
-    [
-     46.883,
-     58.647,
-     3361.412
-    ],
-    [
-     47.632,
-     58.667,
-     3363.42
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114196",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114196,
-   "polyline": [
-    [
-     56.555,
-     58.675,
-     3366.308
-    ],
-    [
-     56.542,
-     58.61,
-     3363.297
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114197",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114197,
-   "polyline": [
-    [
-     47.582,
-     58.669,
-     3370.986
-    ],
-    [
-     47.727,
-     58.669,
-     3374.143
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114198",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114198,
-   "polyline": [
-    [
-     56.214,
-     58.674,
-     3374.049
-    ],
-    [
-     56.553,
-     58.676,
-     3371.108
-    ],
-    [
-     56.551,
-     58.576,
-     3371.013
-    ],
-    [
-     56.548,
-     58.576,
-     3370.786
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114199",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114199,
-   "polyline": [
-    [
-     47.632,
-     58.667,
-     3363.42
-    ],
-    [
-     47.599,
-     58.668,
-     3366.375
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114200",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114200,
-   "polyline": [
-    [
-     38.501,
-     58.602,
-     3343.787
-    ],
-    [
-     39.061,
-     58.6,
-     3345.126
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114201",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114201,
-   "polyline": [
-    [
-     26.407,
-     58.671,
-     3342.794
-    ],
-    [
-     28.627,
-     58.642,
-     3344.069
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114202",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114202,
-   "polyline": [
-    [
-     30.217,
-     58.719,
-     3334.894
-    ],
-    [
-     28.314,
-     58.719,
-     3334.945
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114203",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114203,
-   "polyline": [
-    [
-     38.099,
-     58.716,
-     3334.129
-    ],
-    [
-     36.007,
-     58.717,
-     3334.333
-    ]
-   ],
-   "width_m": 2.5
-  },
-  {
-   "class": "cycleway",
-   "covered": false,
-   "id": "p1595114204",
-   "kind": "cycleway",
-   "name": null,
-   "osm_way_id": 1595114204,
-   "polyline": [
-    [
-     36.441,
-     58.64,
-     3343.936
-    ],
-    [
-     38.501,
-     58.602,
-     3343.787
-    ]
-   ],
-   "width_m": 2.5
   }
  ]
 }

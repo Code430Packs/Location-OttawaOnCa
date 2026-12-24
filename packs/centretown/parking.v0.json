@@ -91,12 +91,6 @@
    "side": "right"
   },
   {
-   "edge": "w1596090407.0",
-   "orientation": "parallel",
-   "osm_way_id": 1596090407,
-   "side": "right"
-  },
-  {
    "edge": "w171963816.0",
    "orientation": "perpendicular",
    "osm_way_id": 171963816,
@@ -601,12 +595,6 @@
    "side": "left"
   },
   {
-   "edge": "w647850765.6",
-   "orientation": "parallel",
-   "osm_way_id": 647850765,
-   "side": "left"
-  },
-  {
    "edge": "w647850768.0",
    "orientation": "parallel",
    "osm_way_id": 647850768,
@@ -1069,6 +1057,18 @@
    "side": "right"
   },
   {
+   "edge": "w76423113.4",
+   "orientation": "parallel",
+   "osm_way_id": 76423113,
+   "side": "left"
+  },
+  {
+   "edge": "w76423113.4",
+   "orientation": "parallel",
+   "osm_way_id": 76423113,
+   "side": "right"
+  },
+  {
    "edge": "w76423510.0",
    "orientation": "parallel",
    "osm_way_id": 76423510,
@@ -1507,12 +1507,6 @@
    "side": "right"
   },
   {
-   "edge": "w76441164.12",
-   "orientation": "parallel",
-   "osm_way_id": 76441164,
-   "side": "right"
-  },
-  {
    "edge": "w76441164.2",
    "orientation": "parallel",
    "osm_way_id": 76441164,
@@ -1526,6 +1520,12 @@
   },
   {
    "edge": "w76441164.4",
+   "orientation": "parallel",
+   "osm_way_id": 76441164,
+   "side": "right"
+  },
+  {
+   "edge": "w76441164.5",
    "orientation": "parallel",
    "osm_way_id": 76441164,
    "side": "right"
@@ -5106,46 +5106,6 @@
   },
   {
    "access": null,
-   "building": "w649306156.0",
-   "capacity": null,
-   "ceiling_y": 70.58,
-   "entrances": [
-    {
-     "at": [
-      104.78,
-      70.88,
-      88.41
-     ],
-     "dir": [
-      -0.4997,
-      -0.8662
-     ],
-     "facade": "w649306156.0",
-     "osm_id": 6377211383,
-     "ramp": [
-      [
-       104.78,
-       70.88,
-       88.41
-      ],
-      [
-       100.79,
-       69.68,
-       81.48
-      ]
-     ]
-    }
-   ],
-   "fee": null,
-   "floor_y": 67.68,
-   "footprint": "none",
-   "id": "g34",
-   "name": null,
-   "rings": [],
-   "tier": "door"
-  },
-  {
-   "access": null,
    "building": "w264388278.0",
    "capacity": null,
    "ceiling_y": 57.9,
@@ -8173,7 +8133,7 @@
      ],
      [
       -1419.35,
-      -900.96
+      -900.97
      ],
      [
       -1420.98,
@@ -8243,46 +8203,6 @@
    "floor_y": 55.59,
    "footprint": "none",
    "id": "g97",
-   "name": null,
-   "rings": [],
-   "tier": "door"
-  },
-  {
-   "access": "private",
-   "building": "w1232068661.0",
-   "capacity": null,
-   "ceiling_y": 54.89,
-   "entrances": [
-    {
-     "at": [
-      -1388.91,
-      55.19,
-      502.31
-     ],
-     "dir": [
-      0.9536,
-      -0.301
-     ],
-     "facade": null,
-     "osm_id": 14424814304,
-     "ramp": [
-      [
-       -1388.91,
-       55.19,
-       502.31
-      ],
-      [
-       -1384.39,
-       54.25,
-       500.89
-      ]
-     ]
-    }
-   ],
-   "fee": null,
-   "floor_y": 51.99,
-   "footprint": "none",
-   "id": "g98",
    "name": null,
    "rings": [],
    "tier": "door"
@@ -13510,7 +13430,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 69.2,
+   "ground_y": 69.19,
    "id": "w1314447593.0",
    "kind": "surface",
    "name": null,
@@ -13849,7 +13769,7 @@
     ]
    ],
    "fee": null,
-   "ground_y": 61.85,
+   "ground_y": 61.69,
    "id": "w1393162837.0",
    "kind": "surface",
    "name": null,
@@ -14769,15 +14689,9 @@
    "access": "customers",
    "aisles": [],
    "capacity": null,
-   "entrances": [
-    [
-     -1791.42,
-     62.92,
-     -865.16
-    ]
-   ],
+   "entrances": [],
    "fee": null,
-   "ground_y": 63.54,
+   "ground_y": 63.56,
    "id": "w1560055729.0",
    "kind": "surface",
    "name": null,
@@ -14807,190 +14721,6 @@
    "stall_dir": [
     0.0682,
     0.9977
-   ]
-  },
-  {
-   "access": null,
-   "aisles": [
-    "w1585716668.0"
-   ],
-   "capacity": null,
-   "entrances": [
-    [
-     70.19,
-     57.6,
-     -1332.02
-    ]
-   ],
-   "fee": null,
-   "ground_y": 57.82,
-   "id": "w1585716667.0",
-   "kind": "surface",
-   "name": null,
-   "operator": null,
-   "orientation": null,
-   "osm_id": 1585716667,
-   "rings": [
-    [
-     [
-      81.49,
-      -1297.11
-     ],
-     [
-      67.62,
-      -1319.79
-     ],
-     [
-      78.85,
-      -1326.61
-     ],
-     [
-      85.54,
-      -1315.69
-     ],
-     [
-      87.32,
-      -1316.77
-     ],
-     [
-      94.51,
-      -1305.02
-     ]
-    ]
-   ],
-   "stall_dir": [
-    0.5172,
-    0.8558
-   ]
-  },
-  {
-   "access": null,
-   "aisles": [],
-   "capacity": null,
-   "entrances": [],
-   "fee": null,
-   "ground_y": 69.53,
-   "id": "w1585716669.0",
-   "kind": "surface",
-   "name": null,
-   "operator": null,
-   "orientation": null,
-   "osm_id": 1585716669,
-   "rings": [
-    [
-     [
-      994.25,
-      -804.17
-     ],
-     [
-      983.27,
-      -822.97
-     ],
-     [
-      988.9,
-      -826.22
-     ],
-     [
-      999.88,
-      -807.43
-     ]
-    ]
-   ],
-   "stall_dir": [
-    0.504,
-    0.8637
-   ]
-  },
-  {
-   "access": null,
-   "aisles": [
-    "w1586660864.0"
-   ],
-   "capacity": null,
-   "entrances": [
-    [
-     41.05,
-     62.69,
-     -934.39
-    ]
-   ],
-   "fee": "yes",
-   "ground_y": 63.07,
-   "id": "w1586660861.0",
-   "kind": "surface",
-   "name": null,
-   "operator": null,
-   "orientation": null,
-   "osm_id": 1586660861,
-   "rings": [
-    [
-     [
-      57.16,
-      -901.18
-     ],
-     [
-      42.71,
-      -924.36
-     ],
-     [
-      50.34,
-      -929.08
-     ],
-     [
-      64.8,
-      -905.92
-     ]
-    ]
-   ],
-   "stall_dir": [
-    0.5102,
-    0.8601
-   ]
-  },
-  {
-   "access": null,
-   "aisles": [
-    "w1586660863.0"
-   ],
-   "capacity": null,
-   "entrances": [
-    [
-     63.7,
-     62.57,
-     -947.9
-    ]
-   ],
-   "fee": "yes",
-   "ground_y": 62.91,
-   "id": "w1586660862.0",
-   "kind": "surface",
-   "name": "Capital Parking",
-   "operator": null,
-   "orientation": null,
-   "osm_id": 1586660862,
-   "rings": [
-    [
-     [
-      76.57,
-      -911.2
-     ],
-     [
-      62.32,
-      -935.74
-     ],
-     [
-      75.3,
-      -943.22
-     ],
-     [
-      89.55,
-      -918.69
-     ]
-    ]
-   ],
-   "stall_dir": [
-    0.502,
-    0.8649
    ]
   },
   {
@@ -16355,7 +16085,7 @@
     ]
    ],
    "fee": "yes",
-   "ground_y": 69.28,
+   "ground_y": 69.32,
    "id": "w171061679.0",
    "kind": "surface",
    "name": null,
@@ -17563,8 +17293,8 @@
    "ground_y": 71.48,
    "id": "w229409891.0",
    "kind": "surface",
-   "name": "Impark",
-   "operator": "Impark",
+   "name": null,
+   "operator": null,
    "orientation": null,
    "osm_id": 229409891,
    "rings": [
@@ -18913,7 +18643,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 69.1,
+   "ground_y": 69.05,
    "id": "w255277503.0",
    "kind": "surface",
    "name": null,
@@ -18951,7 +18681,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 69.13,
+   "ground_y": 69.08,
    "id": "w255277559.0",
    "kind": "surface",
    "name": null,
@@ -20471,15 +20201,9 @@
    "access": "yes",
    "aisles": [],
    "capacity": null,
-   "entrances": [
-    [
-     -17.31,
-     71.49,
-     754.26
-    ]
-   ],
+   "entrances": [],
    "fee": "yes",
-   "ground_y": 71.47,
+   "ground_y": 71.53,
    "id": "w258419367.0",
    "kind": "surface",
    "name": null,
@@ -20597,7 +20321,7 @@
    "capacity": 18,
    "entrances": [],
    "fee": "no",
-   "ground_y": 69.19,
+   "ground_y": 69.17,
    "id": "w258419505.0",
    "kind": "surface",
    "name": null,
@@ -20898,28 +20622,7 @@
     "w589546148.0"
    ],
    "capacity": null,
-   "entrances": [
-    [
-     -914.64,
-     67.18,
-     -86.18
-    ],
-    [
-     -919.54,
-     67.06,
-     -94.48
-    ],
-    [
-     -910.98,
-     67.35,
-     -79.85
-    ],
-    [
-     -927.76,
-     66.84,
-     -108.41
-    ]
-   ],
+   "entrances": [],
    "fee": null,
    "ground_y": 66.73,
    "id": "w259331039.0",
@@ -21880,11 +21583,6 @@
      -141.74,
      72.05,
      725.88
-    ],
-    [
-     -96.75,
-     71.55,
-     798.95
     ]
    ],
    "fee": null,
@@ -22008,11 +21706,6 @@
    "capacity": null,
    "entrances": [
     [
-     -17.31,
-     71.49,
-     754.26
-    ],
-    [
      -57.62,
      71.85,
      678.37
@@ -22067,8 +21760,8 @@
     ]
    ],
    "stall_dir": [
-    0.499,
-    0.8666
+    0.4996,
+    0.8663
    ]
   },
   {
@@ -22229,14 +21922,14 @@
    "capacity": 15,
    "entrances": [
     [
+     407.87,
+     61.58,
+     -893.88
+    ],
+    [
      427.14,
      61.2,
      -905.01
-    ],
-    [
-     405.48,
-     61.63,
-     -892.5
     ]
    ],
    "fee": null,
@@ -22286,7 +21979,7 @@
     ]
    ],
    "fee": "no",
-   "ground_y": 60.55,
+   "ground_y": 60.54,
    "id": "w264388277.0",
    "kind": "surface",
    "name": null,
@@ -22300,8 +21993,8 @@
       -1038.94
      ],
      [
-      106.18,
-      -1055.4
+      106.14,
+      -1055.33
      ],
      [
       122.63,
@@ -25385,7 +25078,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 71.58,
+   "ground_y": 71.59,
    "id": "w301178942.0",
    "kind": "surface",
    "name": null,
@@ -25425,7 +25118,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 70.98,
+   "ground_y": 70.99,
    "id": "w301178949.0",
    "kind": "surface",
    "name": null,
@@ -27219,6 +26912,47 @@
    "stall_dir": [
     0.9101,
     -0.4145
+   ]
+  },
+  {
+   "access": "private",
+   "aisles": [
+    "w701335487.0",
+    "w701335488.1"
+   ],
+   "capacity": null,
+   "entrances": [],
+   "fee": null,
+   "ground_y": 71.74,
+   "id": "w307344834.0",
+   "kind": "surface",
+   "name": null,
+   "operator": null,
+   "orientation": null,
+   "osm_id": 307344834,
+   "rings": [
+    [
+     [
+      -849.12,
+      1613.99
+     ],
+     [
+      -859.09,
+      1588.97
+     ],
+     [
+      -837.35,
+      1580.36
+     ],
+     [
+      -827.38,
+      1605.38
+     ]
+    ]
+   ],
+   "stall_dir": [
+    0.9385,
+    -0.3454
    ]
   },
   {
@@ -29144,15 +28878,10 @@
      808.69,
      69.29,
      -628.41
-    ],
-    [
-     816.56,
-     69.41,
-     -589.36
     ]
    ],
    "fee": null,
-   "ground_y": 69.2,
+   "ground_y": 69.23,
    "id": "w310453646.0",
    "kind": "surface",
    "name": null,
@@ -30718,7 +30447,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 54.15,
+   "ground_y": 54.14,
    "id": "w315256004.0",
    "kind": "surface",
    "name": null,
@@ -32401,6 +32130,114 @@
   {
    "access": "customers",
    "aisles": [
+    "w738307857.0",
+    "w738307858.0"
+   ],
+   "capacity": null,
+   "entrances": [
+    [
+     -1657.78,
+     64.14,
+     1702.52
+    ],
+    [
+     -1669.74,
+     64.1,
+     1707.3
+    ]
+   ],
+   "fee": null,
+   "ground_y": 64.99,
+   "id": "w359677924.0",
+   "kind": "surface",
+   "name": null,
+   "operator": null,
+   "orientation": null,
+   "osm_id": 359677924,
+   "rings": [
+    [
+     [
+      -1666.17,
+      1739.43
+     ],
+     [
+      -1686.2,
+      1689.88
+     ],
+     [
+      -1661.53,
+      1680.38
+     ],
+     [
+      -1647.14,
+      1698.05
+     ],
+     [
+      -1639.92,
+      1690.52
+     ],
+     [
+      -1634.68,
+      1695.94
+     ],
+     [
+      -1628.01,
+      1711.72
+     ],
+     [
+      -1642.79,
+      1718.29
+     ],
+     [
+      -1638.6,
+      1728.28
+     ],
+     [
+      -1642.07,
+      1729.73
+     ],
+     [
+      -1644.39,
+      1730.7
+     ],
+     [
+      -1647.07,
+      1731.81
+     ],
+     [
+      -1649.14,
+      1732.67
+     ],
+     [
+      -1651.15,
+      1733.49
+     ],
+     [
+      -1653.12,
+      1734.31
+     ],
+     [
+      -1654.81,
+      1735.02
+     ],
+     [
+      -1657.34,
+      1736.06
+     ],
+     [
+      -1659.98,
+      1737.16
+     ]
+    ]
+   ],
+   "stall_dir": [
+    0.3669,
+    0.9303
+   ]
+  },
+  {
+   "access": "customers",
+   "aisles": [
     "w763159423.0"
    ],
    "capacity": null,
@@ -32771,6 +32608,88 @@
    ]
   },
   {
+   "access": "permissive",
+   "aisles": [],
+   "capacity": null,
+   "entrances": [],
+   "fee": "yes",
+   "ground_y": 60.36,
+   "id": "w379230659.0",
+   "kind": "surface",
+   "name": null,
+   "operator": "Capital Parking Inc",
+   "orientation": null,
+   "osm_id": 379230659,
+   "rings": [
+    [
+     [
+      361.62,
+      -995.73
+     ],
+     [
+      390.5,
+      -1012.87
+     ],
+     [
+      409.8,
+      -981.69
+     ],
+     [
+      422.97,
+      -989.71
+     ],
+     [
+      433.43,
+      -996.08
+     ],
+     [
+      439.89,
+      -985.27
+     ],
+     [
+      455.35,
+      -958.73
+     ],
+     [
+      465.15,
+      -940.43
+     ],
+     [
+      430.88,
+      -919.7
+     ],
+     [
+      398.17,
+      -972.05
+     ],
+     [
+      396.5,
+      -972.8
+     ],
+     [
+      389.33,
+      -968.47
+     ],
+     [
+      395.24,
+      -959.54
+     ],
+     [
+      385.75,
+      -953.97
+     ],
+     [
+      382.74,
+      -959.18
+     ]
+    ]
+   ],
+   "stall_dir": [
+    0.5298,
+    0.8481
+   ]
+  },
+  {
    "access": "yes",
    "aisles": [
     "w834263078.0",
@@ -32940,7 +32859,7 @@
     ]
    ],
    "fee": "yes",
-   "ground_y": 59.74,
+   "ground_y": 59.79,
    "id": "w39451301.0",
    "kind": "surface",
    "name": null,
@@ -33004,15 +32923,9 @@
    "access": "yes",
    "aisles": [],
    "capacity": null,
-   "entrances": [
-    [
-     -1337.6,
-     56.0,
-     -1046.53
-    ]
-   ],
+   "entrances": [],
    "fee": "yes",
-   "ground_y": 55.65,
+   "ground_y": 55.36,
    "id": "w39451302.0",
    "kind": "surface",
    "name": null,
@@ -33564,58 +33477,65 @@
     "w589546127.0",
     "w589546128.0",
     "w589546129.0",
+    "w745404894.0",
+    "w745404894.1",
     "w745404895.0"
    ],
    "capacity": null,
    "entrances": [
     [
-     -1088.49,
-     45.65,
-     -60.25
+     -1087.46,
+     45.69,
+     -59.59
     ],
     [
-     -1057.93,
-     45.67,
-     -125.61
+     -1054.07,
+     45.75,
+     -124.38
     ],
     [
-     -1044.59,
-     45.32,
-     -155.81
+     -1039.69,
+     45.54,
+     -154.08
     ],
     [
-     -1051.77,
-     45.58,
-     -139.48
+     -1047.71,
+     45.64,
+     -137.48
     ],
     [
-     -1065.76,
-     45.72,
-     -109.02
+     -1062.21,
+     45.82,
+     -107.64
     ],
     [
-     -1073.34,
-     45.78,
-     -92.55
+     -1071.08,
+     45.88,
+     -90.62
     ],
     [
-     -1080.81,
-     45.74,
-     -76.37
+     -1079.35,
+     45.82,
+     -74.92
     ],
     [
-     -1095.71,
-     45.7,
-     -44.48
+     -1095.65,
+     45.71,
+     -44.11
     ],
     [
      -1103.74,
      45.83,
      -27.03
+    ],
+    [
+     -1034.77,
+     46.01,
+     -164.31
     ]
    ],
    "fee": null,
-   "ground_y": 44.37,
+   "ground_y": 44.52,
    "id": "w39674536.0",
    "kind": "surface",
    "name": null,
@@ -33645,12 +33565,20 @@
       -159.53
      ],
      [
-      -1075.18,
-      -173.41
+      -1070.3,
+      -178.74
      ],
      [
-      -1039.7,
-      -157.15
+      -1058.77,
+      -185.33
+     ],
+     [
+      -1054.65,
+      -186.88
+     ],
+     [
+      -1030.94,
+      -175.96
      ],
      [
       -1104.63,
@@ -33659,8 +33587,8 @@
     ]
    ],
    "stall_dir": [
-    0.8941,
-    0.4479
+    0.8885,
+    0.4588
    ]
   },
   {
@@ -35060,7 +34988,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 55.51,
+   "ground_y": 55.43,
    "id": "w551942803.0",
    "kind": "surface",
    "name": null,
@@ -35082,8 +35010,8 @@
       500.29
      ],
      [
-      -1418.44,
-      551.52
+      -1419.24,
+      552.46
      ]
     ]
    ],
@@ -37409,7 +37337,7 @@
     ]
    ],
    "fee": null,
-   "ground_y": 59.19,
+   "ground_y": 59.16,
    "id": "w681935287.0",
    "kind": "surface",
    "name": null,
@@ -37657,11 +37585,14 @@
   },
   {
    "access": "private",
-   "aisles": [],
+   "aisles": [
+    "w31774844.2",
+    "w576881327.0"
+   ],
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 68.67,
+   "ground_y": 68.73,
    "id": "w687707281.0",
    "kind": "surface",
    "name": null,
@@ -37853,21 +37784,15 @@
     ]
    ],
    "stall_dir": [
-    0.5129,
-    0.8585
+    0.2338,
+    0.9723
    ]
   },
   {
    "access": "private",
    "aisles": [],
    "capacity": null,
-   "entrances": [
-    [
-     -827.84,
-     69.82,
-     -140.58
-    ]
-   ],
+   "entrances": [],
    "fee": null,
    "ground_y": 70.01,
    "id": "w687707282.0",
@@ -37905,15 +37830,9 @@
    "access": "private",
    "aisles": [],
    "capacity": null,
-   "entrances": [
-    [
-     -910.98,
-     67.35,
-     -79.85
-    ]
-   ],
+   "entrances": [],
    "fee": null,
-   "ground_y": 68.23,
+   "ground_y": 68.27,
    "id": "w687707886.0",
    "kind": "surface",
    "name": null,
@@ -42817,14 +42736,15 @@
   {
    "access": "private",
    "aisles": [
-    "w789738659.0"
+    "w789738659.0",
+    "w789738659.1"
    ],
    "capacity": null,
    "entrances": [
     [
-     570.84,
-     67.1,
-     -647.91
+     594.84,
+     67.0,
+     -661.39
     ]
    ],
    "fee": null,
@@ -42864,8 +42784,8 @@
     ]
    ],
    "stall_dir": [
-    -0.6068,
-    0.7948
+    -0.4442,
+    0.8959
    ]
   },
   {
@@ -43557,12 +43477,59 @@
   {
    "access": null,
    "aisles": [
-    "w764042087.0"
+    "w764042086.0"
+   ],
+   "capacity": null,
+   "entrances": [
+    [
+     611.55,
+     69.74,
+     811.51
+    ]
+   ],
+   "fee": null,
+   "ground_y": 69.92,
+   "id": "w809325025.0",
+   "kind": "surface",
+   "name": null,
+   "operator": null,
+   "orientation": null,
+   "osm_id": 809325025,
+   "rings": [
+    [
+     [
+      605.41,
+      827.95
+     ],
+     [
+      615.0,
+      822.69
+     ],
+     [
+      622.84,
+      836.87
+     ],
+     [
+      613.25,
+      842.13
+     ]
+    ]
+   ],
+   "stall_dir": [
+    0.5837,
+    0.812
+   ]
+  },
+  {
+   "access": null,
+   "aisles": [
+    "w764042087.0",
+    "w764042087.1"
    ],
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 69.79,
+   "ground_y": 69.78,
    "id": "w809325026.0",
    "kind": "surface",
    "name": null,
@@ -43572,16 +43539,8 @@
    "rings": [
     [
      [
-      599.14,
-      866.29
-     ],
-     [
-      602.56,
-      865.65
-     ],
-     [
-      608.79,
-      876.48
+      636.3,
+      860.17
      ],
      [
       587.23,
@@ -43590,12 +43549,28 @@
      [
       580.42,
       878.48
+     ],
+     [
+      599.14,
+      866.29
+     ],
+     [
+      602.56,
+      865.65
+     ],
+     [
+      627.99,
+      851.3
+     ],
+     [
+      633.09,
+      853.19
      ]
     ]
    ],
    "stall_dir": [
-    0.8671,
-    -0.4981
+    0.8672,
+    -0.498
    ]
   },
   {
@@ -44218,7 +44193,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 55.16,
+   "ground_y": 55.19,
    "id": "w810034140.0",
    "kind": "surface",
    "name": null,
@@ -44310,7 +44285,7 @@
     ]
    ],
    "fee": null,
-   "ground_y": 55.15,
+   "ground_y": 55.16,
    "id": "w810034142.0",
    "kind": "surface",
    "name": null,
@@ -44394,7 +44369,7 @@
    "capacity": null,
    "entrances": [],
    "fee": null,
-   "ground_y": 59.79,
+   "ground_y": 59.76,
    "id": "w810034145.0",
    "kind": "surface",
    "name": null,
@@ -45323,6 +45298,44 @@
    "stall_dir": [
     0.9275,
     -0.3738
+   ]
+  },
+  {
+   "access": null,
+   "aisles": [],
+   "capacity": null,
+   "entrances": [],
+   "fee": null,
+   "ground_y": 68.85,
+   "id": "w812974307.0",
+   "kind": "surface",
+   "name": null,
+   "operator": null,
+   "orientation": null,
+   "osm_id": 812974307,
+   "rings": [
+    [
+     [
+      -734.05,
+      1297.08
+     ],
+     [
+      -738.25,
+      1286.12
+     ],
+     [
+      -724.27,
+      1280.8
+     ],
+     [
+      -720.07,
+      1291.76
+     ]
+    ]
+   ],
+   "stall_dir": [
+    0.9346,
+    -0.3557
    ]
   },
   {
@@ -47382,6 +47395,50 @@
    "stall_dir": [
     0.988,
     -0.1547
+   ]
+  },
+  {
+   "access": "private",
+   "aisles": [],
+   "capacity": null,
+   "entrances": [
+    [
+     407.87,
+     61.58,
+     -893.88
+    ]
+   ],
+   "fee": null,
+   "ground_y": 61.43,
+   "id": "w834263082.0",
+   "kind": "surface",
+   "name": null,
+   "operator": null,
+   "orientation": null,
+   "osm_id": 834263082,
+   "rings": [
+    [
+     [
+      384.72,
+      -933.52
+     ],
+     [
+      394.86,
+      -939.54
+     ],
+     [
+      412.45,
+      -910.17
+     ],
+     [
+      402.32,
+      -904.14
+     ]
+    ]
+   ],
+   "stall_dir": [
+    0.5138,
+    0.8579
    ]
   },
   {

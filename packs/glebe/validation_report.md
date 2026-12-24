@@ -1,11 +1,11 @@
 # Road network validation: Ottawa Glebe
 
-- Nodes: 1957, edges: 2361, total length: 123.254 km
-- Connected components: 20 (largest has 1875 nodes)
-- Largest strongly connected component: 1801 nodes
-- Dead ends: bbox_edge 97, declared_noexit 13, likely_real 41, suspicious 0, parking 544
+- Nodes: 1950, edges: 2349, total length: 122.617 km
+- Connected components: 20 (largest has 1868 nodes)
+- Largest strongly connected component: 1797 nodes
+- Dead ends: bbox_edge 97, declared_noexit 13, likely_real 42, suspicious 0, parking 546
 - Ramp problems: 0; one-way traps: 0 (plus 0 one-way stubs that simply dead-end, counted under dead ends)
-- Defaulted fields: lanes 908, speed_kph 1190, width 2337
+- Defaulted fields: lanes 902, speed_kph 1182, width 2325
 
 ## Edge classes
 
@@ -14,13 +14,13 @@
 | living_street | 13 |
 | motorway | 25 |
 | motorway_link | 5 |
-| parking | 826 |
-| primary | 207 |
-| primary_link | 17 |
+| parking | 821 |
+| primary | 205 |
+| primary_link | 18 |
 | residential | 758 |
 | secondary | 90 |
 | secondary_link | 2 |
-| service | 234 |
+| service | 228 |
 | tertiary | 145 |
 | tertiary_link | 1 |
 | unclassified | 38 |
@@ -29,16 +29,16 @@
 
 | Nodes | Edges | Likely cause | Classes | Sample names | Sample way ids |
 |---|---|---|---|---|---|
-| 1875 | 2293 | main network | living_street 13, motorway 25, motorway_link 5, parking 785, primary 207, primary_link 17, residential 748, secondary 90, secondary_link 2, service 228, tertiary 138, tertiary_link 1, unclassified 34 | Aberdeen Street, Adelaide Street, Adeline Street, Applegate Private, Arthur Lane South, Avenue Road, Aylmer Avenue, Bank Street | 4864286, 51474349, 76404787, 76418857, 76418868, 76418888, 76418929, 76418949 |
+| 1868 | 2281 | main network | living_street 13, motorway 25, motorway_link 5, parking 780, primary 205, primary_link 18, residential 748, secondary 90, secondary_link 2, service 222, tertiary 138, tertiary_link 1, unclassified 34 | Aberdeen Street, Adelaide Street, Adeline Street, Applegate Private, Arthur Lane South, Avenue Road, Aylmer Avenue, Bank Street | 4864286, 51474349, 76404787, 76418857, 76418868, 76418888, 76418929, 76418949 |
 | 26 | 27 | cut by bbox edge | parking 10, residential 7, service 3, tertiary 7 | Breezehill Avenue North, Gladstone Avenue, Loretta Avenue North | 76419878, 76420408, 76422397, 76422832, 76691681, 76722707, 310836015, 539655061 |
 | 10 | 12 | cut by bbox edge | parking 8, unclassified 4 | Brewer Way | 76421007, 550027722, 550027723, 550027724, 550440371 |
 | 9 | 8 | cut by bbox edge | parking 6, residential 1, service 1 | Cabot Street | 76729626, 238904300, 549750516, 674710122, 1030830618, 1055787697 |
 | 6 | 5 | cut by bbox edge | parking 5 | - | 550922554, 550922556, 550922557 |
 | 3 | 2 | cut by bbox edge | parking 2 | - | 315254944, 541997482 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 1240344419 |
-| 2 | 1 | cut by bbox edge | service 1 | - | 1578228463 |
 | 2 | 1 | cut by bbox edge | residential 1 | Parkhill Circle | 76729818 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 315255260 |
+| 2 | 1 | cut by bbox edge | service 1 | - | 336365759 |
 | 2 | 1 | cut by bbox edge | service 1 | Transitway | 476627919 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 51474341 |
 | 2 | 1 | cut by bbox edge | parking 1 | - | 130329220 |
@@ -74,23 +74,23 @@
 | 903992929 | 76729555 | residential | Pentry Lane |
 | 903993526 | 76728567 | residential | Osborne Street |
 
-### likely_real (41)
+### likely_real (42)
 
-41 entries; listed in the JSON report only.
+42 entries; listed in the JSON report only.
 
 ### suspicious (0)
 
 none
 
-### parking (544)
+### parking (546)
 
 | Node | Way | Class | Name |
 |---|---|---|---|
 | 0 | 1240344419 | parking | - |
+| 0 | 228160485 | parking | - |
 | 0 | 804759057 | parking | - |
 | 0 | 81047578 | parking | - |
 | 0 | 983642909 | parking | - |
-| 0 | 228160485 | parking | - |
 | 0 | 315254944 | parking | - |
 | 0 | 315255260 | parking | - |
 | 0 | 429538867 | parking | - |
@@ -140,8 +140,7 @@ none
 | 12358240466 | 1335967350 | parking | - |
 | 14264060454 | 1566461251 | parking | - |
 | 1435781026 | 130329220 | parking | - |
-| 1435817825 | 1581854732 | parking | - |
-| 14427555202 | 674571686 | parking | - |
+| 1435817825 | 584934574 | parking | - |
 | 1646537878 | 540332455 | parking | - |
 | 1823286040 | 171269776 | parking | - |
 | 2364890127 | 734921204 | parking | - |
@@ -170,6 +169,9 @@ none
 | 5313032321 | 550037860 | parking | - |
 | 5332466432 | 81047578 | parking | - |
 | 5587082265 | 584484234 | parking | - |
+| 5590646582 | 130332629 | parking | - |
+| 5590646583 | 584934569 | parking | - |
+| 5590646587 | 584934571 | parking | - |
 | 5593412595 | 743693683 | parking | - |
 | 5703165001 | 599459303 | parking | - |
 | 5819570811 | 615419320 | parking | - |
@@ -641,7 +643,7 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 ## Junction clusters
 
-- 187 merged junctions; each road keeps its own line through them. Largest arm offsets from the centroid:
+- 186 merged junctions; each road keeps its own line through them. Largest arm offsets from the centroid:
   - c7029411185 (OSM 7029411185, 7029411188, 7029411191, 7029411249, 7029411252, 7029411255, 7029411258): 25.375 m
   - c7027802250 (OSM 7027802250, 7027802253, 7027802256, 7027802259, 7027802262, 7027802265, 7027802268): 17.164 m
   - c13399166783 (OSM 901055626, 13399166783, 13399166786): 16.923 m
@@ -659,22 +661,22 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 ## Barriers
 
-- curb 1796, parapet 31, median 8, guardrail 10, soundwall 1, roadblock 127
+- curb 1792, parapet 31, median 8, guardrail 10, soundwall 1, roadblock 127
 
 ## Retaining walls
 
-- 23 walls, 700.1 m in all, the tallest 7.18 m (731 of 100508 edge stations)
+- 23 walls, 700.1 m in all, the tallest 7.18 m (731 of 99966 edge stations)
 - 3 tops lowered to the ground behind them (the fill was kept off another road's grading or a building)
 
 ## Buildings
 
-- Footprints written: 6458; height from tag/levels/default: {'default': 5942, 'levels': 513, 'tag': 1}
-- With an entrance: 6405; by source: {'osm': 42, 'house_hint': 5506, 'storefront': 183, 'street': 674, 'override': 0}
+- Footprints written: 6458; height from tag/levels/default: {'default': 5943, 'levels': 512, 'tag': 1}
+- With an entrance: 6405; by source: {'osm': 42, 'house_hint': 5508, 'storefront': 181, 'street': 674, 'override': 0}
 - Without an entrance: 53
-- Reserved wall spans by kind: {'garage_portal': 3, 'entrance': 6405, 'storefront': 747}
-- Overlapping spans trimmed or dropped (warning): 188
-- Facade styles: brick_row 48, stone_heritage 8, apartment_block 169, office_glass 6, office_precast 215, institutional 44, industrial 192, house 5776
-- Facade sources: tag 20, use 6359, place 50, override 0, default 29
+- Reserved wall spans by kind: {'garage_portal': 3, 'entrance': 6405, 'storefront': 745}
+- Overlapping spans trimmed or dropped (warning): 186
+- Facade styles: brick_row 46, stone_heritage 8, apartment_block 167, office_glass 6, office_precast 220, institutional 41, industrial 193, house 5777
+- Facade sources: tag 20, use 6359, place 52, override 0, default 27
 
 ## Elevation
 

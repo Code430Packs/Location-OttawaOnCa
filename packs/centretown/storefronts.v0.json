@@ -1565,23 +1565,6 @@
   },
   {
    "a": [
-    -724.91,
-    248.34
-   ],
-   "b": [
-    -728.76,
-    241.73
-   ],
-   "building": "w1228470399.0",
-   "category": "books_gifts",
-   "chain": "Q3033947",
-   "id": "w1228470399.0/11/2",
-   "kind": "mapped",
-   "seed": 3630524558,
-   "street": "Lyon Street North"
-  },
-  {
-   "a": [
     -536.92,
     197.81
    ],
@@ -1656,9 +1639,9 @@
    ],
    "building": "w128147952.0",
    "category": "bakery",
-   "id": "w128147952.0/1/0",
+   "id": "w128147952.0/0/0",
    "kind": "filler",
-   "seed": 2571167683,
+   "seed": 803679331,
    "street": "York Street"
   },
   {
@@ -1672,9 +1655,9 @@
    ],
    "building": "w128147952.0",
    "category": "bakery",
-   "id": "w128147952.0/1/1",
+   "id": "w128147952.0/0/1",
    "kind": "mapped",
-   "seed": 3897970989,
+   "seed": 1217659515,
    "street": "York Street"
   },
   {
@@ -1688,9 +1671,9 @@
    ],
    "building": "w128147952.0",
    "category": "bakery",
-   "id": "w128147952.0/1/2",
+   "id": "w128147952.0/0/2",
    "kind": "filler",
-   "seed": 418335755,
+   "seed": 2356590446,
    "street": "York Street"
   },
   {
@@ -1704,9 +1687,9 @@
    ],
    "building": "w128147952.0",
    "category": "restaurant",
-   "id": "w128147952.0/2/0",
+   "id": "w128147952.0/1/0",
    "kind": "filler",
-   "seed": 2842251531,
+   "seed": 2571167683,
    "street": "ByWard Market Square"
   },
   {
@@ -1720,9 +1703,9 @@
    ],
    "building": "w128147952.0",
    "category": "restaurant",
-   "id": "w128147952.0/3/0",
+   "id": "w128147952.0/2/0",
    "kind": "mapped",
-   "seed": 447328712,
+   "seed": 2842251531,
    "street": "ByWard Market Square"
   },
   {
@@ -1736,9 +1719,9 @@
    ],
    "building": "w128147952.0",
    "category": "fast_food",
-   "id": "w128147952.0/3/1",
+   "id": "w128147952.0/2/1",
    "kind": "mapped",
-   "seed": 2568089865,
+   "seed": 1487619360,
    "street": "ByWard Market Square"
   },
   {
@@ -1752,9 +1735,9 @@
    ],
    "building": "w128147952.0",
    "category": "restaurant",
-   "id": "w128147952.0/3/2",
+   "id": "w128147952.0/2/2",
    "kind": "mapped",
-   "seed": 1138239097,
+   "seed": 1762759875,
    "street": "ByWard Market Square"
   },
   {
@@ -1768,9 +1751,9 @@
    ],
    "building": "w128147952.0",
    "category": "restaurant",
-   "id": "w128147952.0/3/3",
+   "id": "w128147952.0/2/3",
    "kind": "mapped",
-   "seed": 447916456,
+   "seed": 3159722429,
    "street": "ByWard Market Square"
   },
   {
@@ -1784,9 +1767,9 @@
    ],
    "building": "w128147952.0",
    "category": "books_gifts",
-   "id": "w128147952.0/3/4",
+   "id": "w128147952.0/2/4",
    "kind": "mapped",
-   "seed": 1079450765,
+   "seed": 2352042731,
    "street": "ByWard Market Square"
   },
   {
@@ -1800,9 +1783,9 @@
    ],
    "building": "w128147952.0",
    "category": "fast_food",
-   "id": "w128147952.0/3/5",
+   "id": "w128147952.0/2/5",
    "kind": "mapped",
-   "seed": 1070527361,
+   "seed": 3653072323,
    "street": "ByWard Market Square"
   },
   {
@@ -1816,9 +1799,9 @@
    ],
    "building": "w128147952.0",
    "category": "restaurant",
-   "id": "w128147952.0/3/6",
+   "id": "w128147952.0/2/6",
    "kind": "mapped",
-   "seed": 1431113806,
+   "seed": 1047454118,
    "street": "ByWard Market Square"
   },
   {
@@ -1832,9 +1815,9 @@
    ],
    "building": "w128147952.0",
    "category": "fast_food",
-   "id": "w128147952.0/3/7",
+   "id": "w128147952.0/2/7",
    "kind": "mapped",
-   "seed": 623531004,
+   "seed": 1659027776,
    "street": "ByWard Market Square"
   },
   {
@@ -1848,9 +1831,9 @@
    ],
    "building": "w128147952.0",
    "category": "clothes",
-   "id": "w128147952.0/3/8",
+   "id": "w128147952.0/2/8",
    "kind": "mapped",
-   "seed": 3495957877,
+   "seed": 868197650,
    "street": "ByWard Market Square"
   },
   {
@@ -1864,9 +1847,9 @@
    ],
    "building": "w128147952.0",
    "category": "books_gifts",
-   "id": "w128147952.0/3/9",
+   "id": "w128147952.0/2/9",
    "kind": "mapped",
-   "seed": 1137600612,
+   "seed": 1323443749,
    "street": "ByWard Market Square"
   },
   {
@@ -1881,41 +1864,9 @@
    "building": "w128147952.0",
    "category": "bakery",
    "chain": "Q7355878",
-   "id": "w128147952.0/3/10",
+   "id": "w128147952.0/2/10",
    "kind": "mapped",
-   "seed": 2976491346,
-   "street": "ByWard Market Square"
-  },
-  {
-   "a": [
-    224.85,
-    -800.37
-   ],
-   "b": [
-    230.69,
-    -803.74
-   ],
-   "building": "w128147952.0",
-   "category": "books_gifts",
-   "id": "w128147952.0/4/0",
-   "kind": "mapped",
-   "seed": 2821289520,
-   "street": "ByWard Market Square"
-  },
-  {
-   "a": [
-    230.69,
-    -803.74
-   ],
-   "b": [
-    236.54,
-    -807.11
-   ],
-   "building": "w128147952.0",
-   "category": "cafe",
-   "id": "w128147952.0/4/1",
-   "kind": "mapped",
-   "seed": 2805117944,
+   "seed": 3060397294,
    "street": "ByWard Market Square"
   },
   {
@@ -4682,54 +4633,6 @@
   },
   {
    "a": [
-    51.9,
-    -859.12
-   ],
-   "b": [
-    59.07,
-    -863.29
-   ],
-   "building": "w1586660865.0",
-   "category": "clothes",
-   "id": "w1586660865.0/1/0",
-   "kind": "mapped",
-   "seed": 3977028739,
-   "street": "York Street"
-  },
-  {
-   "a": [
-    59.07,
-    -863.29
-   ],
-   "b": [
-    66.25,
-    -867.45
-   ],
-   "building": "w1586660865.0",
-   "category": "clothes",
-   "id": "w1586660865.0/1/1",
-   "kind": "mapped",
-   "seed": 2990352534,
-   "street": "York Street"
-  },
-  {
-   "a": [
-    128.33,
-    -997.52
-   ],
-   "b": [
-    137.3,
-    -1002.61
-   ],
-   "building": "w1586714950.0",
-   "category": "bar",
-   "id": "w1586714950.0/0/0",
-   "kind": "mapped",
-   "seed": 660529148,
-   "street": "Clarence Street"
-  },
-  {
-   "a": [
     -941.53,
     1454.03
    ],
@@ -6458,22 +6361,6 @@
   },
   {
    "a": [
-    209.83,
-    -785.9
-   ],
-   "b": [
-    216.09,
-    -789.6
-   ],
-   "building": "w167637398.0",
-   "category": "books_gifts",
-   "id": "w167637398.0/7/0",
-   "kind": "filler",
-   "seed": 1488694953,
-   "street": "ByWard Market Square"
-  },
-  {
-   "a": [
     82.03,
     -760.43
    ],
@@ -7178,6 +7065,38 @@
   },
   {
    "a": [
+    51.9,
+    -859.12
+   ],
+   "b": [
+    59.07,
+    -863.29
+   ],
+   "building": "w167692072.0",
+   "category": "clothes",
+   "id": "w167692072.0/3/0",
+   "kind": "mapped",
+   "seed": 2303702710,
+   "street": "York Street"
+  },
+  {
+   "a": [
+    59.07,
+    -863.29
+   ],
+   "b": [
+    66.25,
+    -867.45
+   ],
+   "building": "w167692072.0",
+   "category": "clothes",
+   "id": "w167692072.0/3/1",
+   "kind": "mapped",
+   "seed": 3154876673,
+   "street": "York Street"
+  },
+  {
+   "a": [
     41.76,
     -924.18
    ],
@@ -7187,9 +7106,9 @@
    ],
    "building": "w167692072.0",
    "category": "restaurant",
-   "id": "w167692072.0/1/0",
+   "id": "w167692072.0/8/0",
    "kind": "filler",
-   "seed": 3479774923,
+   "seed": 3808273924,
    "street": "Clarence Street"
   },
   {
@@ -7203,9 +7122,9 @@
    ],
    "building": "w167692072.0",
    "category": "services",
-   "id": "w167692072.0/1/1",
+   "id": "w167692072.0/8/1",
    "kind": "filler",
-   "seed": 1038086649,
+   "seed": 3951435224,
    "street": "Clarence Street"
   },
   {
@@ -7219,9 +7138,9 @@
    ],
    "building": "w167692072.0",
    "category": "services",
-   "id": "w167692072.0/1/2",
+   "id": "w167692072.0/8/2",
    "kind": "filler",
-   "seed": 1426628788,
+   "seed": 606532355,
    "street": "Clarence Street"
   },
   {
@@ -7430,22 +7349,6 @@
    "id": "w167692076.0/5/2",
    "kind": "filler",
    "seed": 108651507,
-   "street": "Clarence Street"
-  },
-  {
-   "a": [
-    81.72,
-    -947.32
-   ],
-   "b": [
-    84.93,
-    -941.65
-   ],
-   "building": "w167692076.0",
-   "category": "restaurant",
-   "id": "w167692076.0/6/0",
-   "kind": "filler",
-   "seed": 707614187,
    "street": "Clarence Street"
   },
   {
@@ -7896,22 +7799,6 @@
    "kind": "filler",
    "seed": 2431110358,
    "street": "William Street"
-  },
-  {
-   "a": [
-    168.4,
-    -985.88
-   ],
-   "b": [
-    164.7,
-    -983.99
-   ],
-   "building": "w167816800.0",
-   "category": "restaurant",
-   "id": "w167816800.0/51/0",
-   "kind": "filler",
-   "seed": 696316324,
-   "street": "Clarence Street"
   },
   {
    "a": [
@@ -9428,18 +9315,34 @@
   },
   {
    "a": [
-    112.23,
-    -1024.67
+    128.33,
+    -997.52
    ],
    "b": [
-    117.86,
-    -1015.11
+    137.3,
+    -1002.61
    ],
    "building": "w230395652.0",
    "category": "bar",
-   "id": "w230395652.0/1/0",
+   "id": "w230395652.0/0/0",
    "kind": "mapped",
-   "seed": 3087412192,
+   "seed": 3581091367,
+   "street": "Clarence Street"
+  },
+  {
+   "a": [
+    112.19,
+    -1024.61
+   ],
+   "b": [
+    116.23,
+    -1017.84
+   ],
+   "building": "w230395652.0",
+   "category": "bar",
+   "id": "w230395652.0/3/0",
+   "kind": "mapped",
+   "seed": 4085729472,
    "street": "Parent Avenue"
   },
   {
@@ -10876,19 +10779,19 @@
   },
   {
    "a": [
-    -1123.32,
-    1104.69
+    -1116.86,
+    1101.94
    ],
    "b": [
-    -1120.11,
-    1111.32
+    -1124.84,
+    1105.77
    ],
    "building": "w237109565.0",
    "category": "pharmacy",
-   "id": "w237109565.0/2/0",
+   "id": "w237109565.0/1/3",
    "kind": "mapped",
-   "seed": 1532477947,
-   "street": "Lebreton Street North"
+   "seed": 4193741116,
+   "street": "Somerset Street West"
   },
   {
    "a": [
@@ -12804,12 +12707,12 @@
   },
   {
    "a": [
-    106.18,
-    -1055.4
+    106.14,
+    -1055.33
    ],
    "b": [
-    96.92,
-    -1049.81
+    99.33,
+    -1051.16
    ],
    "building": "w252962905.0",
    "category": "bar",
@@ -12820,12 +12723,12 @@
   },
   {
    "a": [
-    100.75,
-    -1043.52
+    102.67,
+    -1045.74
    ],
    "b": [
-    104.58,
-    -1037.24
+    106.01,
+    -1040.32
    ],
    "building": "w252962905.0",
    "category": "restaurant",
@@ -12836,34 +12739,34 @@
   },
   {
    "a": [
-    104.58,
-    -1037.24
+    103.48,
+    -1038.76
    ],
    "b": [
-    108.41,
-    -1030.95
+    107.83,
+    -1031.69
    ],
    "building": "w252962905.0",
    "category": "restaurant",
-   "id": "w252962905.0/1/2",
+   "id": "w252962905.0/3/0",
    "kind": "filler",
-   "seed": 2074348210,
+   "seed": 2672059196,
    "street": "Parent Avenue"
   },
   {
    "a": [
-    108.41,
-    -1030.95
+    107.83,
+    -1031.69
    ],
    "b": [
-    112.23,
-    -1024.67
+    112.19,
+    -1024.61
    ],
    "building": "w252962905.0",
    "category": "hair_beauty",
-   "id": "w252962905.0/1/3",
+   "id": "w252962905.0/3/1",
    "kind": "mapped",
-   "seed": 2072569618,
+   "seed": 1276869980,
    "street": "Parent Avenue"
   },
   {
@@ -15010,19 +14913,19 @@
   },
   {
    "a": [
-    509.17,
-    507.62
+    508.91,
+    507.2
    ],
    "b": [
-    504.39,
-    499.58
+    504.12,
+    499.16
    ],
    "building": "w257711135.0",
    "category": "restaurant",
    "id": "w257711135.0/19/0",
    "kind": "mapped",
    "seed": 4137987702,
-   "street": "Elgin Street"
+   "street": "Waverley Street"
   },
   {
    "a": [
@@ -15042,12 +14945,12 @@
   },
   {
    "a": [
-    493.86,
-    482.31
+    494.01,
+    482.74
    ],
    "b": [
-    488.75,
-    473.84
+    488.91,
+    474.26
    ],
    "building": "w257711177.0",
    "category": "convenience",
@@ -15059,12 +14962,12 @@
   },
   {
    "a": [
-    488.75,
-    473.84
+    488.91,
+    474.26
    ],
    "b": [
-    485.69,
-    468.84
+    485.77,
+    469.06
    ],
    "building": "w257711178.0",
    "category": "fast_food",
@@ -15075,8 +14978,8 @@
   },
   {
    "a": [
-    485.69,
-    468.84
+    485.77,
+    469.06
    ],
    "b": [
     482.63,
@@ -15513,31 +15416,15 @@
   },
   {
    "a": [
-    -0.54,
-    732.21
-   ],
-   "b": [
     5.99,
     728.43
+   ],
+   "b": [
+    3.16,
+    723.58
    ],
    "building": "w258419365.0",
    "category": "shop",
-   "id": "w258419365.0/0/2",
-   "kind": "mapped",
-   "seed": 2499022952,
-   "street": "James Street"
-  },
-  {
-   "a": [
-    5.99,
-    728.43
-   ],
-   "b": [
-    2.22,
-    721.96
-   ],
-   "building": "w258419365.0",
-   "category": "services",
    "id": "w258419365.0/1/0",
    "kind": "mapped",
    "seed": 2872867695,
@@ -15545,15 +15432,15 @@
   },
   {
    "a": [
-    2.22,
-    721.96
+    3.16,
+    723.58
    ],
    "b": [
-    -1.56,
-    715.49
+    0.33,
+    718.72
    ],
    "building": "w258419365.0",
-   "category": "convenience",
+   "category": "services",
    "id": "w258419365.0/1/1",
    "kind": "mapped",
    "seed": 1887356104,
@@ -15561,15 +15448,15 @@
   },
   {
    "a": [
-    -1.56,
-    715.49
+    0.33,
+    718.72
    ],
    "b": [
-    -5.33,
-    709.02
+    -2.5,
+    713.87
    ],
    "building": "w258419365.0",
-   "category": "restaurant",
+   "category": "convenience",
    "id": "w258419365.0/1/2",
    "kind": "mapped",
    "seed": 2243301340,
@@ -15577,68 +15464,19 @@
   },
   {
    "a": [
-    -148.27,
-    814.05
+    -2.5,
+    713.87
    ],
    "b": [
-    -142.25,
-    810.53
+    -5.33,
+    709.02
    ],
-   "building": "w258419395.0",
-   "category": "pharmacy",
-   "chain": "Q121815130",
-   "id": "w258419395.0/0/0",
+   "building": "w258419365.0",
+   "category": "restaurant",
+   "id": "w258419365.0/1/3",
    "kind": "mapped",
-   "seed": 52148323,
-   "street": "James Street"
-  },
-  {
-   "a": [
-    -142.25,
-    810.53
-   ],
-   "b": [
-    -136.23,
-    807.01
-   ],
-   "building": "w258419395.0",
-   "category": "pharmacy",
-   "id": "w258419395.0/0/1",
-   "kind": "filler",
-   "seed": 43157533,
-   "street": "James Street"
-  },
-  {
-   "a": [
-    -136.23,
-    807.01
-   ],
-   "b": [
-    -130.22,
-    803.49
-   ],
-   "building": "w258419395.0",
-   "category": "health",
-   "id": "w258419395.0/0/2",
-   "kind": "mapped",
-   "seed": 3362605401,
-   "street": "James Street"
-  },
-  {
-   "a": [
-    -130.22,
-    803.49
-   ],
-   "b": [
-    -124.2,
-    799.97
-   ],
-   "building": "w258419395.0",
-   "category": "health",
-   "id": "w258419395.0/0/3",
-   "kind": "mapped",
-   "seed": 2691705246,
-   "street": "James Street"
+   "seed": 130116482,
+   "street": "Bank Street"
   },
   {
    "a": [
@@ -15666,9 +15504,9 @@
     801.41
    ],
    "building": "w258419395.0",
-   "category": "fast_food",
+   "category": "health",
    "id": "w258419395.0/3/1",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 2925899847,
    "street": "Kent Street"
   },
@@ -15686,6 +15524,23 @@
    "id": "w258419395.0/3/2",
    "kind": "mapped",
    "seed": 1016211703,
+   "street": "Kent Street"
+  },
+  {
+   "a": [
+    -151.99,
+    807.73
+   ],
+   "b": [
+    -148.27,
+    814.05
+   ],
+   "building": "w258419395.0",
+   "category": "pharmacy",
+   "chain": "Q121815130",
+   "id": "w258419395.0/3/3",
+   "kind": "mapped",
+   "seed": 1465970790,
    "street": "Kent Street"
   },
   {
@@ -16172,12 +16027,12 @@
   },
   {
    "a": [
-    191.51,
-    -968.44
+    192.47,
+    -969.31
    ],
    "b": [
-    195.47,
-    -961.86
+    196.31,
+    -962.53
    ],
    "building": "w262901796.0",
    "category": "bar",
@@ -16188,12 +16043,12 @@
   },
   {
    "a": [
-    195.47,
-    -961.86
+    196.31,
+    -962.53
    ],
    "b": [
-    199.42,
-    -955.29
+    200.15,
+    -955.76
    ],
    "building": "w262901796.0",
    "category": "bar",
@@ -16204,12 +16059,12 @@
   },
   {
    "a": [
-    199.42,
-    -955.29
+    200.15,
+    -955.76
    ],
    "b": [
-    203.37,
-    -948.71
+    203.99,
+    -948.98
    ],
    "building": "w262901796.0",
    "category": "restaurant",
@@ -16236,35 +16091,19 @@
   },
   {
    "a": [
-    183.66,
-    -1006.41
+    191.27,
+    -968.79
    ],
    "b": [
-    175.6,
-    -1002.34
-   ],
-   "building": "w262901797.0",
-   "category": "restaurant",
-   "id": "w262901797.0/3/1",
-   "kind": "filler",
-   "seed": 3307970357,
-   "street": "Clarence Street"
-  },
-  {
-   "a": [
-    200.36,
-    -993.52
-   ],
-   "b": [
-    191.57,
-    -988.57
+    192.47,
+    -969.31
    ],
    "building": "w262901798.0",
    "category": "restaurant",
-   "id": "w262901798.0/1/0",
+   "id": "w262901798.0/6/0",
    "kind": "mapped",
-   "seed": 1536046772,
-   "street": "Clarence Street"
+   "seed": 4118379005,
+   "street": "William Street"
   },
   {
    "a": [
@@ -24853,18 +24692,18 @@
   },
   {
    "a": [
-    -1180.82,
-    -1162.3
+    -1180.59,
+    -1164.99
    ],
    "b": [
-    -1180.01,
-    -1168.31
+    -1179.27,
+    -1174.25
    ],
    "building": "w315256103.0",
    "category": "restaurant",
-   "id": "w315256103.0/8/0",
+   "id": "w315256103.0/12/0",
    "kind": "mapped",
-   "seed": 1590102840,
+   "seed": 3376261279,
    "street": "Rue Laurier"
   },
   {
@@ -37634,7 +37473,7 @@
    "id": "w55428880.0/16/0",
    "kind": "filler",
    "seed": 1246833339,
-   "street": "Rue Dollard-Des Ormeaux"
+   "street": "Rue Dollard-des-Ormeaux"
   },
   {
    "a": [
@@ -37650,7 +37489,7 @@
    "id": "w55428880.0/16/1",
    "kind": "filler",
    "seed": 3019179740,
-   "street": "Rue Dollard-Des Ormeaux"
+   "street": "Rue Dollard-des-Ormeaux"
   },
   {
    "a": [
@@ -37666,7 +37505,7 @@
    "id": "w55428880.0/16/2",
    "kind": "mapped",
    "seed": 93980449,
-   "street": "Rue Dollard-Des Ormeaux"
+   "street": "Rue Dollard-des-Ormeaux"
   },
   {
    "a": [
@@ -37682,7 +37521,7 @@
    "id": "w55428880.0/16/3",
    "kind": "filler",
    "seed": 4092544170,
-   "street": "Rue Dollard-Des Ormeaux"
+   "street": "Rue Dollard-des-Ormeaux"
   },
   {
    "a": [
@@ -41802,100 +41641,100 @@
   },
   {
    "a": [
-    145.94,
-    64.55
+    146.0,
+    64.52
    ],
    "b": [
-    152.8,
-    60.58
+    152.85,
+    60.54
    ],
    "building": "w649306156.0",
    "category": "hair_beauty",
-   "id": "w649306156.0/1/6",
+   "id": "w649306156.0/0/10",
    "kind": "mapped",
-   "seed": 3468738664,
+   "seed": 1601015538,
    "street": "Nepean Street"
   },
   {
    "a": [
-    152.8,
-    60.58
+    152.85,
+    60.54
    ],
    "b": [
-    159.65,
-    56.6
+    159.7,
+    56.57
    ],
    "building": "w649306156.0",
    "category": "hair_beauty",
-   "id": "w649306156.0/1/7",
+   "id": "w649306156.0/0/11",
    "kind": "filler",
-   "seed": 171459184,
+   "seed": 3911712342,
    "street": "Nepean Street"
   },
   {
    "a": [
-    159.65,
-    56.6
+    159.7,
+    56.57
    ],
    "b": [
-    166.51,
-    52.63
+    166.55,
+    52.6
    ],
    "building": "w649306156.0",
    "category": "fast_food",
-   "id": "w649306156.0/1/8",
+   "id": "w649306156.0/0/12",
    "kind": "filler",
-   "seed": 2954476432,
+   "seed": 3861746450,
    "street": "Nepean Street"
   },
   {
    "a": [
-    166.51,
-    52.63
+    166.55,
+    52.6
    ],
    "b": [
-    173.37,
-    48.65
+    173.41,
+    48.63
    ],
    "building": "w649306156.0",
    "category": "fast_food",
    "chain": "Q4943796",
-   "id": "w649306156.0/1/9",
+   "id": "w649306156.0/0/13",
    "kind": "mapped",
-   "seed": 2717019793,
+   "seed": 283937760,
    "street": "Nepean Street"
   },
   {
    "a": [
-    173.37,
-    48.65
+    173.41,
+    48.63
    ],
    "b": [
-    180.23,
-    44.68
+    180.26,
+    44.66
    ],
    "building": "w649306156.0",
    "category": "fast_food",
-   "id": "w649306156.0/1/10",
+   "id": "w649306156.0/0/14",
    "kind": "mapped",
-   "seed": 1328182273,
+   "seed": 1433553859,
    "street": "Nepean Street"
   },
   {
    "a": [
-    180.23,
-    44.68
+    180.26,
+    44.66
    ],
    "b": [
-    187.09,
-    40.7
+    187.11,
+    40.69
    ],
    "building": "w649306156.0",
    "category": "fast_food",
    "chain": "Q5515791",
-   "id": "w649306156.0/1/11",
+   "id": "w649306156.0/0/15",
    "kind": "mapped",
-   "seed": 2003145357,
+   "seed": 546948056,
    "street": "Nepean Street"
   },
   {
@@ -41909,9 +41748,9 @@
    ],
    "building": "w649306156.0",
    "category": "liquor",
-   "id": "w649306156.0/2/0",
+   "id": "w649306156.0/1/0",
    "kind": "filler",
-   "seed": 2485237691,
+   "seed": 482891700,
    "street": "Elgin Street"
   },
   {
@@ -41926,9 +41765,9 @@
    "building": "w649306156.0",
    "category": "liquor",
    "chain": "Q845263",
-   "id": "w649306156.0/2/1",
+   "id": "w649306156.0/1/1",
    "kind": "mapped",
-   "seed": 2842693034,
+   "seed": 1460277996,
    "street": "Elgin Street"
   },
   {
@@ -41942,9 +41781,9 @@
    ],
    "building": "w649306156.0",
    "category": "liquor",
-   "id": "w649306156.0/4/0",
+   "id": "w649306156.0/3/0",
    "kind": "filler",
-   "seed": 3407342158,
+   "seed": 982781648,
    "street": "Elgin Street"
   },
   {
@@ -41958,9 +41797,9 @@
    ],
    "building": "w649306156.0",
    "category": "restaurant",
-   "id": "w649306156.0/17/0",
+   "id": "w649306156.0/16/0",
    "kind": "filler",
-   "seed": 2512284633,
+   "seed": 4217990835,
    "street": "Elgin Street"
   },
   {
@@ -41974,9 +41813,9 @@
    ],
    "building": "w649306156.0",
    "category": "restaurant",
-   "id": "w649306156.0/19/0",
+   "id": "w649306156.0/18/0",
    "kind": "mapped",
-   "seed": 2639600619,
+   "seed": 1704147324,
    "street": "Elgin Street"
   },
   {
@@ -41990,9 +41829,9 @@
    ],
    "building": "w649306156.0",
    "category": "fast_food",
-   "id": "w649306156.0/24/3",
+   "id": "w649306156.0/23/3",
    "kind": "mapped",
-   "seed": 44590409,
+   "seed": 1693839873,
    "street": "Gloucester Street"
   },
   {
@@ -42007,9 +41846,9 @@
    "building": "w649306156.0",
    "category": "fast_food",
    "chain": "Q133254906",
-   "id": "w649306156.0/24/4",
+   "id": "w649306156.0/23/4",
    "kind": "mapped",
-   "seed": 3955955584,
+   "seed": 2262772547,
    "street": "Gloucester Street"
   },
   {
@@ -42023,9 +41862,9 @@
    ],
    "building": "w649306156.0",
    "category": "fast_food",
-   "id": "w649306156.0/24/5",
+   "id": "w649306156.0/23/5",
    "kind": "filler",
-   "seed": 1036322809,
+   "seed": 852251931,
    "street": "Gloucester Street"
   },
   {
@@ -42039,9 +41878,9 @@
    ],
    "building": "w649306156.0",
    "category": "services",
-   "id": "w649306156.0/24/6",
+   "id": "w649306156.0/23/6",
    "kind": "mapped",
-   "seed": 1397264644,
+   "seed": 2836239750,
    "street": "Gloucester Street"
   },
   {
@@ -42056,9 +41895,9 @@
    "building": "w649306156.0",
    "category": "cafe",
    "chain": "Q4966509",
-   "id": "w649306156.0/24/7",
+   "id": "w649306156.0/23/7",
    "kind": "mapped",
-   "seed": 3749401194,
+   "seed": 2778461468,
    "street": "Gloucester Street"
   },
   {
@@ -42072,9 +41911,9 @@
    ],
    "building": "w649306156.0",
    "category": "cafe",
-   "id": "w649306156.0/24/8",
+   "id": "w649306156.0/23/8",
    "kind": "filler",
-   "seed": 2118765526,
+   "seed": 1890357997,
    "street": "Gloucester Street"
   },
   {
@@ -42088,9 +41927,9 @@
    ],
    "building": "w649306156.0",
    "category": "services",
-   "id": "w649306156.0/24/9",
+   "id": "w649306156.0/23/9",
    "kind": "filler",
-   "seed": 1283093379,
+   "seed": 477421315,
    "street": "Gloucester Street"
   },
   {
@@ -42104,9 +41943,9 @@
    ],
    "building": "w649306156.0",
    "category": "services",
-   "id": "w649306156.0/24/10",
+   "id": "w649306156.0/23/10",
    "kind": "mapped",
-   "seed": 1733419606,
+   "seed": 2650137374,
    "street": "Gloucester Street"
   },
   {
@@ -42120,9 +41959,9 @@
    ],
    "building": "w649306156.0",
    "category": "books_gifts",
-   "id": "w649306156.0/24/11",
+   "id": "w649306156.0/23/11",
    "kind": "mapped",
-   "seed": 2919622715,
+   "seed": 135757293,
    "street": "Gloucester Street"
   },
   {
@@ -42136,9 +41975,9 @@
    ],
    "building": "w649306156.0",
    "category": "clothes",
-   "id": "w649306156.0/24/12",
+   "id": "w649306156.0/23/12",
    "kind": "mapped",
-   "seed": 131544968,
+   "seed": 942682052,
    "street": "Gloucester Street"
   },
   {
@@ -42152,9 +41991,9 @@
    ],
    "building": "w649306156.0",
    "category": "clothes",
-   "id": "w649306156.0/24/13",
+   "id": "w649306156.0/23/13",
    "kind": "filler",
-   "seed": 282469706,
+   "seed": 1815267057,
    "street": "Gloucester Street"
   },
   {
@@ -42168,9 +42007,9 @@
    ],
    "building": "w649306156.0",
    "category": "clothes",
-   "id": "w649306156.0/24/14",
+   "id": "w649306156.0/23/14",
    "kind": "filler",
-   "seed": 3947239446,
+   "seed": 1101349507,
    "street": "Gloucester Street"
   },
   {
@@ -42185,9 +42024,9 @@
    "building": "w649306156.0",
    "category": "clothes",
    "chain": "Q65947963",
-   "id": "w649306156.0/24/15",
+   "id": "w649306156.0/23/15",
    "kind": "mapped",
-   "seed": 272164496,
+   "seed": 3704305165,
    "street": "Gloucester Street"
   },
   {
@@ -42201,9 +42040,9 @@
    ],
    "building": "w649306156.0",
    "category": "clothes",
-   "id": "w649306156.0/24/16",
+   "id": "w649306156.0/23/16",
    "kind": "filler",
-   "seed": 2547218701,
+   "seed": 419640708,
    "street": "Gloucester Street"
   },
   {
@@ -42217,9 +42056,9 @@
    ],
    "building": "w649306156.0",
    "category": "clothes",
-   "id": "w649306156.0/24/17",
+   "id": "w649306156.0/23/17",
    "kind": "filler",
-   "seed": 3677164905,
+   "seed": 2194184428,
    "street": "Gloucester Street"
   },
   {
@@ -42233,9 +42072,9 @@
    ],
    "building": "w649306156.0",
    "category": "clothes",
-   "id": "w649306156.0/24/18",
+   "id": "w649306156.0/23/18",
    "kind": "filler",
-   "seed": 3038694021,
+   "seed": 1921544762,
    "street": "Gloucester Street"
   },
   {
@@ -42250,9 +42089,9 @@
    "building": "w649306156.0",
    "category": "convenience",
    "chain": "Q3268010",
-   "id": "w649306156.0/25/1",
+   "id": "w649306156.0/24/1",
    "kind": "mapped",
-   "seed": 1539610411,
+   "seed": 27362072,
    "street": "Metcalfe Street"
   },
   {
@@ -42266,9 +42105,9 @@
    ],
    "building": "w649306156.0",
    "category": "convenience",
-   "id": "w649306156.0/25/2",
+   "id": "w649306156.0/24/2",
    "kind": "filler",
-   "seed": 3703414271,
+   "seed": 2509032262,
    "street": "Metcalfe Street"
   },
   {
@@ -42282,9 +42121,9 @@
    ],
    "building": "w649306156.0",
    "category": "convenience",
-   "id": "w649306156.0/25/3",
+   "id": "w649306156.0/24/3",
    "kind": "filler",
-   "seed": 703351184,
+   "seed": 44590409,
    "street": "Metcalfe Street"
   },
   {
@@ -42298,9 +42137,9 @@
    ],
    "building": "w649306156.0",
    "category": "pharmacy",
-   "id": "w649306156.0/25/4",
+   "id": "w649306156.0/24/4",
    "kind": "filler",
-   "seed": 483243132,
+   "seed": 3955955584,
    "street": "Metcalfe Street"
   },
   {
@@ -42314,9 +42153,9 @@
    ],
    "building": "w649306156.0",
    "category": "pharmacy",
-   "id": "w649306156.0/25/5",
+   "id": "w649306156.0/24/5",
    "kind": "filler",
-   "seed": 806821443,
+   "seed": 1036322809,
    "street": "Metcalfe Street"
   },
   {
@@ -42331,9 +42170,9 @@
    "building": "w649306156.0",
    "category": "pharmacy",
    "chain": "Q39045377",
-   "id": "w649306156.0/25/6",
+   "id": "w649306156.0/24/6",
    "kind": "mapped",
-   "seed": 4235847033,
+   "seed": 1397264644,
    "street": "Metcalfe Street"
   },
   {
@@ -44162,30 +44001,14 @@
     -909.51
    ],
    "b": [
-    -1420.89,
-    -905.17
-   ],
-   "building": "w68588427.0",
-   "category": "fast_food",
-   "id": "w68588427.0/23/0",
-   "kind": "mapped",
-   "seed": 542188408,
-   "street": "Boulevard Maisonneuve"
-  },
-  {
-   "a": [
-    -1420.89,
-    -905.17
-   ],
-   "b": [
     -1421.34,
     -901.19
    ],
    "building": "w68588427.0",
    "category": "convenience",
-   "id": "w68588427.0/24/0",
+   "id": "w68588427.0/23/0",
    "kind": "mapped",
-   "seed": 441709827,
+   "seed": 542188408,
    "street": "Boulevard Maisonneuve"
   },
   {
@@ -44556,7 +44379,7 @@
    "id": "w68665368.0/3/0",
    "kind": "mapped",
    "seed": 2222377394,
-   "street": "Université Private"
+   "street": "University Private"
   },
   {
    "a": [

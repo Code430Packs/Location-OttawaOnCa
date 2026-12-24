@@ -2,22 +2,6 @@
  "bays": [
   {
    "a": [
-    -3139.21,
-    1784.72
-   ],
-   "b": [
-    -3133.17,
-    1781.13
-   ],
-   "building": "r21864577.0",
-   "category": "cafe",
-   "id": "r21864577.0/15/0",
-   "kind": "mapped",
-   "seed": 1919453768,
-   "street": "Scott Street"
-  },
-  {
-   "a": [
     -1767.46,
     365.67
    ],
@@ -5627,9 +5611,9 @@
     1644.57
    ],
    "building": "w465221463.0",
-   "category": "fast_food",
+   "category": "restaurant",
    "id": "w465221463.0/0/0",
-   "kind": "filler",
+   "kind": "mapped",
    "seed": 3923531771,
    "street": "Wellington Street West"
   },
@@ -6308,6 +6292,22 @@
    "kind": "filler",
    "seed": 4001394174,
    "street": "Boulevard Saint-Joseph"
+  },
+  {
+   "a": [
+    -3139.21,
+    1784.72
+   ],
+   "b": [
+    -3133.17,
+    1781.13
+   ],
+   "building": "w724761916.0",
+   "category": "cafe",
+   "id": "w724761916.0/2/0",
+   "kind": "mapped",
+   "seed": 846802699,
+   "street": "Scott Street"
   },
   {
    "a": [
