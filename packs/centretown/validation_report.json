@@ -15592,7 +15592,7 @@
    "stations": 219518,
    "tallest_m": 8.0,
    "tops_lowered": 14,
-   "wall_stations": 2846,
+   "wall_stations": 2847,
    "walls": 104
   },
   "service_addresses": {
@@ -15759,17 +15759,21 @@
   },
   "terrain": {
    "cells_carved": 8656,
-   "cells_cut_under_paths": 671,
-   "cells_flattened": 435953,
-   "cells_held_before_walls": 974,
+   "cells_cut_under_paths": 669,
+   "cells_flattened": 435936,
+   "cells_held_before_walls": 973,
    "cells_lowered_for_water": 76107,
    "cells_lowered_under_decks": 24226,
    "cells_raised_behind_walls": 153,
-   "cells_restored_under_roads": 4569,
+   "cells_restored_under_roads": 4570,
    "cells_under_buildings": 187827,
    "chunks": 256,
    "junctions_flattened": 2190,
    "path_points_lifted": 1330,
+   "road_tunnels": 4,
+   "road_tunnels_opened": 3,
+   "road_tunnels_parking": 15,
+   "road_tunnels_under_buildings": 15,
    "underpasses": {
     "tunnels": 22,
     "uncovered": 16
