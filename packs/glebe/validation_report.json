@@ -8427,6 +8427,10 @@
    "chunks": 144,
    "junctions_flattened": 1020,
    "path_points_lifted": 397,
+   "road_tunnels": 0,
+   "road_tunnels_opened": 0,
+   "road_tunnels_parking": 0,
+   "road_tunnels_under_buildings": 0,
    "underpasses": {
     "tunnels": 3,
     "uncovered": 1
