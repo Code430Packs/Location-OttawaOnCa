@@ -1158,7 +1158,7 @@ No traps: every node inside the bbox can reach and be reached from the main netw
 
 ## Retaining walls
 
-- 104 walls, 3116.2 m in all, the tallest 8.0 m (2847 of 219518 edge stations)
+- 104 walls, 3113.8 m in all, the tallest 8.0 m (2841 of 219518 edge stations)
 - 14 tops lowered to the ground behind them (the fill was kept off another road's grading or a building)
 
 ## Buildings

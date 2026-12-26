@@ -5,7 +5,7 @@ district, built from OpenStreetMap.
 
 | District | Pack | Area | Version |
 |---|---|---|---|
-| Centretown | `packs/centretown` (`code430.ottawa-centretown`) | chunks x -7..6, z -7..6 on Ottawa's grid (about 3.6 × 3.6 km), around Parliament Hill, the Rideau Canal and the 417 | 0.12.1 |
+| Centretown | `packs/centretown` (`code430.ottawa-centretown`) | chunks x -7..6, z -7..6 on Ottawa's grid (about 3.6 × 3.6 km), around Parliament Hill, the Rideau Canal and the 417 | 0.12.2 |
 | Glebe | `packs/glebe` (`code430.ottawa-glebe`) | chunks x -7..6, z 7..13 (south of Centretown): the Glebe, Lansdowne, Dow's Lake | 0.9.0 |
 | Hintonburg | `packs/hintonburg` (`code430.ottawa-hintonburg`) | chunks x -14..-8, z -7..6 (west of Centretown): Hintonburg, Mechanicsville | 0.9.0 |
 
